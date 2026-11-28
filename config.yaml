@@ -1,0 +1,414 @@
+# ============================================================================
+#  JOB RADAR — your watchlist and filters. Edit this file on GitHub any time;
+#  the next scheduled run picks up the changes.
+# ============================================================================
+
+# --- What counts as a relevant job -----------------------------------------
+filters:
+  # A job must contain at least ONE of these in its title (or department).
+  # Whole-word, case-insensitive. Delete the list to get every job.
+  include_keywords:
+    # Consulting & strategy
+    - consultant
+    - consulting
+    - strategy
+    - strategic
+    - business analyst
+    # Product & programs
+    - product manager
+    - associate product manager
+    - program manager
+    # Marketing & sales
+    - marketing
+    - brand
+    - category
+    - growth
+    - go-to-market
+    - key account
+    - sales
+    - business development
+    - partnerships
+    - commercial
+    - e-commerce
+    - ecommerce
+    - trade marketing
+    - consumer insights
+    - customer experience
+    - pricing
+    - revenue management      # hotels and airlines
+    - network planning        # airlines
+    - transformation
+    - corporate development
+    # Operations & supply chain
+    - supply chain
+    - operations
+    - planning
+    - procurement
+    - logistics
+    # Analytics
+    - analytics
+    - business intelligence
+    # Common fresh-MBA titles
+    - management trainee
+    - management associate
+    - mba
+    - graduate programme
+    - graduate program
+    - leadership program
+    - leadership programme
+    - young leaders
+    - chief of staff
+
+  # Skip a job if its title contains any of these.
+  exclude_keywords:
+    - director
+    - head
+    - vp
+    - vice president
+    - principal
+    - intern
+    - internship
+    - software engineer
+    - developer
+
+  # Keep jobs whose location mentions any of these. Jobs with no location,
+  # or Workday's "2 Locations", are always kept. Delete the list to allow anywhere.
+  locations:
+    - india
+    - mumbai
+    - bengaluru
+    - bangalore
+    - gurugram
+    - gurgaon
+    - delhi
+    - noida
+    - pune
+    - hyderabad
+    - chennai
+    - remote
+
+# First time a company is added, its current openings are saved silently and
+# you get a one-line summary. Set true to get every current opening as alerts.
+alert_existing_on_first_run: false
+
+# --- Timing -------------------------------------------------------------
+schedule:
+  # Companies on standard job platforms are checked every run (5x a day).
+  # Plain careers pages are slower to read, so they're checked once a day.
+  page_sites_every_hours: 24
+  max_run_minutes: 45            # anything not reached waits for the next run
+
+# --- Optional AI (free Gemini key; everything works without it) -------------
+ai:
+  model: gemini-flash-latest     # change if Google renames its models
+  extract_pages: true            # use AI to read "type: page" careers sites
+  score_jobs: true               # ask AI to rate each new job's fit
+  min_fit: 3                     # drop new jobs rated below this (1-5)
+  max_calls_per_run: 40          # stays inside the free daily quota; beyond it,
+                                 # page sites use keyword link-matching instead
+  min_seconds_between_calls: 5
+  # Sent to Google with job titles. Keep it about roles, not personal details.
+  profile: |
+    Fresh MBA graduate (class of 2027) with a B.Tech in Mathematics & Computing
+    and internship experience in marketing and supply chain. Looking for
+    entry-level post-MBA roles in India. Priority order: consulting/strategy,
+    then sales/marketing/brand, then operations/supply chain, then
+    analytics/IT. Not a fit: roles needing 5+ years, pure software engineering.
+
+# --- Companies to watch -----------------------------------------------------
+# Each entry needs just a name and the careers page. The agent works out which
+# job platform the page uses (Workday, Greenhouse, Oracle, Lever, ...) on its
+# first visit and remembers it. Run the "Job Radar - discover" workflow once to
+# get discovery_report.md, which lists any entries whose url needs fixing.
+#
+# Add a company:   - {name: "Company", sector: "Sector", url: "https://careers page"}
+# Optional extras:  enabled: false        pause it
+#                   keywords: [...]       its own keyword list instead of the global one
+#                   locations: [...]      its own locations
+#                   type: workday / greenhouse / lever / ashby / smartrecruiters /
+#                         oracle / page   skip detection when you already know it
+#                   board: xyz            (greenhouse/lever/ashby/smartrecruiters)
+#                   search: [...]         (workday) search terms for huge employers
+
+companies:
+  # Platforms already confirmed
+  - {name: "CRED", sector: "Technology & Internet", type: lever, board: cred}
+  - {name: "Groww", sector: "Technology & Internet", type: greenhouse, board: groww}
+
+  # ===== Consulting & Professional Services =====
+  - {name: "McKinsey & Company", sector: "Consulting & Professional Services", url: "https://www.mckinsey.com/careers/search-jobs"}
+  - {name: "Boston Consulting Group", sector: "Consulting & Professional Services", url: "https://careers.bcg.com/global/en/search-results"}
+  - {name: "Bain & Company", sector: "Consulting & Professional Services", url: "https://www.bain.com/careers/find-a-role/"}
+  - {name: "Kearney", sector: "Consulting & Professional Services", url: "https://www.kearney.com/careers"}
+  - {name: "Accenture", sector: "Consulting & Professional Services", url: "https://www.accenture.com/in-en/careers/jobsearch"}
+  - {name: "Deloitte India", sector: "Consulting & Professional Services", url: "https://jobsindia.deloitte.com/"}
+  - {name: "PwC India", sector: "Consulting & Professional Services", url: "https://www.pwc.in/careers.html"}
+  - {name: "EY", sector: "Consulting & Professional Services", url: "https://careers.ey.com/ey/search/?q=&locationsearch=India"}
+  - {name: "KPMG India", sector: "Consulting & Professional Services", url: "https://kpmg.com/in/en/careers.html"}
+  - {name: "Grant Thornton Bharat", sector: "Consulting & Professional Services", url: "https://www.grantthornton.in/careers/"}
+  - {name: "Alvarez & Marsal", sector: "Consulting & Professional Services", url: "https://www.alvarezandmarsal.com/careers"}
+  - {name: "Oliver Wyman", sector: "Consulting & Professional Services", url: "https://www.oliverwyman.com/careers.html"}
+  - {name: "Roland Berger", sector: "Consulting & Professional Services", url: "https://www.rolandberger.com/en/Join/"}
+  - {name: "ZS Associates", sector: "Consulting & Professional Services", url: "https://jobs.zs.com/"}
+  - {name: "Capgemini", sector: "Consulting & Professional Services", url: "https://www.capgemini.com/in-en/careers/job-search/"}
+  - {name: "IBM", sector: "Consulting & Professional Services", url: "https://www.ibm.com/careers/search"}
+  - {name: "Gartner", sector: "Consulting & Professional Services", url: "https://jobs.gartner.com/"}
+  - {name: "Infosys", sector: "Consulting & Professional Services", url: "https://career.infosys.com/joblist"}
+  - {name: "TCS", sector: "Consulting & Professional Services", url: "https://ibegin.tcs.com/iBegin/"}
+  - {name: "Wipro", sector: "Consulting & Professional Services", url: "https://careers.wipro.com/"}
+  - {name: "HCLTech", sector: "Consulting & Professional Services", url: "https://www.hcltech.com/careers"}
+  - {name: "Tech Mahindra", sector: "Consulting & Professional Services", url: "https://careers.techmahindra.com/"}
+  - {name: "EXL", sector: "Consulting & Professional Services", url: "https://www.exlservice.com/careers"}
+  - {name: "Genpact", sector: "Consulting & Professional Services", url: "https://www.genpact.com/careers"}
+  - {name: "Fractal Analytics", sector: "Consulting & Professional Services", url: "https://fractal.ai/careers/"}
+  - {name: "Tiger Analytics", sector: "Consulting & Professional Services", url: "https://www.tigeranalytics.com/careers/"}
+  - {name: "Mu Sigma", sector: "Consulting & Professional Services", url: "https://www.mu-sigma.com/careers"}
+  - {name: "NielsenIQ", sector: "Consulting & Professional Services", url: "https://nielseniq.com/global/en/careers/"}
+  - {name: "Kantar", sector: "Consulting & Professional Services", url: "https://www.kantar.com/careers"}
+  - {name: "Redseer Strategy", sector: "Consulting & Professional Services", url: "https://redseer.com/careers/"}
+
+  # ===== Aviation & Aerospace =====
+  - {name: "IndiGo", sector: "Aviation & Aerospace", url: "https://www.goindigo.in/careers.html"}
+  - {name: "Air India", sector: "Aviation & Aerospace", url: "https://careers.airindia.com/"}
+  - {name: "Air India Express", sector: "Aviation & Aerospace", url: "https://www.airindiaexpress.com/careers"}
+  - {name: "Akasa Air", sector: "Aviation & Aerospace", url: "https://www.akasaair.com/careers"}
+  - {name: "SpiceJet", sector: "Aviation & Aerospace", url: "https://www.spicejet.com/careers"}
+  - {name: "GMR Group (Airports)", sector: "Aviation & Aerospace", url: "https://www.gmrgroup.in/careers/"}
+  - {name: "Bengaluru Airport (BIAL)", sector: "Aviation & Aerospace", url: "https://www.bengaluruairport.com/corporate/careers.html"}
+  - {name: "Boeing", sector: "Aviation & Aerospace", url: "https://jobs.boeing.com/search-jobs/India"}
+  - {name: "Airbus", sector: "Aviation & Aerospace", url: "https://www.airbus.com/en/careers/search-and-apply"}
+  - {name: "GE Aerospace", sector: "Aviation & Aerospace", url: "https://careers.geaerospace.com/global/en/search-results"}
+  - {name: "Rolls-Royce", sector: "Aviation & Aerospace", url: "https://careers.rolls-royce.com/"}
+  - {name: "Honeywell", sector: "Aviation & Aerospace", url: "https://careers.honeywell.com/"}
+  - {name: "Safran", sector: "Aviation & Aerospace", url: "https://www.safran-group.com/jobs"}
+  - {name: "RTX (Collins, Pratt & Whitney)", sector: "Aviation & Aerospace", url: "https://careers.rtx.com/global/en/search-results"}
+  - {name: "Tata Advanced Systems", sector: "Aviation & Aerospace", url: "https://www.tataadvancedsystems.com/careers"}
+  - {name: "Emirates Group", sector: "Aviation & Aerospace", url: "https://www.emiratesgroupcareers.com/"}
+  - {name: "Qatar Airways", sector: "Aviation & Aerospace", url: "https://careers.qatarairways.com/"}
+  - {name: "Etihad Airways", sector: "Aviation & Aerospace", url: "https://careers.etihad.com/"}
+  - {name: "Lufthansa Group", sector: "Aviation & Aerospace", url: "https://www.lufthansagroup.careers/"}
+  - {name: "Singapore Airlines", sector: "Aviation & Aerospace", url: "https://www.singaporeair.com/en_UK/sg/careers/"}
+  - {name: "Menzies Aviation", sector: "Aviation & Aerospace", url: "https://careers.menziesaviation.com/"}
+  - {name: "Air Works", sector: "Aviation & Aerospace", url: "https://www.airworks.in/careers"}
+
+  # ===== Hospitality, Food Service & Travel =====
+  - {name: "IHCL (Taj Hotels)", sector: "Hospitality, Food Service & Travel", url: "https://careers.ihcltata.com/"}
+  - {name: "Marriott International", sector: "Hospitality, Food Service & Travel", url: "https://careers.marriott.com/"}
+  - {name: "Hilton", sector: "Hospitality, Food Service & Travel", url: "https://jobs.hilton.com/"}
+  - {name: "Hyatt", sector: "Hospitality, Food Service & Travel", url: "https://careers.hyatt.com/"}
+  - {name: "Accor", sector: "Hospitality, Food Service & Travel", url: "https://careers.accor.com/"}
+  - {name: "IHG Hotels & Resorts", sector: "Hospitality, Food Service & Travel", url: "https://careers.ihg.com/"}
+  - {name: "Radisson Hotel Group", sector: "Hospitality, Food Service & Travel", url: "https://careers.radissonhotels.com/"}
+  - {name: "ITC Hotels", sector: "Hospitality, Food Service & Travel", url: "https://www.itchotels.com/in/en/careers"}
+  - {name: "The Oberoi Group", sector: "Hospitality, Food Service & Travel", url: "https://www.oberoihotels.com/careers/"}
+  - {name: "The Leela Palaces", sector: "Hospitality, Food Service & Travel", url: "https://www.theleela.com/careers"}
+  - {name: "Lemon Tree Hotels", sector: "Hospitality, Food Service & Travel", url: "https://www.lemontreehotels.com/careers"}
+  - {name: "Wyndham Hotels", sector: "Hospitality, Food Service & Travel", url: "https://careers.wyndhamhotels.com/"}
+  - {name: "Four Seasons", sector: "Hospitality, Food Service & Travel", url: "https://jobs.fourseasons.com/"}
+  - {name: "OYO", sector: "Hospitality, Food Service & Travel", url: "https://www.oyorooms.com/careers/"}
+  - {name: "Club Mahindra (Mahindra Holidays)", sector: "Hospitality, Food Service & Travel", url: "https://www.clubmahindra.com/careers"}
+  - {name: "Sodexo", sector: "Hospitality, Food Service & Travel", url: "https://jobs.sodexo.com/"}
+  - {name: "Jubilant FoodWorks (Domino's)", sector: "Hospitality, Food Service & Travel", url: "https://www.jubilantfoodworks.com/careers"}
+  - {name: "Devyani International (KFC, Pizza Hut)", sector: "Hospitality, Food Service & Travel", url: "https://www.dil-rjcorp.com/careers"}
+  - {name: "Westlife Foodworld (McDonald's)", sector: "Hospitality, Food Service & Travel", url: "https://www.westlife.co.in/careers.html"}
+  - {name: "Tata Starbucks", sector: "Hospitality, Food Service & Travel", url: "https://www.starbucks.in/careers"}
+  - {name: "Zomato (Eternal)", sector: "Hospitality, Food Service & Travel", url: "https://www.zomato.com/careers"}
+  - {name: "Swiggy", sector: "Hospitality, Food Service & Travel", url: "https://careers.swiggy.com/"}
+  - {name: "MakeMyTrip", sector: "Hospitality, Food Service & Travel", url: "https://careers.makemytrip.com/"}
+  - {name: "Cleartrip", sector: "Hospitality, Food Service & Travel", url: "https://www.cleartrip.com/careers"}
+  - {name: "ixigo", sector: "Hospitality, Food Service & Travel", url: "https://www.ixigo.com/careers"}
+  - {name: "Thomas Cook India", sector: "Hospitality, Food Service & Travel", url: "https://www.thomascook.in/careers"}
+  - {name: "Booking.com", sector: "Hospitality, Food Service & Travel", url: "https://jobs.booking.com/"}
+  - {name: "Airbnb", sector: "Hospitality, Food Service & Travel", url: "https://careers.airbnb.com/positions/"}
+  - {name: "Expedia Group", sector: "Hospitality, Food Service & Travel", url: "https://careers.expediagroup.com/jobs/"}
+  - {name: "Agoda", sector: "Hospitality, Food Service & Travel", url: "https://careersatagoda.com/"}
+
+  # ===== FMCG & Consumer Goods =====
+  - {name: "Hindustan Unilever / Unilever", sector: "FMCG & Consumer Goods", url: "https://careers.unilever.com/en/search-jobs"}
+  - {name: "ITC Limited", sector: "FMCG & Consumer Goods", url: "https://www.itcportal.com/careers/"}
+  - {name: "Procter & Gamble", sector: "FMCG & Consumer Goods", url: "https://www.pgcareers.com/global/en/search-results"}
+  - {name: "Nestlé India", sector: "FMCG & Consumer Goods", url: "https://www.nestle.in/jobs"}
+  - {name: "Dabur", sector: "FMCG & Consumer Goods", url: "https://www.dabur.com/careers"}
+  - {name: "Marico", sector: "FMCG & Consumer Goods", url: "https://marico.com/india/careers"}
+  - {name: "Godrej Consumer Products", sector: "FMCG & Consumer Goods", url: "https://www.godrejcp.com/careers"}
+  - {name: "Colgate-Palmolive", sector: "FMCG & Consumer Goods", url: "https://jobs.colgate.com/"}
+  - {name: "Britannia", sector: "FMCG & Consumer Goods", url: "https://britannia.co.in/careers"}
+  - {name: "PepsiCo", sector: "FMCG & Consumer Goods", url: "https://www.pepsicojobs.com/main/jobs"}
+  - {name: "Coca-Cola", sector: "FMCG & Consumer Goods", url: "https://careers.coca-colacompany.com/"}
+  - {name: "Mondelez", sector: "FMCG & Consumer Goods", url: "https://www.mondelezinternational.com/careers/"}
+  - {name: "Reckitt", sector: "FMCG & Consumer Goods", url: "https://careers.reckitt.com/"}
+  - {name: "Tata Consumer Products", sector: "FMCG & Consumer Goods", url: "https://www.tataconsumer.com/careers"}
+  - {name: "Emami", sector: "FMCG & Consumer Goods", url: "https://www.emamiltd.in/careers"}
+  - {name: "Kenvue", sector: "FMCG & Consumer Goods", url: "https://careers.kenvue.com/"}
+  - {name: "L'Oréal", sector: "FMCG & Consumer Goods", url: "https://careers.loreal.com/"}
+  - {name: "Haleon", sector: "FMCG & Consumer Goods", url: "https://careers.haleon.com/"}
+  - {name: "Diageo India", sector: "FMCG & Consumer Goods", url: "https://www.diageo.com/en/careers"}
+  - {name: "Pernod Ricard", sector: "FMCG & Consumer Goods", url: "https://www.pernod-ricard.com/en/careers"}
+  - {name: "AB InBev", sector: "FMCG & Consumer Goods", url: "https://www.ab-inbev.com/careers"}
+  - {name: "Mars", sector: "FMCG & Consumer Goods", url: "https://careers.mars.com/"}
+  - {name: "Kimberly-Clark", sector: "FMCG & Consumer Goods", url: "https://careers.kimberly-clark.com/"}
+  - {name: "Asian Paints", sector: "FMCG & Consumer Goods", url: "https://www.asianpaints.com/careers.html"}
+  - {name: "Pidilite", sector: "FMCG & Consumer Goods", url: "https://www.pidilite.com/careers/"}
+  - {name: "Havells", sector: "FMCG & Consumer Goods", url: "https://www.havells.com/en/discover-havells/careers.html"}
+  - {name: "Titan Company", sector: "FMCG & Consumer Goods", url: "https://www.titancompany.in/careers"}
+  - {name: "Philips", sector: "FMCG & Consumer Goods", url: "https://www.careers.philips.com/"}
+  - {name: "Samsung India", sector: "FMCG & Consumer Goods", url: "https://www.samsung.com/in/aboutsamsung/careers/"}
+  - {name: "Honasa Consumer (Mamaearth)", sector: "FMCG & Consumer Goods", url: "https://honasa.in/careers"}
+  - {name: "boAt", sector: "FMCG & Consumer Goods", url: "https://www.boat-lifestyle.com/pages/careers"}
+  - {name: "Nykaa", sector: "FMCG & Consumer Goods", url: "https://www.nykaa.com/careers"}
+  - {name: "Lenskart", sector: "FMCG & Consumer Goods", url: "https://www.lenskart.com/careers"}
+
+  # ===== Retail, Fashion & E-commerce =====
+  - {name: "Reliance Industries & Retail", sector: "Retail, Fashion & E-commerce", url: "https://careers.ril.com/"}
+  - {name: "Aditya Birla Fashion & Retail", sector: "Retail, Fashion & E-commerce", url: "https://www.abfrl.com/careers/"}
+  - {name: "Trent (Westside, Zudio)", sector: "Retail, Fashion & E-commerce", url: "https://www.trentlimited.com/careers"}
+  - {name: "Landmark Group", sector: "Retail, Fashion & E-commerce", url: "https://www.landmarkgroup.com/careers"}
+  - {name: "DMart (Avenue Supermarts)", sector: "Retail, Fashion & E-commerce", url: "https://www.dmartindia.com/careers"}
+  - {name: "Walmart", sector: "Retail, Fashion & E-commerce", url: "https://careers.walmart.com/"}
+  - {name: "Target India", sector: "Retail, Fashion & E-commerce", url: "https://corporate.target.com/careers"}
+  - {name: "Tesco", sector: "Retail, Fashion & E-commerce", url: "https://www.tesco-careers.com/"}
+  - {name: "Lowe's India", sector: "Retail, Fashion & E-commerce", url: "https://talent.lowes.com/"}
+  - {name: "IKEA", sector: "Retail, Fashion & E-commerce", url: "https://jobs.ikea.com/"}
+  - {name: "Decathlon India", sector: "Retail, Fashion & E-commerce", url: "https://joinus.decathlon.in/"}
+  - {name: "H&M", sector: "Retail, Fashion & E-commerce", url: "https://career.hm.com/"}
+  - {name: "Nike", sector: "Retail, Fashion & E-commerce", url: "https://careers.nike.com/"}
+  - {name: "Adidas", sector: "Retail, Fashion & E-commerce", url: "https://careers.adidas-group.com/"}
+  - {name: "Puma", sector: "Retail, Fashion & E-commerce", url: "https://about.puma.com/en/careers"}
+  - {name: "Levi Strauss", sector: "Retail, Fashion & E-commerce", url: "https://www.levistrauss.com/work-with-us/"}
+  - {name: "LVMH", sector: "Retail, Fashion & E-commerce", url: "https://www.lvmh.com/join-us/our-job-offers"}
+  - {name: "Amazon", sector: "Retail, Fashion & E-commerce", url: "https://www.amazon.jobs/en/locations/india"}
+  - {name: "Flipkart", sector: "Retail, Fashion & E-commerce", url: "https://www.flipkartcareers.com/"}
+  - {name: "Myntra", sector: "Retail, Fashion & E-commerce", url: "https://careers.myntra.com/"}
+  - {name: "Meesho", sector: "Retail, Fashion & E-commerce", url: "https://www.meesho.io/jobs"}
+  - {name: "Zepto", sector: "Retail, Fashion & E-commerce", url: "https://www.zeptonow.com/careers"}
+  - {name: "BigBasket", sector: "Retail, Fashion & E-commerce", url: "https://careers.bigbasket.com/"}
+
+  # ===== Technology & Internet =====
+  - {name: "Google", sector: "Technology & Internet", url: "https://www.google.com/about/careers/applications/jobs/results/?location=India"}
+  - {name: "Microsoft", sector: "Technology & Internet", url: "https://jobs.careers.microsoft.com/global/en/search?lc=India"}
+  - {name: "Meta", sector: "Technology & Internet", url: "https://www.metacareers.com/jobs"}
+  - {name: "Apple", sector: "Technology & Internet", url: "https://jobs.apple.com/en-in/search"}
+  - {name: "Adobe", sector: "Technology & Internet", url: "https://careers.adobe.com/us/en/search-results"}
+  - {name: "Salesforce", sector: "Technology & Internet", url: "https://careers.salesforce.com/en/jobs/"}
+  - {name: "Oracle", sector: "Technology & Internet", url: "https://careers.oracle.com/"}
+  - {name: "SAP", sector: "Technology & Internet", url: "https://jobs.sap.com/"}
+  - {name: "Atlassian", sector: "Technology & Internet", url: "https://www.atlassian.com/company/careers/all-jobs"}
+  - {name: "ServiceNow", sector: "Technology & Internet", url: "https://careers.servicenow.com/"}
+  - {name: "Netflix", sector: "Technology & Internet", url: "https://jobs.netflix.com/"}
+  - {name: "Spotify", sector: "Technology & Internet", url: "https://www.lifeatspotify.com/jobs"}
+  - {name: "Uber", sector: "Technology & Internet", url: "https://www.uber.com/us/en/careers/list/"}
+  - {name: "Ola", sector: "Technology & Internet", url: "https://www.olacabs.com/careers"}
+  - {name: "Urban Company", sector: "Technology & Internet", url: "https://careers.urbancompany.com/"}
+  - {name: "PhonePe", sector: "Technology & Internet", url: "https://www.phonepe.com/careers/"}
+  - {name: "Paytm", sector: "Technology & Internet", url: "https://paytm.com/careers"}
+  - {name: "Razorpay", sector: "Technology & Internet", url: "https://razorpay.com/jobs/"}
+  - {name: "Zerodha", sector: "Technology & Internet", url: "https://zerodha.com/careers/"}
+  - {name: "PB Fintech (Policybazaar)", sector: "Technology & Internet", url: "https://www.policybazaar.com/careers/"}
+  - {name: "Dream Sports (Dream11)", sector: "Technology & Internet", url: "https://www.dreamsports.group/careers/"}
+  - {name: "Sprinklr", sector: "Technology & Internet", url: "https://www.sprinklr.com/careers/"}
+  - {name: "Freshworks", sector: "Technology & Internet", url: "https://www.freshworks.com/company/careers/"}
+  - {name: "Zoho", sector: "Technology & Internet", url: "https://www.zoho.com/careers.html"}
+  - {name: "InMobi", sector: "Technology & Internet", url: "https://www.inmobi.com/company/careers"}
+  - {name: "Cars24", sector: "Technology & Internet", url: "https://www.cars24.com/careers/"}
+  - {name: "Ather Energy", sector: "Technology & Internet", url: "https://www.atherenergy.com/careers"}
+  - {name: "Ola Electric", sector: "Technology & Internet", url: "https://olaelectric.com/careers"}
+  - {name: "upGrad", sector: "Technology & Internet", url: "https://www.upgrad.com/careers/"}
+  - {name: "PhysicsWallah", sector: "Technology & Internet", url: "https://www.pw.live/careers"}
+
+  # ===== Banking, Financial Services & Insurance =====
+  - {name: "HDFC Bank", sector: "Banking, Financial Services & Insurance", url: "https://www.hdfcbank.com/personal/about-us/careers"}
+  - {name: "ICICI Bank", sector: "Banking, Financial Services & Insurance", url: "https://www.icicicareers.com/"}
+  - {name: "Axis Bank", sector: "Banking, Financial Services & Insurance", url: "https://www.axisbank.com/careers"}
+  - {name: "Kotak Mahindra Bank", sector: "Banking, Financial Services & Insurance", url: "https://www.kotak.com/en/careers.html"}
+  - {name: "IDFC FIRST Bank", sector: "Banking, Financial Services & Insurance", url: "https://www.idfcfirstbank.com/careers"}
+  - {name: "Bajaj Finserv", sector: "Banking, Financial Services & Insurance", url: "https://www.bajajfinserv.in/careers"}
+  - {name: "Tata Capital", sector: "Banking, Financial Services & Insurance", url: "https://www.tatacapital.com/careers.html"}
+  - {name: "Aditya Birla Capital", sector: "Banking, Financial Services & Insurance", url: "https://www.adityabirlacapital.com/careers"}
+  - {name: "HDFC Life", sector: "Banking, Financial Services & Insurance", url: "https://www.hdfclife.com/careers"}
+  - {name: "Piramal Finance", sector: "Banking, Financial Services & Insurance", url: "https://www.piramalfinance.com/careers"}
+  - {name: "Avendus", sector: "Banking, Financial Services & Insurance", url: "https://www.avendus.com/india/careers"}
+  - {name: "American Express", sector: "Banking, Financial Services & Insurance", url: "https://www.americanexpress.com/en-us/careers/"}
+  - {name: "Mastercard", sector: "Banking, Financial Services & Insurance", url: "https://careers.mastercard.com/"}
+  - {name: "Visa", sector: "Banking, Financial Services & Insurance", url: "https://corporate.visa.com/en/jobs/"}
+  - {name: "JPMorgan Chase", sector: "Banking, Financial Services & Insurance", url: "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001"}
+  - {name: "Goldman Sachs", sector: "Banking, Financial Services & Insurance", url: "https://higher.gs.com/results"}
+  - {name: "Morgan Stanley", sector: "Banking, Financial Services & Insurance", url: "https://www.morganstanley.com/careers/career-opportunities-search"}
+  - {name: "Citi", sector: "Banking, Financial Services & Insurance", url: "https://jobs.citi.com/"}
+  - {name: "HSBC", sector: "Banking, Financial Services & Insurance", url: "https://mycareer.hsbc.com/en_GB/external/SearchJobs"}
+  - {name: "Standard Chartered", sector: "Banking, Financial Services & Insurance", url: "https://jobs.standardchartered.com/"}
+  - {name: "Barclays", sector: "Banking, Financial Services & Insurance", url: "https://search.jobs.barclays/"}
+  - {name: "Deutsche Bank", sector: "Banking, Financial Services & Insurance", url: "https://careers.db.com/"}
+  - {name: "BNP Paribas", sector: "Banking, Financial Services & Insurance", url: "https://group.bnpparibas/en/careers/all-job-offers"}
+  - {name: "UBS", sector: "Banking, Financial Services & Insurance", url: "https://www.ubs.com/global/en/careers.html"}
+  - {name: "BlackRock", sector: "Banking, Financial Services & Insurance", url: "https://careers.blackrock.com/"}
+  - {name: "CRISIL", sector: "Banking, Financial Services & Insurance", url: "https://www.crisil.com/en/home/careers.html"}
+  - {name: "S&P Global", sector: "Banking, Financial Services & Insurance", url: "https://careers.spglobal.com/"}
+  - {name: "Moody's", sector: "Banking, Financial Services & Insurance", url: "https://careers.moodys.com/"}
+
+  # ===== Auto, Manufacturing, Energy & Conglomerates =====
+  - {name: "Tata Group", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.tata.com/careers"}
+  - {name: "Mahindra Group", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.mahindra.com/careers"}
+  - {name: "Aditya Birla Group", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://careers.adityabirla.com/"}
+  - {name: "Adani Group", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.adani.com/careers"}
+  - {name: "Godrej Enterprises", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.godrejenterprises.com/careers"}
+  - {name: "Larsen & Toubro", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.larsentoubro.com/corporate/careers/"}
+  - {name: "Maruti Suzuki", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.marutisuzuki.com/corporate/careers"}
+  - {name: "Tata Motors", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.tatamotors.com/careers/"}
+  - {name: "Hyundai Motor India", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.hyundai.com/in/en/hyundai-story/careers"}
+  - {name: "Bajaj Auto", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.bajajauto.com/careers"}
+  - {name: "TVS Motor", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.tvsmotor.com/careers"}
+  - {name: "Hero MotoCorp", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.heromotocorp.com/en-in/company/careers.html"}
+  - {name: "Royal Enfield", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.royalenfield.com/in/en/our-world/careers/"}
+  - {name: "Bosch India", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.bosch.in/careers/"}
+  - {name: "Schneider Electric", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://careers.se.com/"}
+  - {name: "Siemens", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://jobs.siemens.com/"}
+  - {name: "ABB", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://careers.abb/global/en"}
+  - {name: "Cummins", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://careers.cummins.com/"}
+  - {name: "Caterpillar", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://careers.caterpillar.com/"}
+  - {name: "John Deere", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.deere.com/en/our-company/careers/"}
+  - {name: "3M", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.3m.com/3M/en_US/careers-us/"}
+  - {name: "Tata Steel", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.tatasteel.com/careers/"}
+  - {name: "JSW Group", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.jsw.in/careers"}
+  - {name: "Vedanta", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.vedantalimited.com/eng/careers.php"}
+  - {name: "Tata Power", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.tatapower.com/careers"}
+  - {name: "ReNew", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://renew.com/careers"}
+  - {name: "Shell", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.shell.com/careers"}
+  - {name: "BP", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.bp.com/en/global/corporate/careers.html"}
+  - {name: "Cargill", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://careers.cargill.com/"}
+  - {name: "Bharti Airtel", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://www.airtel.in/careers/"}
+  - {name: "Jio", sector: "Auto, Manufacturing, Energy & Conglomerates", url: "https://careers.jio.com/"}
+
+  # ===== Logistics & Supply Chain =====
+  - {name: "Delhivery", sector: "Logistics & Supply Chain", url: "https://www.delhivery.com/careers"}
+  - {name: "Blue Dart", sector: "Logistics & Supply Chain", url: "https://www.bluedart.com/careers"}
+  - {name: "DHL", sector: "Logistics & Supply Chain", url: "https://careers.dhl.com/global/en"}
+  - {name: "Maersk", sector: "Logistics & Supply Chain", url: "https://www.maersk.com/careers/vacancies"}
+  - {name: "FedEx", sector: "Logistics & Supply Chain", url: "https://careers.fedex.com/"}
+  - {name: "UPS", sector: "Logistics & Supply Chain", url: "https://www.jobs-ups.com/"}
+  - {name: "DP World", sector: "Logistics & Supply Chain", url: "https://careers.dpworld.com/"}
+  - {name: "Kuehne+Nagel", sector: "Logistics & Supply Chain", url: "https://jobs.kuehne-nagel.com/"}
+  - {name: "DB Schenker", sector: "Logistics & Supply Chain", url: "https://www.dbschenker.com/global/careers"}
+  - {name: "Mahindra Logistics", sector: "Logistics & Supply Chain", url: "https://mahindralogistics.com/careers/"}
+  - {name: "Shadowfax", sector: "Logistics & Supply Chain", url: "https://www.shadowfax.in/careers"}
+  - {name: "BlackBuck", sector: "Logistics & Supply Chain", url: "https://blackbuck.com/careers"}
+
+  # ===== Pharma & Healthcare =====
+  - {name: "Sun Pharma", sector: "Pharma & Healthcare", url: "https://sunpharma.com/careers/"}
+  - {name: "Cipla", sector: "Pharma & Healthcare", url: "https://www.cipla.com/careers"}
+  - {name: "Dr. Reddy's", sector: "Pharma & Healthcare", url: "https://careers.drreddys.com/"}
+  - {name: "Lupin", sector: "Pharma & Healthcare", url: "https://www.lupin.com/careers/"}
+  - {name: "Abbott", sector: "Pharma & Healthcare", url: "https://www.jobs.abbott/"}
+  - {name: "Pfizer", sector: "Pharma & Healthcare", url: "https://www.pfizer.com/about/careers"}
+  - {name: "Novartis", sector: "Pharma & Healthcare", url: "https://www.novartis.com/careers/career-search"}
+  - {name: "GSK", sector: "Pharma & Healthcare", url: "https://jobs.gsk.com/"}
+  - {name: "Sanofi", sector: "Pharma & Healthcare", url: "https://jobs.sanofi.com/"}
+  - {name: "AstraZeneca", sector: "Pharma & Healthcare", url: "https://careers.astrazeneca.com/"}
+  - {name: "Medtronic", sector: "Pharma & Healthcare", url: "https://jobs.medtronic.com/"}
+  - {name: "Siemens Healthineers", sector: "Pharma & Healthcare", url: "https://jobs.siemens-healthineers.com/"}
+  - {name: "GE HealthCare", sector: "Pharma & Healthcare", url: "https://careers.gehealthcare.com/"}
+
+  # ===== Media & Advertising =====
+  - {name: "Times Internet", sector: "Media & Advertising", url: "https://careers.timesinternet.in/"}
+  - {name: "Dentsu", sector: "Media & Advertising", url: "https://www.dentsu.com/careers"}
+  - {name: "WPP (Ogilvy, GroupM)", sector: "Media & Advertising", url: "https://www.wpp.com/careers"}
+  - {name: "Publicis Groupe", sector: "Media & Advertising", url: "https://careers.publicisgroupe.com/"}
