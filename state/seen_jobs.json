@@ -217,6 +217,7 @@
    }
   },
   "Asian Paints": {},
+  "AstraZeneca": {},
   "Ather Energy": {},
   "Atlassian": {
    "018d2878ed405775": {
@@ -473,6 +474,7 @@
   "Bajaj Finserv": {},
   "Bengaluru Airport (BIAL)": {},
   "BigBasket": {},
+  "BlackBuck": {},
   "BlackRock": {
    "6b0b0ad64a8d604d": {
     "first_seen": "2026-11-29",
@@ -632,6 +634,7 @@
     "last_seen": "2026-11-29"
    }
   },
+  "CRISIL": {},
   "Capgemini": {},
   "Cargill": {
    "11c6274c583783d4": {
@@ -649,6 +652,7 @@
   },
   "Cars24": {},
   "Caterpillar": {},
+  "Cipla": {},
   "Cleartrip": {},
   "Club Mahindra (Mahindra Holidays)": {},
   "Colgate-Palmolive": {
@@ -670,6 +674,24 @@
    }
   },
   "Cummins": {},
+  "DB Schenker": {
+   "1cc451caf5f64668": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   },
+   "37be857e413f42fa": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   },
+   "cd561bcef4975a9f": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   },
+   "d5787ca1aff55209": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   }
+  },
   "DHL": {},
   "DMart (Avenue Supermarts)": {
    "7e09e113e8efd001": {
@@ -691,6 +713,7 @@
    }
   },
   "Devyani International (KFC, Pizza Hut)": {},
+  "Dr. Reddy's": {},
   "EXL": {
    "18152": {
     "first_seen": "2026-11-29",
@@ -2445,6 +2468,12 @@
     "last_seen": "2026-11-29"
    }
   },
+  "Kuehne+Nagel": {
+   "745a1f941982fca0": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   }
+  },
   "L'Or\u00e9al": {
    "4a60383c286803dc": {
     "first_seen": "2026-11-29",
@@ -2491,6 +2520,8 @@
     "last_seen": "2026-11-29"
    }
   },
+  "Lupin": {},
+  "Maersk": {},
   "Mahindra Group": {
    "0e2b943ccc2ed57f": {
     "first_seen": "2026-11-29",
@@ -2501,6 +2532,7 @@
     "last_seen": "2026-11-29"
    }
   },
+  "Mahindra Logistics": {},
   "MakeMyTrip": {},
   "Marico": {},
   "Marriott International": {
@@ -2700,6 +2732,7 @@
     "last_seen": "2026-11-29"
    }
   },
+  "Novartis": {},
   "Nykaa": {},
   "OYO": {
    "629455aa7783341c": {
@@ -3286,6 +3319,12 @@
   "PhysicsWallah": {},
   "Pidilite": {},
   "Piramal Finance": {},
+  "Publicis Groupe": {
+   "326f9d8675c0b625": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   }
+  },
   "Puma": {},
   "PwC India": {
    "57545dd15ebabacd": {
@@ -3399,6 +3438,12 @@
   },
   "Safran": {},
   "Salesforce": {},
+  "Sanofi": {
+   "07d04b09e8437ed4": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   }
+  },
   "Schneider Electric": {
    "2acdc41d6ef9e056": {
     "first_seen": "2026-11-29",
@@ -3415,7 +3460,14 @@
     "last_seen": "2026-11-29"
    }
   },
+  "Shadowfax": {
+   "ccdf5f64b76354d4": {
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29"
+   }
+  },
   "Siemens": {},
+  "Siemens Healthineers": {},
   "Singapore Airlines": {},
   "SpiceJet": {},
   "Spotify": {},
@@ -3454,6 +3506,7 @@
    }
   },
   "Standard Chartered": {},
+  "Sun Pharma": {},
   "Swiggy": {},
   "TVS Motor": {},
   "Tata Advanced Systems": {},
@@ -3539,6 +3592,7 @@
     "last_seen": "2026-11-29"
    }
   },
+  "UPS": {},
   "Uber": {
    "302019": {
     "first_seen": "2026-11-29",
@@ -3600,6 +3654,7 @@
    }
   },
   "Vedanta": {},
+  "WPP (Ogilvy, GroupM)": {},
   "Walmart": {
    "2ba488cf0fd4e242": {
     "first_seen": "2026-11-29",
@@ -3659,44 +3714,53 @@
   }
  },
  "failures": {
-  "Accenture": 2,
-  "Adobe": 1,
-  "Air Works": 2,
-  "BP": 1,
-  "Barclays": 1,
-  "Bharti Airtel": 1,
-  "Boeing": 2,
-  "CRISIL": 1,
-  "Citi": 1,
-  "Coca-Cola": 2,
-  "Deloitte India": 2,
-  "Diageo India": 2,
-  "Dream Sports (Dream11)": 1,
-  "Expedia Group": 2,
-  "Four Seasons": 2,
-  "Fractal Analytics": 2,
-  "GE Aerospace": 2,
-  "Genpact": 1,
-  "Hindustan Unilever / Unilever": 2,
-  "IDFC FIRST Bank": 1,
-  "Kenvue": 2,
-  "Lemon Tree Hotels": 2,
-  "Levi Strauss": 1,
-  "Mars": 2,
-  "McKinsey & Company": 2,
-  "Menzies Aviation": 2,
-  "Nike": 1,
-  "Oliver Wyman": 2,
-  "Pernod Ricard": 2,
-  "Philips": 1,
-  "Procter & Gamble": 2,
-  "S&P Global": 1,
-  "Samsung India": 1,
-  "Shell": 1,
-  "Sodexo": 2,
-  "TCS": 2,
-  "Target India": 1,
-  "Visa": 1
+  "Abbott": 1,
+  "Accenture": 3,
+  "Adobe": 2,
+  "Air Works": 3,
+  "BP": 2,
+  "Barclays": 2,
+  "Bharti Airtel": 2,
+  "Boeing": 3,
+  "Citi": 2,
+  "Coca-Cola": 3,
+  "DP World": 1,
+  "Deloitte India": 3,
+  "Dentsu": 1,
+  "Diageo India": 3,
+  "Dream Sports (Dream11)": 2,
+  "Expedia Group": 3,
+  "FedEx": 1,
+  "Four Seasons": 3,
+  "Fractal Analytics": 3,
+  "GE Aerospace": 3,
+  "GE HealthCare": 1,
+  "GSK": 1,
+  "Hindustan Unilever / Unilever": 3,
+  "IDFC FIRST Bank": 2,
+  "Kenvue": 3,
+  "Lemon Tree Hotels": 3,
+  "Levi Strauss": 2,
+  "Mars": 3,
+  "Mastercard": 1,
+  "McKinsey & Company": 3,
+  "Medtronic": 1,
+  "Menzies Aviation": 3,
+  "Nike": 2,
+  "Oliver Wyman": 3,
+  "Pernod Ricard": 3,
+  "Pfizer": 1,
+  "Philips": 2,
+  "Procter & Gamble": 3,
+  "S&P Global": 2,
+  "Samsung India": 2,
+  "Shell": 2,
+  "Sodexo": 3,
+  "Sprinklr": 1,
+  "TCS": 3,
+  "Target India": 2,
+  "Times Internet": 1,
+  "Visa": 2
  },
  "last_checked": {
   "3M": "2026-11-29T06:51+00:00",
@@ -3719,6 +3783,7 @@
   "American Express": "2026-11-29T06:44+00:00",
   "Apple": "2026-11-29T06:37+00:00",
   "Asian Paints": "2026-11-29T03:06+00:00",
+  "AstraZeneca": "2026-11-29T10:30+00:00",
   "Ather Energy": "2026-11-29T06:40+00:00",
   "Atlassian": "2026-11-29T06:38+00:00",
   "Avendus": "2026-11-29T06:43+00:00",
@@ -3729,19 +3794,23 @@
   "Bajaj Finserv": "2026-11-29T06:42+00:00",
   "Bengaluru Airport (BIAL)": "2026-11-29T02:50+00:00",
   "BigBasket": "2026-11-29T06:36+00:00",
+  "BlackBuck": "2026-11-29T10:22+00:00",
   "BlackRock": "2026-11-29T06:44+00:00",
   "Blue Dart": "2026-11-29T06:55+00:00",
   "Booking.com": "2026-11-29T03:01+00:00",
   "Boston Consulting Group": "2026-11-29T02:24+00:00",
   "Britannia": "2026-11-29T03:03+00:00",
+  "CRISIL": "2026-11-29T10:12+00:00",
   "Capgemini": "2026-11-29T02:38+00:00",
   "Cargill": "2026-11-29T06:53+00:00",
   "Cars24": "2026-11-29T06:40+00:00",
   "Caterpillar": "2026-11-29T06:51+00:00",
+  "Cipla": "2026-11-29T10:25+00:00",
   "Cleartrip": "2026-11-29T03:00+00:00",
   "Club Mahindra (Mahindra Holidays)": "2026-11-29T02:58+00:00",
   "Colgate-Palmolive": "2026-11-29T03:03+00:00",
   "Cummins": "2026-11-29T06:51+00:00",
+  "DB Schenker": "2026-11-29T10:18+00:00",
   "DHL": "2026-11-29T06:56+00:00",
   "DMart (Avenue Supermarts)": "2026-11-29T06:28+00:00",
   "Dabur": "2026-11-29T03:02+00:00",
@@ -3749,6 +3818,7 @@
   "Delhivery": "2026-11-29T06:55+00:00",
   "Deutsche Bank": "2026-11-29T06:44+00:00",
   "Devyani International (KFC, Pizza Hut)": "2026-11-29T02:58+00:00",
+  "Dr. Reddy's": "2026-11-29T10:26+00:00",
   "EY": "2026-11-29T02:32+00:00",
   "Emami": "2026-11-29T03:05+00:00",
   "Emirates Group": "2026-11-29T02:52+00:00",
@@ -3789,13 +3859,17 @@
   "Kantar": "2026-11-29T02:47+00:00",
   "Kearney": "2026-11-29T02:28+00:00",
   "Kimberly-Clark": "2026-11-29T03:06+00:00",
+  "Kuehne+Nagel": "2026-11-29T10:18+00:00",
   "L'Or\u00e9al": "2026-11-29T03:05+00:00",
   "LVMH": "2026-11-29T06:35+00:00",
   "Larsen & Toubro": "2026-11-29T06:47+00:00",
   "Lenskart": "2026-11-29T06:22+00:00",
   "Lowe's India": "2026-11-29T06:32+00:00",
   "Lufthansa Group": "2026-11-29T02:52+00:00",
+  "Lupin": "2026-11-29T10:28+00:00",
+  "Maersk": "2026-11-29T10:15+00:00",
   "Mahindra Group": "2026-11-29T06:46+00:00",
+  "Mahindra Logistics": "2026-11-29T10:20+00:00",
   "MakeMyTrip": "2026-11-29T03:00+00:00",
   "Marico": "2026-11-29T06:17+00:00",
   "Maruti Suzuki": "2026-11-29T06:47+00:00",
@@ -3809,6 +3883,7 @@
   "Myntra": "2026-11-29T06:36+00:00",
   "Nestl\u00e9 India": "2026-11-29T03:02+00:00",
   "Netflix": "2026-11-29T06:38+00:00",
+  "Novartis": "2026-11-29T10:29+00:00",
   "Nykaa": "2026-11-29T06:21+00:00",
   "OYO": "2026-11-29T02:58+00:00",
   "Ola": "2026-11-29T06:38+00:00",
@@ -3819,6 +3894,7 @@
   "PhysicsWallah": "2026-11-29T06:41+00:00",
   "Pidilite": "2026-11-29T03:07+00:00",
   "Piramal Finance": "2026-11-29T06:43+00:00",
+  "Publicis Groupe": "2026-11-29T10:34+00:00",
   "Puma": "2026-11-29T06:35+00:00",
   "PwC India": "2026-11-29T02:29+00:00",
   "Qatar Airways": "2026-11-29T02:52+00:00",
@@ -3834,13 +3910,17 @@
   "SAP": "2026-11-29T06:37+00:00",
   "Safran": "2026-11-29T02:51+00:00",
   "Salesforce": "2026-11-29T06:37+00:00",
+  "Sanofi": "2026-11-29T10:30+00:00",
   "Schneider Electric": "2026-11-29T06:49+00:00",
   "ServiceNow": "2026-11-29T06:38+00:00",
+  "Shadowfax": "2026-11-29T10:22+00:00",
   "Siemens": "2026-11-29T06:49+00:00",
+  "Siemens Healthineers": "2026-11-29T10:32+00:00",
   "Singapore Airlines": "2026-11-29T02:52+00:00",
   "SpiceJet": "2026-11-29T02:49+00:00",
   "Spotify": "2026-11-29T06:38+00:00",
   "Standard Chartered": "2026-11-29T06:44+00:00",
+  "Sun Pharma": "2026-11-29T10:23+00:00",
   "Swiggy": "2026-11-29T02:59+00:00",
   "TVS Motor": "2026-11-29T06:48+00:00",
   "Tata Advanced Systems": "2026-11-29T02:52+00:00",
@@ -3860,8 +3940,10 @@
   "Titan Company": "2026-11-29T03:07+00:00",
   "Trent (Westside, Zudio)": "2026-11-29T06:27+00:00",
   "UBS": "2026-11-29T06:44+00:00",
+  "UPS": "2026-11-29T10:17+00:00",
   "Urban Company": "2026-11-29T06:38+00:00",
   "Vedanta": "2026-11-29T06:52+00:00",
+  "WPP (Ogilvy, GroupM)": "2026-11-29T10:32+00:00",
   "Walmart": "2026-11-29T06:30+00:00",
   "Westlife Foodworld (McDonald's)": "2026-11-29T02:58+00:00",
   "Wipro": "2026-11-29T02:43+00:00",
@@ -3903,6 +3985,14 @@
    "type": "page",
    "url": "https://careers.abb/global/en",
    "via": "page"
+  },
+  "Abbott": {
+   "checked": "2026-11-29",
+   "name": "Abbott",
+   "source_url": "https://www.jobs.abbott/",
+   "type": "workday",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers",
+   "via": "detected"
   },
   "Accenture": {
    "checked": "2026-11-29",
@@ -4073,6 +4163,15 @@
    "url": "https://www.asianpaints.com/careers.html",
    "via": "page"
   },
+  "AstraZeneca": {
+   "checked": "2026-11-29",
+   "name": "AstraZeneca",
+   "render": false,
+   "source_url": "https://careers.astrazeneca.com/",
+   "type": "page",
+   "url": "https://careers.astrazeneca.com/",
+   "via": "page"
+  },
   "Ather Energy": {
    "checked": "2026-11-29",
    "name": "Ather Energy",
@@ -4179,6 +4278,15 @@
    "url": "https://bigbasket.darwinbox.in/ms/candidate/careers",
    "via": "jobs link"
   },
+  "BlackBuck": {
+   "checked": "2026-11-29",
+   "name": "BlackBuck",
+   "render": true,
+   "source_url": "https://blackbuck.com/careers",
+   "type": "page",
+   "url": "https://blackbuck.com/careers",
+   "via": "page"
+  },
   "BlackRock": {
    "checked": "2026-11-29",
    "name": "BlackRock",
@@ -4240,6 +4348,15 @@
    "url": "https://www.britannia.co.in/careers",
    "via": "page"
   },
+  "CRISIL": {
+   "checked": "2026-11-29",
+   "name": "CRISIL",
+   "render": false,
+   "source_url": "https://www.crisil.com/en/home/careers.html",
+   "type": "page",
+   "url": "https://career.crisil.com/crisil/",
+   "via": "jobs link"
+  },
   "Capgemini": {
    "checked": "2026-11-29",
    "name": "Capgemini",
@@ -4275,6 +4392,15 @@
    "type": "page",
    "url": "https://careers.caterpillar.com/en/",
    "via": "page"
+  },
+  "Cipla": {
+   "checked": "2026-11-29",
+   "name": "Cipla",
+   "render": false,
+   "source_url": "https://www.cipla.com/careers",
+   "type": "page",
+   "url": "https://careers.cipla.com/",
+   "via": "jobs link"
   },
   "Citi": {
    "checked": "2026-11-29",
@@ -4328,6 +4454,15 @@
    "url": "https://careers.cummins.com/",
    "via": "page"
   },
+  "DB Schenker": {
+   "checked": "2026-11-29",
+   "name": "DB Schenker",
+   "render": true,
+   "source_url": "https://www.dbschenker.com/global/careers",
+   "type": "page",
+   "url": "https://www.dsv.com/en/careers?utm_source=schenker&utm_medium=301",
+   "via": "page"
+  },
   "DHL": {
    "checked": "2026-11-29",
    "name": "DHL",
@@ -4373,6 +4508,14 @@
    "url": "https://www.delhivery.com/skills-development-program",
    "via": "jobs link"
   },
+  "Dentsu": {
+   "checked": "2026-11-29",
+   "name": "Dentsu",
+   "source_url": "https://www.dentsu.com/careers",
+   "type": "workday",
+   "url": "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/DAN_GLOBAL",
+   "via": "detected"
+  },
   "Deutsche Bank": {
    "checked": "2026-11-29",
    "name": "Deutsche Bank",
@@ -4398,6 +4541,15 @@
    "type": "workday",
    "url": "https://diageo.wd3.myworkdayjobs.com/en-US/Diageo_Careers",
    "via": "detected"
+  },
+  "Dr. Reddy's": {
+   "checked": "2026-11-29",
+   "name": "Dr. Reddy's",
+   "render": true,
+   "source_url": "https://careers.drreddys.com/",
+   "type": "page",
+   "url": "https://careers.drreddys.com/",
+   "via": "page"
   },
   "Dream Sports (Dream11)": {
    "board": "dreamsports",
@@ -4458,6 +4610,14 @@
    "url": "https://expedia.wd108.myworkdayjobs.com/en-US/search",
    "via": "detected"
   },
+  "FedEx": {
+   "checked": "2026-11-29",
+   "name": "FedEx",
+   "source_url": "https://careers.fedex.com/",
+   "type": "workday",
+   "url": "https://fedex.wd1.myworkdayjobs.com/FXE-EU_External",
+   "via": "detected via jobs link"
+  },
   "Flipkart": {
    "checked": "2026-11-29",
    "name": "Flipkart",
@@ -4491,6 +4651,14 @@
    "url": "https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite",
    "via": "detected"
   },
+  "GE HealthCare": {
+   "checked": "2026-11-29",
+   "name": "GE HealthCare",
+   "source_url": "https://careers.gehealthcare.com/",
+   "type": "workday",
+   "url": "https://gehc.wd5.myworkdayjobs.com/en-US/GEHC_ExternalSite",
+   "via": "detected"
+  },
   "GMR Group (Airports)": {
    "checked": "2026-11-29",
    "name": "GMR Group (Airports)",
@@ -4499,6 +4667,14 @@
    "type": "page",
    "url": "https://careers.gmrgroup.in/",
    "via": "jobs link"
+  },
+  "GSK": {
+   "checked": "2026-11-29",
+   "name": "GSK",
+   "source_url": "https://jobs.gsk.com/",
+   "type": "workday",
+   "url": "https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers",
+   "via": "detected"
   },
   "Gartner": {
    "checked": "2026-11-29",
@@ -4863,6 +5039,15 @@
    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
    "via": "detected"
   },
+  "Kuehne+Nagel": {
+   "checked": "2026-11-29",
+   "name": "Kuehne+Nagel",
+   "render": true,
+   "source_url": "https://jobs.kuehne-nagel.com/",
+   "type": "page",
+   "url": "https://jobs.kuehne-nagel.com/global/en",
+   "via": "page"
+  },
   "L'Or\u00e9al": {
    "checked": "2026-11-29",
    "name": "L'Or\u00e9al",
@@ -4933,6 +5118,24 @@
    "url": "https://www.lufthansagroup.careers/de",
    "via": "page"
   },
+  "Lupin": {
+   "checked": "2026-11-29",
+   "name": "Lupin",
+   "render": true,
+   "source_url": "https://www.lupin.com/careers/",
+   "type": "page",
+   "url": "https://www.lupin.com/careers",
+   "via": "page"
+  },
+  "Maersk": {
+   "checked": "2026-11-29",
+   "name": "Maersk",
+   "render": false,
+   "source_url": "https://www.maersk.com/careers/vacancies",
+   "type": "page",
+   "url": "https://www.maersk.com/careers/vacancies",
+   "via": "page"
+  },
   "Mahindra Group": {
    "checked": "2026-11-29",
    "name": "Mahindra Group",
@@ -4940,6 +5143,15 @@
    "source_url": "https://www.mahindra.com/careers",
    "type": "page",
    "url": "https://jobs.mahindracareers.com/",
+   "via": "jobs link"
+  },
+  "Mahindra Logistics": {
+   "checked": "2026-11-29",
+   "name": "Mahindra Logistics",
+   "render": false,
+   "source_url": "https://mahindralogistics.com/careers/",
+   "type": "page",
+   "url": "https://mahindralogistics.com/work-with-us/",
    "via": "jobs link"
   },
   "MakeMyTrip": {
@@ -5099,6 +5311,15 @@
    "url": "https://nike.wd1.myworkdayjobs.com/nke",
    "via": "detected"
   },
+  "Novartis": {
+   "checked": "2026-11-29",
+   "name": "Novartis",
+   "render": false,
+   "source_url": "https://www.novartis.com/careers/career-search",
+   "type": "page",
+   "url": "https://www.novartis.com/careers/career-search",
+   "via": "page"
+  },
   "Nykaa": {
    "checked": "2026-11-29",
    "name": "Nykaa",
@@ -5186,6 +5407,14 @@
    "url": "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard",
    "via": "detected"
   },
+  "Pfizer": {
+   "checked": "2026-11-29",
+   "name": "Pfizer",
+   "source_url": "https://www.pfizer.com/about/careers",
+   "type": "workday",
+   "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
+   "via": "detected"
+  },
   "Philips": {
    "checked": "2026-11-29",
    "name": "Philips",
@@ -5236,6 +5465,15 @@
    "type": "workday",
    "url": "https://pg.wd5.myworkdayjobs.com/1000",
    "via": "detected"
+  },
+  "Publicis Groupe": {
+   "checked": "2026-11-29",
+   "name": "Publicis Groupe",
+   "render": false,
+   "source_url": "https://careers.publicisgroupe.com/",
+   "type": "page",
+   "url": "https://careers.publicisgroupe.com/jobs",
+   "via": "page"
   },
   "Puma": {
    "checked": "2026-11-29",
@@ -5396,6 +5634,15 @@
    "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers",
    "via": "detected via jobs link"
   },
+  "Sanofi": {
+   "checked": "2026-11-29",
+   "name": "Sanofi",
+   "render": false,
+   "source_url": "https://jobs.sanofi.com/",
+   "type": "page",
+   "url": "https://jobs.sanofi.com/en",
+   "via": "page"
+  },
   "Schneider Electric": {
    "checked": "2026-11-29",
    "name": "Schneider Electric",
@@ -5414,6 +5661,15 @@
    "url": "https://careers.servicenow.com/",
    "via": "page"
   },
+  "Shadowfax": {
+   "checked": "2026-11-29",
+   "name": "Shadowfax",
+   "render": false,
+   "source_url": "https://www.shadowfax.in/careers",
+   "type": "page",
+   "url": "https://www.shadowfax.in/careers",
+   "via": "page"
+  },
   "Shell": {
    "checked": "2026-11-29",
    "name": "Shell",
@@ -5430,6 +5686,15 @@
    "type": "page",
    "url": "https://jobs.siemens.com/en_US/externaljobs",
    "via": "page"
+  },
+  "Siemens Healthineers": {
+   "checked": "2026-11-29",
+   "name": "Siemens Healthineers",
+   "render": false,
+   "source_url": "https://jobs.siemens-healthineers.com/",
+   "type": "page",
+   "url": "https://careers.siemens-healthineers.com/global/en/apply?jobSeqNo=SHDSHWUSP101617EXTERNALENGLOBAL",
+   "via": "jobs link"
   },
   "Singapore Airlines": {
    "checked": "2026-11-29",
@@ -5474,6 +5739,15 @@
    "type": "page",
    "url": "https://jobs.standardchartered.com/",
    "via": "page"
+  },
+  "Sun Pharma": {
+   "checked": "2026-11-29",
+   "name": "Sun Pharma",
+   "render": false,
+   "source_url": "https://sunpharma.com/careers/",
+   "type": "page",
+   "url": "https://careers.sunpharma.com/",
+   "via": "jobs link"
   },
   "Swiggy": {
    "checked": "2026-11-29",
@@ -5654,6 +5928,15 @@
    "url": "https://www.ubs.com/global/en/careers.html",
    "via": "page"
   },
+  "UPS": {
+   "checked": "2026-11-29",
+   "name": "UPS",
+   "render": false,
+   "source_url": "https://www.jobs-ups.com/",
+   "type": "page",
+   "url": "https://www.jobs-ups.com/us/en/hourly-roles",
+   "via": "jobs link"
+  },
   "Uber": {
    "checked": "2026-11-29",
    "name": "Uber",
@@ -5687,6 +5970,15 @@
    "type": "workday",
    "url": "https://visa.wd5.myworkdayjobs.com/Visa",
    "via": "detected"
+  },
+  "WPP (Ogilvy, GroupM)": {
+   "checked": "2026-11-29",
+   "name": "WPP (Ogilvy, GroupM)",
+   "render": false,
+   "source_url": "https://www.wpp.com/careers",
+   "type": "page",
+   "url": "https://www.wpp.com/en/careers/search-and-apply",
+   "via": "jobs link"
   },
   "Walmart": {
    "checked": "2026-11-29",
