@@ -18,8 +18,15 @@ import requests
 log = logging.getLogger(__name__)
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-MAX_PAGE_CHARS = 60_000
-MAX_LINKS = 400
+MAX_PAGE_CHARS = 20_000   # smaller prompts go further on the free quota
+MAX_LINKS = 250
+
+
+def _error_message(resp) -> str:
+    try:
+        return resp.json()["error"]["message"][:300]
+    except Exception:
+        return resp.text[:300]
 
 
 class Gemini:
@@ -42,12 +49,14 @@ class Gemini:
         """Enabled and still has quota this run. When not, callers fall back to no-AI mode."""
         return self.enabled and not self.exhausted and self.calls < self.max_calls
 
-    def _ask_json(self, prompt: str, retries: int = 3):
+    def _ask_json(self, prompt: str):
+        if self.exhausted:
+            raise RuntimeError("Gemini quota already used up this run")
         body = {
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0},
         }
-        for attempt in range(retries):
+        for attempt in range(2):
             wait = self.min_gap - (time.time() - self._last_call)
             if wait > 0:
                 time.sleep(wait)
@@ -59,15 +68,28 @@ class Gemini:
                 timeout=90,
             )
             self.calls += 1
-            if resp.status_code == 429 and attempt < retries - 1:
-                time.sleep(20 * (attempt + 1))   # free-tier rate limit: wait and retry
-                continue
+            if resp.status_code == 429:
+                reason = _error_message(resp)
+                daily_or_zero = ("PerDay" in resp.text or "limit: 0" in resp.text
+                                 or "per day" in reason.lower())
+                if attempt == 0 and not daily_or_zero:
+                    time.sleep(15)          # per-minute limit: one short wait, then one retry
+                    continue
+                # Daily quota used up (or this project has no free quota): stop asking
+                # for the rest of the run so nothing else waits on Gemini.
+                self.exhausted = True
+                log.warning("Gemini quota reached; AI is off for the rest of this run. Google says: %s", reason)
+                raise RuntimeError("Gemini quota reached")
+            if resp.status_code in (400, 401, 403, 404):
+                self.exhausted = True       # bad key or model name: no point retrying
+                log.warning("Gemini error %s; AI is off for this run. Google says: %s",
+                            resp.status_code, _error_message(resp))
+                raise RuntimeError(f"Gemini error {resp.status_code}")
             resp.raise_for_status()
             data = resp.json()
             text = data["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(text)
-        self.exhausted = True
-        raise RuntimeError("Gemini quota used up for now; continuing without AI")
+        raise RuntimeError("Gemini: no answer")
 
     # ------------------------------------------------------------------
     def extract_jobs(self, company: str, url: str, page_text: str,

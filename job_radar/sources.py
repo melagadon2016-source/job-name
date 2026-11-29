@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import logging
 import re
+import time
 from urllib.parse import urljoin, urlparse
 
 import requests
@@ -26,10 +27,60 @@ HEADERS = {
 }
 
 
-def _get(url: str, **kw) -> requests.Response:
-    resp = requests.get(url, headers=HEADERS, timeout=TIMEOUT, **kw)
-    resp.raise_for_status()
-    return resp
+HOST_GAP_SECONDS = 1.5      # politeness: wait this long between requests to one host
+RETRY_STATUSES = {429, 500, 502, 503, 504}
+
+
+class FetchError(Exception):
+    """An HTTP error with its status code (0 = network problem)."""
+
+    def __init__(self, url: str, status: int, detail: str = ""):
+        self.url, self.status = url, status
+        super().__init__(f"{status or 'network error'} for {url}" + (f": {detail}" if detail else ""))
+
+
+_last_hit: dict[str, float] = {}
+
+
+def _pace(key: str, gap: float = HOST_GAP_SECONDS):
+    wait = gap - (time.time() - _last_hit.get(key, 0))
+    if wait > 0:
+        time.sleep(wait)
+    _last_hit[key] = time.time()
+
+
+def request(method: str, url: str, *, params=None, json=None, headers=None,
+            attempts: int = 3, pace_key: str | None = None, gap: float = HOST_GAP_SECONDS):
+    """GET/POST with per-host pacing. On 429/5xx it waits as the site asks
+    (Retry-After) and tries again a few times; then gives up for this run.
+    Raises FetchError for 4xx/5xx or network failure."""
+    hdrs = {**HEADERS, **(headers or {})}
+    key = pace_key or urlparse(url).netloc
+    for attempt in range(attempts):
+        _pace(key, gap)
+        try:
+            resp = requests.request(method, url, params=params, json=json, headers=hdrs,
+                                    timeout=TIMEOUT, allow_redirects=True)
+        except requests.RequestException as exc:
+            if attempt == attempts - 1:
+                raise FetchError(url, 0, str(exc)[:150]) from exc
+            time.sleep(3)
+            continue
+        if resp.status_code in RETRY_STATUSES and attempt < attempts - 1:
+            try:
+                wait = float(resp.headers.get("Retry-After", ""))
+            except ValueError:
+                wait = 10 * (attempt + 1)
+            time.sleep(min(max(wait, 3), 60))
+            continue
+        if resp.status_code >= 400:
+            raise FetchError(resp.url, resp.status_code)
+        return resp
+    raise FetchError(url, 0, "retries exhausted")
+
+
+def _get(url: str, **kw):
+    return request("GET", url, **kw)
 
 
 # --------------------------------------------------------------------------
@@ -173,26 +224,25 @@ def parse_workday_url(url: str) -> tuple[str, str, str]:
     return m["host"], m["tenant"], m["site"]
 
 
+WORKDAY_GAP_SECONDS = 3.0   # all *.myworkdayjobs.com sites share servers, so pace them together
+
+
 def fetch_workday(company: str, url: str, search: list[str] | None = None,
                   max_pages: int = 5) -> list[Job]:
     """Workday has no public API, but its careers pages load jobs from a JSON
-    endpoint. We call that endpoint directly. `search` terms are sent as
-    Workday's own search, which keeps big employers (thousands of jobs) cheap."""
+    endpoint. We call that endpoint directly, slowly. If Workday still answers
+    "too many requests", the company is skipped this run and retried next run.
+    `search` terms use Workday's own search, which keeps big employers cheap."""
     host, tenant, site = parse_workday_url(url)
     endpoint = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
-    terms = search or [""]
+    wd_headers = {"Content-Type": "application/json", "Accept": "application/json"}
     seen: dict[str, Job] = {}
-    for term in terms:
+    for term in (search or [""]):
         offset, limit = 0, 20  # Workday caps page size at 20
         for _ in range(max_pages):
-            resp = requests.post(
-                endpoint,
-                json={"appliedFacets": {}, "limit": limit, "offset": offset, "searchText": term},
-                headers={**HEADERS, "Content-Type": "application/json"},
-                timeout=TIMEOUT,
-            )
-            resp.raise_for_status()
-            data = resp.json()
+            data = request("POST", endpoint, headers=wd_headers, attempts=4,
+                           json={"appliedFacets": {}, "limit": limit, "offset": offset, "searchText": term},
+                           pace_key="workday", gap=WORKDAY_GAP_SECONDS).json()
             page = parse_workday(company, host, site, data)
             for job in page:
                 seen[job.job_id] = job
@@ -215,6 +265,43 @@ def parse_workday(company: str, host: str, site: str, data: dict) -> list[Job]:
             location=j.get("locationsText") or "",
             url=f"https://{host}/{site}{path}" if path else f"https://{host}/{site}",
             posted=j.get("postedOn") or "",   # e.g. "Posted Today", "Posted 3 Days Ago"
+        ))
+    return jobs
+
+
+# --------------------------------------------------------------------------
+# Amazon  — amazon.jobs has its own JSON search
+# --------------------------------------------------------------------------
+def fetch_amazon(company: str, country: str = "IND", max_pages: int = 5) -> list[Job]:
+    jobs: list[Job] = []
+    offset, limit = 0, 100
+    for _ in range(max_pages):
+        data = _get("https://www.amazon.jobs/en/search.json", params={
+            "normalized_country_code[]": country, "result_limit": limit,
+            "offset": offset, "sort": "recent"}).json()
+        page = parse_amazon(company, data)
+        jobs.extend(page)
+        offset += limit
+        if not page or offset >= int(data.get("hits") or 0):
+            break
+    return jobs
+
+
+def parse_amazon(company: str, data: dict) -> list[Job]:
+    jobs = []
+    for j in data.get("jobs", []):
+        jid = str(j.get("id_icims") or j.get("id") or "")
+        if not jid:
+            continue
+        path = j.get("job_path") or ""
+        jobs.append(Job(
+            company=company,
+            job_id=jid,
+            title=(j.get("title") or "").strip(),
+            location=j.get("normalized_location") or j.get("location") or "",
+            url=f"https://www.amazon.jobs{path}" if path else "https://www.amazon.jobs",
+            posted=j.get("posted_date") or "",
+            department=j.get("job_category") or "",
         ))
     return jobs
 
@@ -301,9 +388,11 @@ class Renderer:
             self._browser = self._pw.chromium.launch()
         page = self._browser.new_page(user_agent=HEADERS["User-Agent"])
         try:
-            page.goto(url, wait_until="domcontentloaded", timeout=45_000)
+            resp = page.goto(url, wait_until="domcontentloaded", timeout=30_000)
+            if resp is not None and resp.status >= 400:
+                raise FetchError(url, resp.status)
             try:
-                page.wait_for_load_state("networkidle", timeout=15_000)
+                page.wait_for_load_state("networkidle", timeout=12_000)
             except Exception:
                 pass  # some sites never go idle; what has loaded is enough
             return page.url, page.content()
@@ -354,7 +443,7 @@ def fetch_generic(company: str, url: str, render: bool = False,
                   keywords: list[str] | None = None, ai=None) -> list[Job]:
     try:
         html = fetch_page_html(url, render=render)
-    except requests.HTTPError:
+    except FetchError:
         if render:
             raise
         html = fetch_page_html(url, render=True)   # some sites refuse plain requests
@@ -408,6 +497,8 @@ def fetch_company(cfg: dict, include_keywords: list[str], ai=None) -> list[Job]:
         return fetch_ashby(name, cfg["board"])
     if kind == "smartrecruiters":
         return fetch_smartrecruiters(name, cfg["board"])
+    if kind == "amazon":
+        return fetch_amazon(name, cfg.get("country", "IND"), cfg.get("max_pages", 5))
     if kind == "oracle":
         return fetch_oracle(name, cfg["url"], cfg.get("max_pages", 5))
     if kind == "workday":

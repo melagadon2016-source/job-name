@@ -101,10 +101,13 @@ schedule:
 # --- Optional AI (free Gemini key; everything works without it) -------------
 ai:
   model: gemini-flash-latest     # change if Google renames its models
+  # If every Gemini call fails with "quota" (429) errors, your project's free
+  # quota is used up or zero. Delete the GEMINI_API_KEY secret: everything still
+  # works, careers pages are just read by keyword link-matching instead.
   extract_pages: true            # use AI to read "type: page" careers sites
   score_jobs: true               # ask AI to rate each new job's fit
   min_fit: 3                     # drop new jobs rated below this (1-5)
-  max_calls_per_run: 40          # stays inside the free daily quota; beyond it,
+  max_calls_per_run: 15          # stays inside the free daily quota; beyond it,
                                  # page sites use keyword link-matching instead
   min_seconds_between_calls: 5
   # Sent to Google with job titles. Keep it about roles, not personal details.
@@ -141,7 +144,7 @@ companies:
   - {name: "Bain & Company", sector: "Consulting & Professional Services", url: "https://www.bain.com/careers/find-a-role/"}
   - {name: "Kearney", sector: "Consulting & Professional Services", url: "https://www.kearney.com/careers"}
   - {name: "Accenture", sector: "Consulting & Professional Services", url: "https://www.accenture.com/in-en/careers/jobsearch"}
-  - {name: "Deloitte India", sector: "Consulting & Professional Services", url: "https://jobsindia.deloitte.com/"}
+  - {name: "Deloitte (USI, India offices)", sector: "Consulting & Professional Services", url: "https://usijobs.deloitte.com/careersUSI/SearchJobs"}
   - {name: "PwC India", sector: "Consulting & Professional Services", url: "https://www.pwc.in/careers.html"}
   - {name: "EY", sector: "Consulting & Professional Services", url: "https://careers.ey.com/ey/search/?q=&locationsearch=India"}
   - {name: "KPMG India", sector: "Consulting & Professional Services", url: "https://kpmg.com/in/en/careers.html"}
@@ -154,7 +157,7 @@ companies:
   - {name: "IBM", sector: "Consulting & Professional Services", url: "https://www.ibm.com/careers/search"}
   - {name: "Gartner", sector: "Consulting & Professional Services", url: "https://jobs.gartner.com/"}
   - {name: "Infosys", sector: "Consulting & Professional Services", url: "https://career.infosys.com/joblist"}
-  - {name: "TCS", sector: "Consulting & Professional Services", url: "https://ibegin.tcs.com/iBegin/"}
+  - {name: "TCS", sector: "Consulting & Professional Services", url: "https://ibegin.tcs.com/iBegin/", enabled: false}   # login-only portal
   - {name: "Wipro", sector: "Consulting & Professional Services", url: "https://careers.wipro.com/"}
   - {name: "HCLTech", sector: "Consulting & Professional Services", url: "https://www.hcltech.com/careers"}
   - {name: "Tech Mahindra", sector: "Consulting & Professional Services", url: "https://careers.techmahindra.com/"}
@@ -188,7 +191,7 @@ companies:
   - {name: "Etihad Airways", sector: "Aviation & Aerospace", url: "https://careers.etihad.com/"}
   - {name: "Lufthansa Group", sector: "Aviation & Aerospace", url: "https://www.lufthansagroup.careers/"}
   - {name: "Singapore Airlines", sector: "Aviation & Aerospace", url: "https://www.singaporeair.com/en_UK/sg/careers/"}
-  - {name: "Menzies Aviation", sector: "Aviation & Aerospace", url: "https://careers.menziesaviation.com/"}
+  - {name: "Menzies Aviation", sector: "Aviation & Aerospace", url: "https://menziesaviation.com/careers/"}
   - {name: "Air Works", sector: "Aviation & Aerospace", url: "https://www.airworks.in/careers"}
 
   # ===== Hospitality, Food Service & Travel =====
@@ -202,12 +205,12 @@ companies:
   - {name: "ITC Hotels", sector: "Hospitality, Food Service & Travel", url: "https://www.itchotels.com/in/en/careers"}
   - {name: "The Oberoi Group", sector: "Hospitality, Food Service & Travel", url: "https://www.oberoihotels.com/careers/"}
   - {name: "The Leela Palaces", sector: "Hospitality, Food Service & Travel", url: "https://www.theleela.com/careers"}
-  - {name: "Lemon Tree Hotels", sector: "Hospitality, Food Service & Travel", url: "https://www.lemontreehotels.com/careers"}
+  - {name: "Lemon Tree Hotels", sector: "Hospitality, Food Service & Travel", url: "https://careers.lemontreehotels.com/"}
   - {name: "Wyndham Hotels", sector: "Hospitality, Food Service & Travel", url: "https://careers.wyndhamhotels.com/"}
-  - {name: "Four Seasons", sector: "Hospitality, Food Service & Travel", url: "https://jobs.fourseasons.com/"}
+  - {name: "Four Seasons", sector: "Hospitality, Food Service & Travel", url: "https://careers.fourseasons.com/us/en/search-results"}
   - {name: "OYO", sector: "Hospitality, Food Service & Travel", url: "https://www.oyorooms.com/careers/"}
   - {name: "Club Mahindra (Mahindra Holidays)", sector: "Hospitality, Food Service & Travel", url: "https://www.clubmahindra.com/careers"}
-  - {name: "Sodexo", sector: "Hospitality, Food Service & Travel", url: "https://jobs.sodexo.com/"}
+  - {name: "Sodexo India", sector: "Hospitality, Food Service & Travel", url: "https://in.sodexo.com/careers.html"}
   - {name: "Jubilant FoodWorks (Domino's)", sector: "Hospitality, Food Service & Travel", url: "https://www.jubilantfoodworks.com/careers"}
   - {name: "Devyani International (KFC, Pizza Hut)", sector: "Hospitality, Food Service & Travel", url: "https://www.dil-rjcorp.com/careers"}
   - {name: "Westlife Foodworld (McDonald's)", sector: "Hospitality, Food Service & Travel", url: "https://www.westlife.co.in/careers.html"}
@@ -239,7 +242,7 @@ companies:
   - {name: "Reckitt", sector: "FMCG & Consumer Goods", url: "https://careers.reckitt.com/"}
   - {name: "Tata Consumer Products", sector: "FMCG & Consumer Goods", url: "https://www.tataconsumer.com/careers"}
   - {name: "Emami", sector: "FMCG & Consumer Goods", url: "https://www.emamiltd.in/careers"}
-  - {name: "Kenvue", sector: "FMCG & Consumer Goods", url: "https://careers.kenvue.com/"}
+  - {name: "Kenvue", sector: "FMCG & Consumer Goods", url: "https://jobs.kenvue.com/"}
   - {name: "L'Oréal", sector: "FMCG & Consumer Goods", url: "https://careers.loreal.com/"}
   - {name: "Haleon", sector: "FMCG & Consumer Goods", url: "https://careers.haleon.com/"}
   - {name: "Diageo India", sector: "FMCG & Consumer Goods", url: "https://www.diageo.com/en/careers"}
@@ -276,7 +279,7 @@ companies:
   - {name: "Puma", sector: "Retail, Fashion & E-commerce", url: "https://about.puma.com/en/careers"}
   - {name: "Levi Strauss", sector: "Retail, Fashion & E-commerce", url: "https://www.levistrauss.com/work-with-us/"}
   - {name: "LVMH", sector: "Retail, Fashion & E-commerce", url: "https://www.lvmh.com/join-us/our-job-offers"}
-  - {name: "Amazon", sector: "Retail, Fashion & E-commerce", url: "https://www.amazon.jobs/en/locations/india"}
+  - {name: "Amazon", sector: "Retail, Fashion & E-commerce", type: amazon}
   - {name: "Flipkart", sector: "Retail, Fashion & E-commerce", url: "https://www.flipkartcareers.com/"}
   - {name: "Myntra", sector: "Retail, Fashion & E-commerce", url: "https://careers.myntra.com/"}
   - {name: "Meesho", sector: "Retail, Fashion & E-commerce", url: "https://www.meesho.io/jobs"}
@@ -284,7 +287,7 @@ companies:
   - {name: "BigBasket", sector: "Retail, Fashion & E-commerce", url: "https://careers.bigbasket.com/"}
 
   # ===== Technology & Internet =====
-  - {name: "Google", sector: "Technology & Internet", url: "https://www.google.com/about/careers/applications/jobs/results/?location=India"}
+  - {name: "Google", sector: "Technology & Internet", url: "https://www.google.com/about/careers/applications/jobs/results?location=India"}
   - {name: "Microsoft", sector: "Technology & Internet", url: "https://jobs.careers.microsoft.com/global/en/search?lc=India"}
   - {name: "Meta", sector: "Technology & Internet", url: "https://www.metacareers.com/jobs"}
   - {name: "Apple", sector: "Technology & Internet", url: "https://jobs.apple.com/en-in/search"}

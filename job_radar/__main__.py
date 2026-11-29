@@ -14,6 +14,7 @@ from . import sources
 from .ai import Gemini
 from .discover import resolve
 from .filters import matches
+from .jobs_page import page_url, write_jobs_page
 from .notify import Notifier, format_job
 from .sources import fetch_company
 from .state import State
@@ -21,6 +22,13 @@ from .state import State
 log = logging.getLogger("job_radar")
 FAILURE_ALERT_AFTER = 3     # warn once a company has failed this many runs in a row
 REDETECT_AFTER_DAYS = 21    # re-check which platform a company uses this often
+
+
+def failure_reason(exc: Exception) -> str:
+    status = getattr(exc, "status", 0)
+    return {403: "blocks automated visitors", 429: "too many requests",
+            404: "careers page not found", 410: "careers page not found"}.get(
+        status, "couldn't open the site")
 
 
 def load_config(path: str) -> dict:
@@ -72,7 +80,7 @@ def run(cfg: dict, state: State, notifier: Notifier, ai: Gemini,
     deadline = time.time() + 60 * float(sched.get("max_run_minutes", 45))
     page_ai = ai if (ai.enabled and ai_cfg.get("extract_pages", True)) else None
 
-    new_jobs, seeded, warnings = [], [], []
+    new_jobs, seeded, manual = [], [], []
     companies = [c for c in cfg["companies"] if c.get("enabled", True)]
     if only:
         companies = [c for c in companies if c["name"].lower() == only.lower()]
@@ -100,10 +108,9 @@ def run(cfg: dict, state: State, notifier: Notifier, ai: Gemini,
                 continue
             jobs = fetch_company(rcfg, filters.get("include_keywords", []), page_ai)
         except Exception as exc:  # one broken site must not stop the rest
-            log.warning("%s: fetch failed: %s", name, exc)
-            if state.record_failure(name) == FAILURE_ALERT_AFTER:
-                warnings.append(f"⚠️ Couldn't read <b>{name}</b> for {FAILURE_ALERT_AFTER} runs "
-                                f"in a row ({type(exc).__name__}). Check its url in config.yaml.")
+            log.warning("%s: fetch failed: %s", name, str(exc).splitlines()[0][:200])
+            if state.record_failure(name, failure_reason(exc)) == FAILURE_ALERT_AFTER:
+                manual.append(name)
             continue
 
         if rcfg["type"] == "page":
@@ -111,9 +118,8 @@ def run(cfg: dict, state: State, notifier: Notifier, ai: Gemini,
         if not jobs and state.companies.get(name):
             # A site that suddenly shows zero jobs has usually changed, not emptied.
             log.warning("%s: 0 jobs returned (had some before); treating as a failure", name)
-            if state.record_failure(name) == FAILURE_ALERT_AFTER:
-                warnings.append(f"⚠️ <b>{name}</b> has returned 0 jobs for {FAILURE_ALERT_AFTER} "
-                                "runs. The site may have changed.")
+            if state.record_failure(name, "job list not found") == FAILURE_ALERT_AFTER:
+                manual.append(name)
             continue
 
         ok_count += 1
@@ -134,7 +140,7 @@ def run(cfg: dict, state: State, notifier: Notifier, ai: Gemini,
                 seeded.append(f"• {name}: {len(matched)} matching of {len(jobs)} open roles")
         else:
             new_jobs.extend(fresh)
-        state.update_company(name, [j.job_id for j in matched])
+        state.update_company(name, matched)
 
     sources.get_renderer().close()
 
@@ -152,14 +158,21 @@ def run(cfg: dict, state: State, notifier: Notifier, ai: Gemini,
             log.warning("AI scoring failed, sending new jobs unscored: %s", exc)
     new_jobs.sort(key=lambda j: (-int(scores.get(j.key, {}).get("fit", 0)), j.sector, j.company))
 
+    link = page_url()
+    see_all = [f'📋 <a href="{link}">See every open job with links</a>'] if link else []
     if new_jobs:
         header = f"<b>🆕 {len(new_jobs)} new job{'s' if len(new_jobs) != 1 else ''}</b>"
-        notifier.send(header, [format_job(j, scores.get(j.key)) for j in new_jobs])
+        notifier.send(header, [format_job(j, scores.get(j.key)) for j in new_jobs] + see_all)
     if seeded:
         notifier.send("<b>👀 Now tracking</b> (current openings saved; you'll get alerts for new ones)",
-                      seeded)
-    if warnings:
-        notifier.send("<b>Job Radar needs attention</b>", warnings)
+                      seeded + see_all)
+    if manual:
+        total = sum(1 for n in state.failures.values() if n >= FAILURE_ALERT_AFTER)
+        notifier.send(
+            f"<b>🔎 {len(manual)} more compan{'y' if len(manual) == 1 else 'ies'} to check yourself</b>",
+            [", ".join(manual) + " can't be read automatically (blocked or changed site).",
+             f"Your jobs page now has one-tap Google, LinkedIn and careers-page links for "
+             f"these and the other {total - len(manual)} — nothing to fix in config."] + see_all)
 
     log.info("Done: %d/%d companies read (%d page sites not due yet), %d new jobs, %d Gemini calls",
              ok_count, len(companies), skipped, len(new_jobs), ai.calls)
@@ -199,6 +212,10 @@ def main(argv: list[str] | None = None) -> int:
     code = run(cfg, state, notifier, ai, only=args.only, show_all=args.show_all)
     if not args.dry_run:
         state.save()
+        sectors = {c["name"]: c.get("sector", "") for c in cfg["companies"]}
+        n = write_jobs_page(state, sectors, companies=cfg["companies"],
+                            manual_after=FAILURE_ALERT_AFTER)
+        log.info("jobs.md: %d open matching jobs", n)
     return code
 
 
