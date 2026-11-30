@@ -83,12 +83,21 @@ def _get(url: str, **kw):
     return request("GET", url, **kw)
 
 
+def _plain_text(html: str) -> str:
+    """Job descriptions often come as HTML; keep just the words."""
+    if not html:
+        return ""
+    import html as _html
+    return " ".join(_html.unescape(re.sub(r"<[^>]+>", " ", html)).split())
+
+
 # --------------------------------------------------------------------------
 # Greenhouse  — careers URL looks like boards.greenhouse.io/<token>
 #               or job-boards.greenhouse.io/<token>
 # --------------------------------------------------------------------------
 def fetch_greenhouse(company: str, token: str) -> list[Job]:
-    data = _get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs").json()
+    data = _get(f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs",
+                params={"content": "true"}).json()
     return parse_greenhouse(company, data)
 
 
@@ -102,6 +111,7 @@ def parse_greenhouse(company: str, data: dict) -> list[Job]:
             location=(j.get("location") or {}).get("name", "") or "",
             url=j.get("absolute_url", ""),
             posted=(j.get("updated_at") or "")[:10],
+            extra={"desc": _plain_text(j.get("content", ""))},
         ))
     return jobs
 
@@ -134,6 +144,8 @@ def parse_lever(company: str, data: list) -> list[Job]:
             url=j.get("hostedUrl", ""),
             posted=posted,
             department=cats.get("team") or cats.get("department") or "",
+            extra={"desc": " ".join([j.get("descriptionPlain") or "", j.get("additionalPlain") or ""]
+                                    + [_plain_text(x.get("content", "")) for x in j.get("lists") or []])},
         ))
     return jobs
 
@@ -159,6 +171,7 @@ def parse_ashby(company: str, data: dict) -> list[Job]:
             url=j.get("jobUrl") or j.get("applyUrl") or "",
             posted=(j.get("publishedAt") or "")[:10],
             department=j.get("department") or "",
+            extra={"desc": j.get("descriptionPlain") or _plain_text(j.get("descriptionHtml", ""))},
         ))
     return jobs
 
@@ -302,6 +315,7 @@ def parse_amazon(company: str, data: dict) -> list[Job]:
             url=f"https://www.amazon.jobs{path}" if path else "https://www.amazon.jobs",
             posted=j.get("posted_date") or "",
             department=j.get("job_category") or "",
+            extra={"desc": _plain_text(j.get("basic_qualifications") or "")},
         ))
     return jobs
 
@@ -359,6 +373,7 @@ def parse_oracle(company: str, host: str, lang: str, site: str, data: dict) -> t
             url=f"https://{host}/hcmUI/CandidateExperience/{lang}/sites/{site}/job/{jid}",
             posted=(r.get("PostedDate") or "")[:10],
             department=r.get("JobFamily") or r.get("Organization") or "",
+            extra={"desc": _plain_text(r.get("ShortDescriptionStr") or "")},
         ))
     return jobs, int(search.get("TotalJobsCount") or len(jobs))
 

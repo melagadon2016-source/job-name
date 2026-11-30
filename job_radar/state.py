@@ -39,8 +39,10 @@ class State:
             entry = jobs.setdefault(jid, {"first_seen": today})
             entry["last_seen"] = today
             if not isinstance(item, str):   # keep details so jobs.md can link to it
+                from .filters import is_entry_level
                 entry.update({"title": item.title, "url": item.url,
-                              "location": item.location, "sector": item.sector})
+                              "location": item.location, "sector": item.sector,
+                              "entry": is_entry_level(item)})
         cutoff = (date.fromisoformat(today) - timedelta(days=FORGET_AFTER_DAYS)).isoformat()
         for jid in [j for j, e in jobs.items() if e.get("last_seen", today) < cutoff]:
             del jobs[jid]

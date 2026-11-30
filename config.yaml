@@ -57,19 +57,36 @@ filters:
     - leadership program
     - leadership programme
     - young leaders
-    - chief of staff
 
   # Skip a job if its title contains any of these.
   exclude_keywords:
-    - director
+    # seniority: roles that need years of full-time work experience
+    - senior
+    - sr
+    - lead
+    - principal
+    - staff
     - head
+    - director
     - vp
     - vice president
-    - principal
+    - avp
+    - general manager
+    - partner
+    - expert
+    - specialist ii
+    - manager ii
+    - manager iii
+    # not your track
     - intern
     - internship
     - software engineer
     - developer
+
+  # Drop jobs whose title or description asks for more years of full-time
+  # experience than this. (Descriptions are read for Greenhouse, Lever, Ashby,
+  # Amazon and Oracle jobs; other sites are judged on the title only.)
+  max_experience_years: 1
 
   # Keep jobs whose location mentions any of these. Jobs with no location,
   # or Workday's "2 Locations", are always kept. Delete the list to allow anywhere.

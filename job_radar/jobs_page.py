@@ -8,7 +8,7 @@ from urllib.parse import quote_plus
 
 from .state import State
 
-STILL_OPEN_DAYS = 3     # a job not seen for this long is treated as closed
+STILL_OPEN_DAYS = 2     # a job not seen for this long is treated as closed (or filtered out)
 NEW_DAYS = 3            # jobs first seen this recently get a 🆕
 
 
@@ -53,6 +53,7 @@ def write_jobs_page(state: State, sectors: dict[str, str], path: str = "jobs.md"
         title = _md(e.get("title")) or f"Job {e['id']}"
         link = f"[{title}]({e['url']})" if e.get("url") else title
         new = "🆕 " if e.get("first_seen", "") >= new_cutoff else ""
+        new += "🎓 " if e.get("entry") else ""
         who = f"**{_md(company)}** — " if show_company else ""
         loc = f" · {_md(e.get('location'))}" if e.get("location") else ""
         return f"- {new}{who}{link}{loc} · since {e.get('first_seen', '?')}"
@@ -64,7 +65,7 @@ def write_jobs_page(state: State, sectors: dict[str, str], path: str = "jobs.md"
         "# Job Radar — open jobs matching your filters",
         "",
         f"Updated {today_d.isoformat()} · **{len(rows)} jobs** at {n_companies} companies "
-        f"· 🆕 = found in the last {NEW_DAYS} days.",
+        f"· 🆕 = found in the last {NEW_DAYS} days · 🎓 = says fresher / trainee / graduate / entry-level.",
         "",
         "Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.",
         "",
@@ -72,6 +73,13 @@ def write_jobs_page(state: State, sectors: dict[str, str], path: str = "jobs.md"
         "",
     ]
     out += [line(c, e, show_company=True) for _, c, e in new_rows] or ["_Nothing new yet._"]
+
+    entry_rows = sorted((r for r in rows if r[2].get("entry")),
+                        key=lambda r: (r[2].get("first_seen", ""), r[1]), reverse=True)
+    out += ["", f"## 🎓 Fresher-friendly ({len(entry_rows)})", ""]
+    out += [line(c, e, show_company=True) for _, c, e in entry_rows] or [
+        "_None flagged right now. Everything below already excludes senior roles and "
+        "jobs asking for more experience than your limit._"]
 
     # Companies the agent can't read: give one-tap links to check them by hand.
     by_name = {c["name"]: c for c in (companies or [])}
@@ -96,7 +104,8 @@ def write_jobs_page(state: State, sectors: dict[str, str], path: str = "jobs.md"
         companies = by_sector[sector]
         out += ["", f"## {sector} ({sum(len(v) for v in companies.values())})"]
         for company in sorted(companies, key=str.lower):
-            jobs = sorted(companies[company], key=lambda e: e.get("first_seen", ""), reverse=True)
+            jobs = sorted(companies[company], key=lambda e: (bool(e.get("entry")), e.get("first_seen", "")),
+                          reverse=True)
             out += ["", f"### {_md(company)} ({len(jobs)})", ""]
             out += [line(company, e) for e in jobs]
     with open(path, "w") as f:
