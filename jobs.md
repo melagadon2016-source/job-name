@@ -1,20 +1,72 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-11-29 · **1147 jobs** at 92 companies · 🆕 = found in the last 3 days.
+Updated 2026-11-30 · **1199 jobs** at 99 companies · 🆕 = found in the last 3 days.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
-## 🆕 New in the last 3 days (1147)
+## 🆕 New in the last 3 days (1199)
 
+- 🆕 **Target India** — [Product Manager - Organic Social](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753) · Bangalore,India · since 2026-11-30
+- 🆕 **S&P Global** — [Operations Specialist, Operations](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Operations-Specialist--Operations_332688-2) · Gurugram, Haryana · since 2026-11-30
+- 🆕 **Marriott International** — [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26134073) · Haryana, India · since 2026-11-30
+- 🆕 **Levi Strauss** — [SALES STYLIST 10H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-10H-LFO-LA-ROCA_R-0160631) · since 2026-11-30
+- 🆕 **Levi Strauss** — [sales stylist contratto a chiamata](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-VENEZIA-CAMPO-SAN-LUCA-Venezia-Italy/sales-stylist-contratto-a-chiamata_R-0160585) · since 2026-11-30
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277730) · Delhi, India · since 2026-11-30
+- 🆕 **Kotak Mahindra Bank** — [Premier Relationship Manager_Digital Banking Kotak 811-Sales_Bhopal](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277731) · Bhopal, Madhya Pradesh, India · since 2026-11-30
+- 🆕 **Kotak Mahindra Bank** — [Elite Relationship Manager - WC_Working Capital-Sales_Nagpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277734) · Nagpur, Maharashtra, India · since 2026-11-30
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager-Product GRA_Sales-Regional sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277736) · Ahmedabad, Gujarat, India · since 2026-11-30
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Guwahati](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277737) · Guwahati, Assam, India · since 2026-11-30
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277738) · Hyderabad, Telangana, India · since 2026-11-30
+- 🆕 **KPMG India** — [Consultant : M&A Tech](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30042998) · Gurgaon, Haryana, India · since 2026-11-30
+- 🆕 **KPMG India** — [Associate Consultant - FDD](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30041475) · Mumbai, Maharashtra, India · since 2026-11-30
+- 🆕 **KPMG India** — [Consultant - Integration and Separation (M&A)](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30039986) · Mumbai, Maharashtra, India · since 2026-11-30
+- 🆕 **KPMG India** — [Junior Engineer AIS Platform and Support - Associate Consultant - MFT - KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040616) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Senior Engineer AIS Release and Deployment - Consultant - MFT - KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040621) · Noida, Uttar Pradesh, India · since 2026-11-30
+- 🆕 **KPMG India** — [Global Immigration : Associate Consultant - Australia Inbound Immigration](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30033193) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Global Immigration : Associate Consultant - Australia Inbound Immigration](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30033219) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [AI Engineer  - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028615) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Azure Data Engineer - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30030221) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Azure Data Engineer - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30030222) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Cyber IAM-Associate Consultant-KDN](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028066) · Hyderabad, Telangana, India · since 2026-11-30
+- 🆕 **KPMG India** — [Cyber IAM-Associate Consultant-KDN](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028064) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Azure Cloud Operations Engineer - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028729) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Cyber_MS_MDR - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30027722) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **KPMG India** — [Cyber_MS_MDR - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30027248) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 **IBM** — [Data & Analytics Data Scientist-Artificial Intelligence Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130290&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Business Transformation Consultant-Finance Transformation Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130526&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130547&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130557&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Technical Consultant-AI Integration Professional PUNE, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131462&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Package Consultant-SAP BTP Professional Hyderabad, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131486&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Enterprise Operations Finance & Admin Business Analyst - RTR (Japanese Bilingual) Professional PETALING JAYA, MY](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132646&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134322&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Package Consultant-SAP Application Extensions Professional BHUBANESWAR, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136031&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Package Consultant-Workday Benefits & Compensation Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136383&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Data & Analytics Data Engineer-Data Platforms-SnowFlake Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138148&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Consulting Package Consultant-SAP HANA SCM EWM Professional PUNE, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138466&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **IBM** — [Enterprise Operations PROCESS DELIVERY SPECIALIST-RECORD TO REPORT Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137364&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 **Gartner** — [Sr Data Analyst (Advanced Analytics + LLM/GenAI)](https://jobs.gartner.com/jobs/job/113569-sr-data-analyst-advanced-analytics-llm-genai/) · since 2026-11-30
+- 🆕 **GSK** — [Associate - Skills and Learning Operations](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Associate---Skills-and-Learning-Operations_452377) · Bengaluru Luxor North Tower · since 2026-11-30
+- 🆕 **GSK** — [Logistics Process Manager – Manufacturing Warehouse (18-Month Secondment)](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Logistics-Process-Manager---Manufacturing-Warehouse--18-Month-Secondment-_451483-2) · 5 Locations · since 2026-11-30
+- 🆕 **GE Aerospace** — [Legacy Military Programs Sales Manager](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Brindisi/Legacy-Military-Programs-Sales-Manager_R5043656-1) · 3 Locations · since 2026-11-30
+- 🆕 **EXL** — [Transformation Solution Consultant](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19328) · Pune, Maharashtra, India · since 2026-11-30
+- 🆕 **EXL** — [Associate - Business Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/21878) · Gurugram, Haryana, India · since 2026-11-30
+- 🆕 **Boeing** — [Senior Business Operations Specialist](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Senior-Business-Operations-Specialist_JR2026526587-2) · IND - Bangalore, India · since 2026-11-30
+- 🆕 **Boeing** — [Estimating & Pricing - Senior Manager](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Estimating---Pricing---Senior-Manager_JR2026530759) · IND - Bangalore, India · since 2026-11-30
+- 🆕 **Adobe** — [Group Manager, Global Customer Operations & Growth](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Group-Manager--Global-Customer-Operations---Growth_R171692) · 2 Locations · since 2026-11-30
+- 🆕 **Adobe** — [Solutions Consulting Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Solutions-Consulting-Manager_R173687) · 3 Locations · since 2026-11-30
+- 🆕 **Adobe** — [Group Manager, Product Marketing - Creative Cloud Portfolio and Monetization](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/Group-Manager--Product-Marketing_R171707) · 5 Locations · since 2026-11-30
+- 🆕 **Adobe** — [Procurement - Technology - Cloud Category Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/Procurement---Technology---Cloud-Category-Manager_R166065) · 2 Locations · since 2026-11-30
+- 🆕 **Abbott** — [Territory Sales Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/INDIA---ODISHA---BHUBANESWAR/Territory-Sales-Manager_31168292) · INDIA - ODISHA - BHUBANESWAR · since 2026-11-30
 - 🆕 **upGrad** — Job 2bbd8266eea77320 · since 2026-11-29
 - 🆕 **Zoho** — Job db4113fb9e994f0e · since 2026-11-29
 - 🆕 **Zerodha** — Job c8a7fa95c41fb30f · since 2026-11-29
-- 🆕 **ZS Associates** — Job 2f73683eecf19c93 · since 2026-11-29
-- 🆕 **ZS Associates** — Job 3116b3d3f7163b82 · since 2026-11-29
-- 🆕 **ZS Associates** — Job 3987306c6005afa4 · since 2026-11-29
-- 🆕 **ZS Associates** — Job 745da22485ad4586 · since 2026-11-29
-- 🆕 **ZS Associates** — Job 9d0f33e093a0b5a5 · since 2026-11-29
-- 🆕 **ZS Associates** — Job c3499424cda25b05 · since 2026-11-29
+- 🆕 **ZS Associates** — [Decision Analytics Lead - Supply Chain Planning](https://jobs.zs.com/all/jobs/90168?lang=en-us) · since 2026-11-29
+- 🆕 **ZS Associates** — [Decision Analytics Associate Consultant (CMC - In-silico)](https://jobs.zs.com/all/jobs/89136?lang=en-us) · since 2026-11-29
+- 🆕 **ZS Associates** — [EDGE Decision Analytics - Analyst I](https://jobs.zs.com/all/jobs/88618?lang=en-us) · since 2026-11-29
+- 🆕 **ZS Associates** — [Decision Analytics Consultant - Forecasting](https://jobs.zs.com/all/jobs/24154?lang=en-us) · since 2026-11-29
+- 🆕 **ZS Associates** — [AI Strategy Consultant](https://jobs.zs.com/all/jobs/32710?lang=en-us) · since 2026-11-29
+- 🆕 **ZS Associates** — [Business Technology Solutions Consultant](https://jobs.zs.com/all/jobs/89571?lang=en-us) · since 2026-11-29
 - 🆕 **Walmart** — Job 2ba488cf0fd4e242 · since 2026-11-29
 - 🆕 **Urban Company** — Job 0a4dff1159be0893 · since 2026-11-29
 - 🆕 **Urban Company** — Job 52fa6216982332dd · since 2026-11-29
@@ -33,7 +85,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **UBS** — Job 94b18d00ee4d8369 · since 2026-11-29
 - 🆕 **Titan Company** — Job 89e7a1f3696e6eb7 · since 2026-11-29
 - 🆕 **Titan Company** — Job b15e76e2c7b2546e · since 2026-11-29
-- 🆕 **The Leela Palaces** — Job a589aa9443d8995f · since 2026-11-29
+- 🆕 **The Leela Palaces** — [Responsible Supply Chain](https://www.theleela.com/responsible-sourcing) · since 2026-11-29
 - 🆕 **Tata Steel** — Job 16dabffc7f409bb0 · since 2026-11-29
 - 🆕 **Tata Steel** — Job 542267304dbd13c1 · since 2026-11-29
 - 🆕 **Tata Steel** — Job b87abb2784716899 · since 2026-11-29
@@ -59,12 +111,12 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Schneider Electric** — Job 2acdc41d6ef9e056 · since 2026-11-29
 - 🆕 **Sanofi** — Job 07d04b09e8437ed4 · since 2026-11-29
 - 🆕 **SAP** — Job 589b0dae1c8dc74a · since 2026-11-29
-- 🆕 **Rolls-Royce** — Job 01cd66753a7cf2a9 · since 2026-11-29
-- 🆕 **Rolls-Royce** — Job b7d7d117ffc69b2f · since 2026-11-29
-- 🆕 **Rolls-Royce** — Job f527b40d9d859745 · since 2026-11-29
-- 🆕 **Roland Berger** — Job 3d86cb2d4ddcdabf · since 2026-11-29
-- 🆕 **Roland Berger** — Job 5856b8f54c914dd5 · since 2026-11-29
-- 🆕 **Roland Berger** — Job acdee5042cb37fe7 · since 2026-11-29
+- 🆕 **Rolls-Royce** — [Supply Chain & Procurement](https://careers.rolls-royce.com/en/professionals/supply-chain-and-procurement) · since 2026-11-29
+- 🆕 **Rolls-Royce** — [Sales & Marketing](https://careers.rolls-royce.com/en/professionals/sales-and-marketing) · since 2026-11-29
+- 🆕 **Rolls-Royce** — [Sales](https://careers.rolls-royce.com/en/jobs?department=Customer+Management) · since 2026-11-29
+- 🆕 **Roland Berger** — [Consulting: Career Starter](https://www.rolandberger.com/en/join/join-us/career-starter) · since 2026-11-29
+- 🆕 **Roland Berger** — [Forbes World's Best Management Consulting Firms 2026](https://www.forbes.com/lists/worlds-best-management-consulting-firms/) · since 2026-11-29
+- 🆕 **Roland Berger** — [Consulting: Professionals](https://www.rolandberger.com/en/join/join-us/professionals) · since 2026-11-29
 - 🆕 **Razorpay** — [Product Manager II](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005) · Bengaluru · since 2026-11-29
 - 🆕 **Razorpay** — [Senior Associate - Corporate Strategy](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4725604005) · Bengaluru · since 2026-11-29
 - 🆕 **Razorpay** — [Product Manager II - Ads](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4729533005) · Bengaluru · since 2026-11-29
@@ -74,13 +126,13 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Razorpay** — [Product Manager II](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4751768005) · Bengaluru · since 2026-11-29
 - 🆕 **Razorpay** — [Associate, Business Operations](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757678005) · Bengaluru · since 2026-11-29
 - 🆕 **Razorpay** — [Manager, Product Marketing](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4758202005) · Bengaluru · since 2026-11-29
-- 🆕 **PwC India** — Job 57545dd15ebabacd · since 2026-11-29
-- 🆕 **PwC India** — Job 7ba0651f6964041c · since 2026-11-29
-- 🆕 **PwC India** — Job 7e980f194d568f3b · since 2026-11-29
-- 🆕 **PwC India** — Job 9f9feb0ca17169e0 · since 2026-11-29
-- 🆕 **PwC India** — Job ab87689ee11f7150 · since 2026-11-29
-- 🆕 **PwC India** — Job b269d5471c0626bd · since 2026-11-29
-- 🆕 **PwC India** — Job bd8d868f99aaa4d5 · since 2026-11-29
+- 🆕 **PwC India** — [Data and Analytics](https://www.pwc.in/consulting/technology/data-and-analytics.html) · since 2026-11-29
+- 🆕 **PwC India** — [Consulting](https://www.pwc.in/consulting.html) · since 2026-11-29
+- 🆕 **PwC India** — [Climate and energy consulting](https://www.pwc.in/consulting/esg-consulting.html) · since 2026-11-29
+- 🆕 **PwC India** — [Search Strategy& jobs](https://www.strategyand.pwc.com/us/en/careers.html) · since 2026-11-29
+- 🆕 **PwC India** — [Exit planning](https://www.pwc.in/industries/private-equity/exit-planning.html) · since 2026-11-29
+- 🆕 **PwC India** — [Strategy Consulting](https://www.strategyand.pwc.com/in/en.html) · since 2026-11-29
+- 🆕 **PwC India** — [Technology Consulting](https://www.pwc.in/consulting/technology.html) · since 2026-11-29
 - 🆕 **Publicis Groupe** — Job 326f9d8675c0b625 · since 2026-11-29
 - 🆕 **PhonePe** — [Customer experience specialist, Stock Broking](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000002067) · Bengaluru, Karnataka, India · since 2026-11-29
 - 🆕 **PhonePe** — [Business Operations Analyst](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000002566) · Bengaluru, Karnataka, India · since 2026-11-29
@@ -270,22 +322,22 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Marriott International** — [Asst Mgr-Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155877) · Haryana, India · since 2026-11-29
 - 🆕 **Mahindra Group** — Job 0e2b943ccc2ed57f · since 2026-11-29
 - 🆕 **Mahindra Group** — Job 39e5f4987a32161b · since 2026-11-29
-- 🆕 **Lufthansa Group** — Job 572241853cd3d2a1 · since 2026-11-29
+- 🆕 **Lufthansa Group** — [Mit Sicherheit ans Ziel: Airline Consulting trifft IT-Security](https://blog.lufthansagroup.careers/mit-sicherheit-ans-ziel-airline-consulting-trifft-it-security/) · since 2026-11-29
 - 🆕 **Lowe's India** — Job 9af763479d472c57 · since 2026-11-29
 - 🆕 **Lowe's India** — Job f739b998c3f43b7d · since 2026-11-29
-- 🆕 **Levi Strauss** — [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0160359-1) · since 2026-11-29
-- 🆕 **Levi Strauss** — [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0159524) · since 2026-11-29
 - 🆕 **Levi Strauss** — [Beyond Yoga Part Time Sales Stylist](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Los-Angeles-CA-USA-BY-L704/Beyond-Yoga-Part-Time-Sales-Stylist_R-0155834) · since 2026-11-29
-- 🆕 **Levi Strauss** — [Operations Manager](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-CHESTER-CHESHIRE-OAKS-DESIGNER-OUTLET-Ellesmere-Port-United-Kingdom/Operations-Manager_R-0160507) · since 2026-11-29
-- 🆕 **Levi Strauss** — [SALES STYLIST 24H](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-GOYA-Madrid-Spain/SALES-STYLIST-24H_R-0160706) · since 2026-11-29
+- 🆕 **Levi Strauss** — [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0159524) · since 2026-11-29
+- 🆕 **Levi Strauss** — [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0160359-1) · since 2026-11-29
 - 🆕 **Levi Strauss** — [Sales Stylist - Part Time](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-MILANO-OREFICI-Milan-Italy/Sales-Stylist---Part-Time_R-0160455) · since 2026-11-29
-- 🆕 **Levi Strauss** — [SALES STYLIST 10H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-10H-LFO-LA-ROCA_R-0160632) · since 2026-11-29
-- 🆕 **Levi Strauss** — [Sales Stylist Full Time](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-ATHENS-DESIGNER-OUTLET-Spata-Greece/Sales-Stylist-Full-Time_R-0160630) · since 2026-11-29
+- 🆕 **Levi Strauss** — [Operations Manager](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-CHESTER-CHESHIRE-OAKS-DESIGNER-OUTLET-Ellesmere-Port-United-Kingdom/Operations-Manager_R-0160507) · since 2026-11-29
 - 🆕 **Levi Strauss** — [Seasonal Store Sales Associate](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Sherway-Gardens-Toronto-ON-CAN/Seasonal-Store-Sales-Associate_R-0160568) · since 2026-11-29
-- 🆕 **Levi Strauss** — [Sales Stylist – Contratto a chiamata](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-SICILIA-VILLAGE-Agira-Italy/Sales-Stylist---Contratto-a-chiamata_R-0160610) · since 2026-11-29
+- 🆕 **Levi Strauss** — [Sales Stylist/ Verkäufer auf geringfügiger Basis (für Minijobber)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/DEU-LS-Schwerin/Sales-Stylist--Verkufer-auf-geringfgiger-Basis--fr-Minijobber-_R-0160594) · since 2026-11-29
 - 🆕 **Levi Strauss** — [Sales Stylist in Vollzeit (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-BOCHUM-RUHR-PARK-Bochum-Germany/Sales-Stylist-in-Vollzeit--m-w-d-_R-0160603) · since 2026-11-29
 - 🆕 **Levi Strauss** — [SALES STYLIST 15H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-15H-LFO-LA-ROCA_R-0160604) · since 2026-11-29
-- 🆕 **Levi Strauss** — [Sales Stylist/ Verkäufer auf geringfügiger Basis (für Minijobber)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/DEU-LS-Schwerin/Sales-Stylist--Verkufer-auf-geringfgiger-Basis--fr-Minijobber-_R-0160594) · since 2026-11-29
+- 🆕 **Levi Strauss** — [Sales Stylist – Contratto a chiamata](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-SICILIA-VILLAGE-Agira-Italy/Sales-Stylist---Contratto-a-chiamata_R-0160610) · since 2026-11-29
+- 🆕 **Levi Strauss** — [Sales Stylist Full Time](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-ATHENS-DESIGNER-OUTLET-Spata-Greece/Sales-Stylist-Full-Time_R-0160630) · since 2026-11-29
+- 🆕 **Levi Strauss** — [SALES STYLIST 10H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-10H-LFO-LA-ROCA_R-0160632) · since 2026-11-29
+- 🆕 **Levi Strauss** — [SALES STYLIST 24H](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-GOYA-Madrid-Spain/SALES-STYLIST-24H_R-0160706) · since 2026-11-29
 - 🆕 **L'Oréal** — Job 4a60383c286803dc · since 2026-11-29
 - 🆕 **L'Oréal** — Job a0ea948fef9cfa26 · since 2026-11-29
 - 🆕 **L'Oréal** — Job a191e13020b9237f · since 2026-11-29
@@ -458,15 +510,15 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Kaithal](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277718) · Kaithal, Haryana, India · since 2026-11-29
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager-ALAP_LAP Vishwas-Sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277723) · Pune, Maharashtra, India · since 2026-11-29
 - 🆕 **Kotak Mahindra Bank** — [Credit Product Manager_Commercial Vehicle (CV)-Retail-Credit Common Cost Allocation_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277724) · Thane, Maharashtra, India · since 2026-11-29
-- 🆕 **Kearney** — Job 1b09bcb332a7abf0 · since 2026-11-29
-- 🆕 **Kearney** — Job 6807fe31c62deeaa · since 2026-11-29
-- 🆕 **Kearney** — Job 7c7b0f795114380e · since 2026-11-29
-- 🆕 **Kearney** — Job 985aaba2ea1918f7 · since 2026-11-29
-- 🆕 **Kearney** — Job c6b0e182ec36e1cb · since 2026-11-29
-- 🆕 **Kearney** — Job c8b7a8e141e5bab4 · since 2026-11-29
-- 🆕 **Kearney** — Job e635b123519a1241 · since 2026-11-29
-- 🆕 **Kearney** — Job ef25f47aac2115e5 · since 2026-11-29
-- 🆕 **Kantar** — Job 54130e62d7eb91c7 · since 2026-11-29
+- 🆕 **Kearney** — [Kearney Associate, Digital Operations, Supply Chain Design & Optimization](https://kearney.recsolu.com/jobs/1T_5zCIA_duB-Q74pb7hAQ?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 **Kearney** — [Consultant, Kearney Activate - Prokura](https://kearney.recsolu.com/jobs/HPqwrcq7Kq59Yz_QKpyV4g?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 **Kearney** — [Consulting/Non-Consulting](https://kearney.recsolu.com/job_boards/1#collapse-513) · since 2026-11-29
+- 🆕 **Kearney** — [Prokura France 2027 - Senior Consultant](https://kearney.recsolu.com/jobs/UNUuLOJ8aghyLY3zAOF0FA?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 **Kearney** — [Kearney Strategic Operations End-to-End Associate](https://kearney.recsolu.com/jobs/ILF8XA5SQkiEw3ugUd-4SA?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 **Kearney** — [Kearney Foresight Senior Business Analyst / Associate](https://kearney.recsolu.com/jobs/eVRAFBgiU2dZU3ICKnVwdA?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 **Kearney** — [Kearney Bogotá Senior Business Analyst](https://kearney.recsolu.com/jobs/l_pG5fHbeLAZKkjxUfVfTw?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 **Kearney** — [Kearney Manager, Digital Operations, Supply Chain Design & Optimization](https://kearney.recsolu.com/jobs/A76oF2GWzNWY5IpNh7pDZw?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 **Kantar** — [app-static.turtl.co js.hs-analytics.net 2](https://www.kantar.com/404) · since 2026-11-29
 - 🆕 **KPMG India** — [Junior Engineer AIS Integration Support - Associate Consultant - MFT - KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040619) · Bangalore, Karnataka, India · since 2026-11-29
 - 🆕 **KPMG India** — [Manager - GTS - Data and Analytics Methodology team member](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30041139) · Hyderabad, Telangana, India · since 2026-11-29
 - 🆕 **KPMG India** — [Assistant Manager : Financial Transformation (M&A)](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30045200) · Gurgaon, Haryana, India · since 2026-11-29
@@ -618,24 +670,24 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **IKEA** — Job c879e5aebe073091 · since 2026-11-29
 - 🆕 **IBM** — Job 000ae9f5ee5cb9e1 · since 2026-11-29
 - 🆕 **IBM** — Job 090ee09ff7d21ce6 · since 2026-11-29
-- 🆕 **IBM** — Job 0de5a704e51fa859 · since 2026-11-29
+- 🆕 **IBM** — [Consulting Business Analyst - Banking Professional BANGKOK, TH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130451&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 **IBM** — Job 1b41d72f179df318 · since 2026-11-29
 - 🆕 **IBM** — Job 1d6e74fd22056d50 · since 2026-11-29
-- 🆕 **IBM** — Job 24dbcd4324f66a08 · since 2026-11-29
+- 🆕 **IBM** — [Consulting Security Consultant-Data Security Professional MUMBAI, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134219&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 **IBM** — Job 31f8bf2c2315fe8a · since 2026-11-29
 - 🆕 **IBM** — Job 3afaacd4a85a39a8 · since 2026-11-29
-- 🆕 **IBM** — Job 4249d7374a23b89a · since 2026-11-29
+- 🆕 **IBM** — [Consulting Application Consultant-AWS Cloud Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133206&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 **IBM** — Job 5537ff2eb02717b3 · since 2026-11-29
 - 🆕 **IBM** — Job 6aff880482c16047 · since 2026-11-29
 - 🆕 **IBM** — Job 70942246036fedc0 · since 2026-11-29
 - 🆕 **IBM** — Job 77f0f8f19a7937fd · since 2026-11-29
-- 🆕 **IBM** — Job 7c7713faf01eae45 · since 2026-11-29
+- 🆕 **IBM** — [Consulting Senior Managing Consultant - Warehousing & Logistics Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133466&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 **IBM** — Job 930ef20c006a30a6 · since 2026-11-29
 - 🆕 **IBM** — Job b236d0d08b3a7001 · since 2026-11-29
 - 🆕 **IBM** — Job ba76b4c011a6a6dd · since 2026-11-29
 - 🆕 **IBM** — Job c677dc6ae875b6cf · since 2026-11-29
-- 🆕 **IBM** — Job edaa632aaed6c77c · since 2026-11-29
-- 🆕 **IBM** — Job f3eaabfb45bcfad8 · since 2026-11-29
+- 🆕 **IBM** — [Data & Analytics Data Warehouse Engineer Professional QUEZON CITY, PH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133581&source=WEB_Search_NA) · since 2026-11-29
+- 🆕 **IBM** — [Consulting Technical Consultant-AI Integration Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132337&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 **Hyatt** — Job 3e6c9d5063dfb395 · since 2026-11-29
 - 🆕 **Hyatt** — Job 4732f758e1b16464 · since 2026-11-29
 - 🆕 **Hyatt** — Job 666ff08321c0af09 · since 2026-11-29
@@ -666,21 +718,21 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Godrej Enterprises** — Job 8a85e8fbf9808983 · since 2026-11-29
 - 🆕 **Godrej Enterprises** — Job 9af67f7c0a21d954 · since 2026-11-29
 - 🆕 **Godrej Enterprises** — Job dfcf8bc58521e4ef · since 2026-11-29
-- 🆕 **Genpact** — Job JR10026254 · since 2026-11-29
-- 🆕 **Genpact** — Job JR10029850 · since 2026-11-29
-- 🆕 **Genpact** — Job JR10034134 · since 2026-11-29
-- 🆕 **Genpact** — Job JR10035321 · since 2026-11-29
-- 🆕 **Genpact** — Job JR10037064 · since 2026-11-29
-- 🆕 **Gartner** — Job 0d7747ecde892605 · since 2026-11-29
-- 🆕 **Gartner** — Job 11fa08694a110cbf · since 2026-11-29
-- 🆕 **Gartner** — Job 147bc732e91d0e02 · since 2026-11-29
-- 🆕 **Gartner** — Job 17f22b1ef35c5320 · since 2026-11-29
-- 🆕 **Gartner** — Job 2e7dd9cbaefcddae · since 2026-11-29
+- 🆕 **Genpact** — [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Consultant---Enterprise-Risk-Advisory-4B_JR10026254) · 1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon · since 2026-11-29
+- 🆕 **Genpact** — [Associate Consultant - Enterprise Risk Advisory 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Associate-Consultant---Enterprise-Risk-Advisory-4A_JR10029850) · 1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon · since 2026-11-29
+- 🆕 **Genpact** — [Lead Business Analyst 4D](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Lead-Business-Analyst-4D_JR10034134) · 1401-GIPL: The Square, 4th Floor, Andheri East, Mumbai · since 2026-11-29
+- 🆕 **Genpact** — [Specialist - Sales Support 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Specialist---Sales-Support-4A_JR10035321-1) · 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad · since 2026-11-29
+- 🆕 **Genpact** — [Analyst, Domain Analytics, SCM 5B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Analyst--Domain-Analytics--SCM-5B_JR10037064) · 1401-G-India: 14-45, Uppal, STPI, Hyderabad · since 2026-11-29
+- 🆕 **Gartner** — [Global Technology Sales, Senior Recruiter, Public Sector](https://jobs.gartner.com/jobs/job/116383-global-technology-sales-senior-recruiter-public-sector/) · since 2026-11-29
+- 🆕 **Gartner** — [Business Development Manager](https://jobs.gartner.com/jobs/job/111217-business-development-manager/) · since 2026-11-29
+- 🆕 **Gartner** — [Business Development Executive (Large Enterprise), Gartner for Legal, Risk & Compliance](https://jobs.gartner.com/jobs/job/99729-business-development-executive-large-enterprise-gartner-for-legal-risk-compliance/) · since 2026-11-29
+- 🆕 **Gartner** — [Business Development Executive (Mid-Size Enterprise), Gartner for Legal, Risk and Compliance Leaders](https://jobs.gartner.com/jobs/job/115916-business-development-executive-mid-size-enterprise-gartner-for-legal-risk-and-compliance-leaders/) · since 2026-11-29
+- 🆕 **Gartner** — [Manager, Data Analytics](https://jobs.gartner.com/jobs/job/116186-manager-data-analytics/) · since 2026-11-29
 - 🆕 **Gartner** — Job 78d463acf5a87844 · since 2026-11-29
-- 🆕 **Gartner** — Job 7ce2f77d73d09c7c · since 2026-11-29
-- 🆕 **Gartner** — Job 9d542433bc396606 · since 2026-11-29
-- 🆕 **Gartner** — Job a2fc956eb9ede2d0 · since 2026-11-29
-- 🆕 **Gartner** — Job ba60042d3f385f71 · since 2026-11-29
+- 🆕 **Gartner** — [Marketing Associate](https://jobs.gartner.com/jobs/job/116163-marketing-associate/) · since 2026-11-29
+- 🆕 **Gartner** — [Manager, Strategic Account Programs](https://jobs.gartner.com/jobs/job/114949-manager-strategic-account-programs/) · since 2026-11-29
+- 🆕 **Gartner** — [Global Technology Sales Recruiter](https://jobs.gartner.com/jobs/job/116382-global-technology-sales-recruiter/) · since 2026-11-29
+- 🆕 **Gartner** — [Global Technology Sales Recruiter](https://jobs.gartner.com/jobs/job/116381-global-technology-sales-recruiter/) · since 2026-11-29
 - 🆕 **Gartner** — Job dfac7a8d262d2849 · since 2026-11-29
 - 🆕 **Freshworks** — [Lead - Product Marketing](https://jobs.smartrecruiters.com/Freshworks/744000147910359) · Chennai, , India · since 2026-11-29
 - 🆕 **Freshworks** — [Lead - Workplace Management (Travel & Transport Operations)](https://jobs.smartrecruiters.com/Freshworks/744000154016769) · Chennai, , India · since 2026-11-29
@@ -697,24 +749,24 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Freshworks** — [Senior Staff Product Manager](https://jobs.smartrecruiters.com/Freshworks/744000163610179) · Chennai, , India · since 2026-11-29
 - 🆕 **Fractal Analytics** — [Senior Consultant- Pharma](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Consultant--Pharma_SR-39944-1) · 2 Locations · since 2026-11-29
 - 🆕 **Fractal Analytics** — [Strategic Sourcing Manager](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Procurement-Manager_SR-43139) · Bengaluru · since 2026-11-29
-- 🆕 **Fractal Analytics** — [Senior Product Manager - Cogentiq CX](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842) · Bengaluru · since 2026-11-29
-- 🆕 **Fractal Analytics** — [Account Growth Manager, Telecom](https://fractal.wd1.myworkdayjobs.com/Careers/job/Texas/Account-Growth-Manager--Telecom_SR-47771) · 5 Locations · since 2026-11-29
 - 🆕 **Fractal Analytics** — [Senior CPG Account Growth Manager](https://fractal.wd1.myworkdayjobs.com/Careers/job/Texas/Senior-CPG-Account-Growth-Manager_SR-47695) · 3 Locations · since 2026-11-29
+- 🆕 **Fractal Analytics** — [Account Growth Manager, Telecom](https://fractal.wd1.myworkdayjobs.com/Careers/job/Texas/Account-Growth-Manager--Telecom_SR-47771) · 5 Locations · since 2026-11-29
+- 🆕 **Fractal Analytics** — [Senior Product Manager - Cogentiq CX](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842) · Bengaluru · since 2026-11-29
 - 🆕 **Fractal Analytics** — [Senior Consultant](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Consultant_SR-48074) · Bengaluru · since 2026-11-29
 - 🆕 **Flipkart** — Job 73960939e4f29ffd · since 2026-11-29
-- 🆕 **Expedia Group** — [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Spain---Madrid/Commercial-Finance-Manager_R-111495) · 2 Locations · since 2026-11-29
+- 🆕 **Expedia Group** — [Senior Technical Product Manager, Bidding & Optimization](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Senior-Product-Manager_R-107410) · 2 Locations · since 2026-11-29
 - 🆕 **Expedia Group** — [Senior Product Manager, Loyalty](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Product-Manager--Loyalty_R-109310-1) · 2 Locations · since 2026-11-29
+- 🆕 **Expedia Group** — [Senior Technical Lead, Marketing Technology & AI](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Technology-Lead--Engineering_R-109316) · 3 Locations · since 2026-11-29
+- 🆕 **Expedia Group** — [Strategic Initiative Manager](https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167) · 3 Locations · since 2026-11-29
+- 🆕 **Expedia Group** — [Senior Manager, Corporate Strategy](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Manager--Strategy_R-111180-1) · 2 Locations · since 2026-11-29
+- 🆕 **Expedia Group** — [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Commercial-Finance-Manager_R-111444-1) · 2 Locations · since 2026-11-29
+- 🆕 **Expedia Group** — [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Spain---Madrid/Commercial-Finance-Manager_R-111495) · 2 Locations · since 2026-11-29
 - 🆕 **Expedia Group** — [Marketing Operations Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Marketing-Operations-Manager_R-111549-1) · 3 Locations · since 2026-11-29
 - 🆕 **Expedia Group** — [Senior Strategy Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Spain---Madrid/Senior-Strategy-Manager_R-111568) · 2 Locations · since 2026-11-29
-- 🆕 **Expedia Group** — [Strategic Initiative Manager](https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167) · 3 Locations · since 2026-11-29
-- 🆕 **Expedia Group** — [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Commercial-Finance-Manager_R-111444-1) · 2 Locations · since 2026-11-29
-- 🆕 **Expedia Group** — [Senior Manager, Corporate Strategy](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Manager--Strategy_R-111180-1) · 2 Locations · since 2026-11-29
-- 🆕 **Expedia Group** — [Senior Technical Product Manager, Bidding & Optimization](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Senior-Product-Manager_R-107410) · 2 Locations · since 2026-11-29
-- 🆕 **Expedia Group** — [Senior Technical Lead, Marketing Technology & AI](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Technology-Lead--Engineering_R-109316) · 3 Locations · since 2026-11-29
 - 🆕 **Etihad Airways** — [Corporate Sales Representative (Washington)](https://jobs.smartrecruiters.com/EtihadAirways5/744000160166405) · Washington D.C, , United States (Remote) · since 2026-11-29
 - 🆕 **Etihad Airways** — [Sales Representative (Delhi)](https://jobs.smartrecruiters.com/EtihadAirways5/744000163156698) · Delhi, DL, India · since 2026-11-29
-- 🆕 **Emirates Group** — Job 98b2e0719e495be0 · since 2026-11-29
-- 🆕 **Emirates Group** — Job efeccf4d6d4ce964 · since 2026-11-29
+- 🆕 **Emirates Group** — [Commercial](https://www.emiratesgroupcareers.com/search-and-apply/#Commercial) · since 2026-11-29
+- 🆕 **Emirates Group** — [Airline & Airport Operations](https://www.emiratesgroupcareers.com/search-and-apply/#Airline & Airport Operations) · since 2026-11-29
 - 🆕 **EXL** — [Business Analyst A2](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/18152) · Ahmedabad, Gujarat, India · since 2026-11-29
 - 🆕 **EXL** — [Assistant Manager - Business Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19440) · Chennai, Tamil Nadu, India · since 2026-11-29
 - 🆕 **EXL** — [Senior Executive - Operations](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20322) · Chennai, Tamil Nadu, India · since 2026-11-29
@@ -729,10 +781,10 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **EXL** — [Senior Manager-F&A Operations-Global Process Owner](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23211) · Noida, Uttar Pradesh, India · since 2026-11-29
 - 🆕 **EXL** — [Senior Manager - Analytics-Data Management and Analytics-Data Ops/Data Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4844) · Chennai, Tamil Nadu, India · since 2026-11-29
 - 🆕 **Deutsche Bank** — Job 1aea25ba4c97b2a6 · since 2026-11-29
-- 🆕 **Deloitte (USI, India offices)** — [Agent SecOps Engineer - Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Agent-SecOps-Engineer-Consultant-Data-and-Insights/376565) · since 2026-11-29
+- 🆕 **Deloitte (USI, India offices)** — [Specialist - Security Infrastructure Monitoring Analyst - Deloitte Security Operations Centre - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-ES-L35-DSOC-Security-Infrastructure-Monitoring-Analyst-Specialist/376456) · since 2026-11-29
 - 🆕 **Deloitte (USI, India offices)** — [Agent SecOps Engineer - Senior Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Agent-SecOps-Engineer-Senior-Consultant-Data-and-Insights/376564) · since 2026-11-29
 - 🆕 **Deloitte (USI, India offices)** — [Conversational AI Designer - Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Conversational-AI-Designer-Consultant-Data-and-Insights/376563) · since 2026-11-29
-- 🆕 **Deloitte (USI, India offices)** — [Specialist - Security Infrastructure Monitoring Analyst - Deloitte Security Operations Centre - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-ES-L35-DSOC-Security-Infrastructure-Monitoring-Analyst-Specialist/376456) · since 2026-11-29
+- 🆕 **Deloitte (USI, India offices)** — [Agent SecOps Engineer - Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Agent-SecOps-Engineer-Consultant-Data-and-Insights/376565) · since 2026-11-29
 - 🆕 **DMart (Avenue Supermarts)** — Job 7e09e113e8efd001 · since 2026-11-29
 - 🆕 **DMart (Avenue Supermarts)** — Job b70db7a1c6865d9a · since 2026-11-29
 - 🆕 **DB Schenker** — Job 1cc451caf5f64668 · since 2026-11-29
@@ -783,11 +835,11 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Blue Dart** — Job f6dc0ba464227bf6 · since 2026-11-29
 - 🆕 **BlackRock** — Job 6b0b0ad64a8d604d · since 2026-11-29
 - 🆕 **BlackRock** — Job 884ab212cf7918a1 · since 2026-11-29
-- 🆕 **Bain & Company** — Job 01c27b6667891e15 · since 2026-11-29
-- 🆕 **Bain & Company** — Job 5ba38c9e9f5ea3b8 · since 2026-11-29
-- 🆕 **Bain & Company** — Job 931cf89f771c9692 · since 2026-11-29
-- 🆕 **Bain & Company** — Job 9d9f1a3a145e8238 · since 2026-11-29
-- 🆕 **Bain & Company** — Job d93ad621d14e5ead · since 2026-11-29
+- 🆕 **Bain & Company** — [Consultant Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 59 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10409) · since 2026-11-29
+- 🆕 **Bain & Company** — [Associate Consultant Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 58 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10397) · since 2026-11-29
+- 🆕 **Bain & Company** — [Senior Accountant, General Accounting (m/f/d) Business Operations Finance Permanent Full-Time Warsaw APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=111154) · since 2026-11-29
+- 🆕 **Bain & Company** — [Performance Improvement - Senior Manager, Tokyo Management Consulting Permanent Full-Time Tokyo APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=112288) · since 2026-11-29
+- 🆕 **Bain & Company** — [Senior Manager Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 37 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10439) · since 2026-11-29
 - 🆕 **Atlassian** — Job 018d2878ed405775 · since 2026-11-29
 - 🆕 **Atlassian** — Job 0a17d1725955ce8d · since 2026-11-29
 - 🆕 **Atlassian** — Job 0bb1984d9395cf8a · since 2026-11-29
@@ -846,130 +898,206 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Atlassian** — Job fff94cb636388453 · since 2026-11-29
 - 🆕 **Apple** — Job 36cbb9dabde7fe80 · since 2026-11-29
 - 🆕 **Apple** — Job e90e39259b755810 · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager (L4)](https://www.amazon.jobs/en/jobs/10615631/program-manager-l4) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615427/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615426/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10615159/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Technician, Data Center Operations (DCO)](https://www.amazon.jobs/en/jobs/10615143/data-center-technician-data-center-operations-dco) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10615141/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Intelligence Engineer, Prime Video Finance](https://www.amazon.jobs/en/jobs/10615772/business-intelligence-engineer-prime-video-finance) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Analyst, WHS Data](https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager I, AMXL Planning](https://www.amazon.jobs/en/jobs/10615654/program-manager-i-amxl-planning) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Program Manager - Seller Reimbursement Tool, WW SAFE-T](https://www.amazon.jobs/en/jobs/10613857/sr-program-manager-seller-reimbursement-tool-ww-safe-t) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer I, CMT](https://www.amazon.jobs/en/jobs/10614089/data-engineer-i-cmt) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Transportation Specialist, India Transport Execution](https://www.amazon.jobs/en/jobs/10615279/transportation-specialist-india-transport-execution) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10615641/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Operations Lead, IN Transportation Compliance and Regulatory](https://www.amazon.jobs/en/jobs/10613811/operations-lead-in-transportation-compliance-and-regulatory) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613733/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Military Pathways 2027 (Transitioning Service Members)](https://www.amazon.jobs/en/jobs/10611129/military-pathways-2027-transitioning-service-members) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager II, IN Supply Chain](https://www.amazon.jobs/en/jobs/10615664/program-manager-ii-in-supply-chain) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager III, TESS](https://www.amazon.jobs/en/jobs/10613024/program-manager-iii-tess) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, RWA, WW Returns & Recommerce](https://www.amazon.jobs/en/jobs/10614205/program-manager-rwa-ww-returns-recommerce) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613732/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager III Business Intel](https://www.amazon.jobs/en/jobs/10613005/manager-iii-business-intel) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10610137/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10612363/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Technical Program Manager II, PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10613200/technical-program-manager-ii-paysec-storesec) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10611170/quality-auditor-noc-vigil) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [GFOCC Tech, GFOCC](https://www.amazon.jobs/en/jobs/10610148/gfocc-tech-gfocc) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610114/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer, IN Data Engineering & Analytics](https://www.amazon.jobs/en/jobs/10609147/data-engineer-in-data-engineering-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Electrical BIM Designer, DC Design Engineering](https://www.amazon.jobs/en/jobs/10609133/electrical-bim-designer-dc-design-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Quality Analyst II, Flex Investigations and Offboarding](https://www.amazon.jobs/en/jobs/10611080/quality-analyst-ii-flex-investigations-and-offboarding) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Business Intel Engineer, Customer Shopping and Delivery Experience](https://www.amazon.jobs/en/jobs/10610078/sr-business-intel-engineer-customer-shopping-and-delivery-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager II, ATS Programs, ATS Programs](https://www.amazon.jobs/en/jobs/10607954/program-manager-ii-ats-programs-ats-programs) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Procurement Category Manager - Energy & Water Infrastructure Services](https://www.amazon.jobs/en/jobs/10610018/sr-procurement-category-manager-energy-water-infrastructure-services) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager I, ROC, EU](https://www.amazon.jobs/en/jobs/10613738/manager-i-roc-eu) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager II](https://www.amazon.jobs/en/jobs/10609347/program-manager-ii) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Mgr II, Supply Chain, RSO NA IB , ROC](https://www.amazon.jobs/en/jobs/10615229/mgr-ii-supply-chain-rso-na-ib-roc) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Team Lead - Airhaul, Airhaul](https://www.amazon.jobs/en/jobs/10606913/team-lead-airhaul-airhaul) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Business Intelligence Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615576/senior-business-intelligence-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Compliance Associate-Quality Analyst, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10606935/sr-compliance-associate-quality-analyst-global-solutions-risk-and-compliance-gsrc) · Pune, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Data Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615575/senior-data-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager, Vendor Consultant, RBS-Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10611247/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager, Vendor Consultant, RBS- Vendor  Consultant Program](https://www.amazon.jobs/en/jobs/10611117/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Process Specialist, Operations as a Service (OaaS), North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10615691/process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Program Manager, Fee Integrity and Seller Experience](https://www.amazon.jobs/en/jobs/10610099/senior-program-manager-fee-integrity-and-seller-experience) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Area Manager](https://www.amazon.jobs/en/jobs/10615644/area-manager) · Thane, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, MFI, ROW Inbound NOC](https://www.amazon.jobs/en/jobs/10613815/program-manager-mfi-row-inbound-noc) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Operations Manager, AMXL FC](https://www.amazon.jobs/en/jobs/10613871/operations-manager-amxl-fc) · Thane, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sales Strategy and Operations Manager, APJ GSO](https://www.amazon.jobs/en/jobs/10606836/sales-strategy-and-operations-manager-apj-gso) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Risk Manager II, Vendor Security, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/en/jobs/10611005/risk-manager-ii-vendor-security-finance-operations-risk-governance-experience-forge) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer I, Data Engineer I](https://www.amazon.jobs/en/jobs/10606861/data-engineer-i-data-engineer-i) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Product Manager III, Returns with Amazon](https://www.amazon.jobs/en/jobs/10613910/product-manager-iii-returns-with-amazon) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Analyst I, Business assessment and reinforcement (BAR)](https://www.amazon.jobs/en/jobs/10615622/business-analyst-i-business-assessment-and-reinforcement-bar) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Manager - Easy Ship Operations, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611169/sr-manager-easy-ship-operations-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Operations Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612360/operations-manager-fulfillment-operations-management) · Ahmedabad, Gujarat, IND · since 2026-11-29
-- 🆕 **Amazon** — [Transportation Specialist, RoW Transportation Execution, Line Haul Field, Linehaul Field Fixed](https://www.amazon.jobs/en/jobs/10615681/transportation-specialist-row-transportation-execution-line-haul-field-linehaul-field-fixed) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Program Manager, CS Service Delivery Transformation](https://www.amazon.jobs/en/jobs/10609469/sr-program-manager-cs-service-delivery-transformation) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [L&D Program Manager - Supply Chain, Central Programs](https://www.amazon.jobs/en/jobs/10615643/l-d-program-manager-supply-chain-central-programs) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10605169/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Electrical Colo Regional Engineer, Colocation Regional Engineering](https://www.amazon.jobs/en/jobs/10606009/sr-electrical-colo-regional-engineer-colocation-regional-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Program Manager, ROW HCP](https://www.amazon.jobs/en/jobs/10605639/sr-program-manager-row-hcp) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, AI Enablement](https://www.amazon.jobs/en/jobs/10605736/program-manager-ai-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Technical Program Manager, Alexa Automotive](https://www.amazon.jobs/en/jobs/10590240/sr-technical-program-manager-alexa-automotive) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, HYD-Infinity - DCEO](https://www.amazon.jobs/en/jobs/10591981/data-center-engineering-operations-engineer-hyd-infinity-dceo) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Tririga Solution Architect, Close Systems](https://www.amazon.jobs/en/jobs/10592064/tririga-solution-architect-close-systems) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [BIE II, Tax](https://www.amazon.jobs/en/jobs/10593344/bie-ii-tax) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Community Management Associate, Selling Partner Communities (SPC)](https://www.amazon.jobs/en/jobs/10593639/community-management-associate-selling-partner-communities-spc) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Content Acquisition Manager - Prime Videos, Amazon Prime Video](https://www.amazon.jobs/en/jobs/10594269/content-acquisition-manager-prime-videos-amazon-prime-video) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [ICQA Research Analyst, ICQA](https://www.amazon.jobs/en/jobs/10594283/icqa-research-analyst-icqa) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Channel Team Lead - AMZL , AMZL](https://www.amazon.jobs/en/jobs/10594320/channel-team-lead-amzl-amzl) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [FinOps Manager - AP, Accounts Payable Operations team](https://www.amazon.jobs/en/jobs/10594348/finops-manager-ap-accounts-payable-operations-team) · Pune, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10594364/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594461/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594467/cluster-manager-quick-commerce) · Ahmedabad, Gujarat, IND · since 2026-11-29
+- 🆕 **Amazon** — [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594468/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Program Manager, SFI](https://www.amazon.jobs/en/jobs/10594497/sr-program-manager-sfi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Delivery Consultant – (AI/ML Specialist), Telecommunications, AWS Professional Services](https://www.amazon.jobs/en/jobs/10595037/senior-delivery-consultant-ai-ml-specialist-telecommunications-aws-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10595079/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Intelligence Engineer II, Prime Video APAC and ANZ Analytics Team](https://www.amazon.jobs/en/jobs/10595085/business-intelligence-engineer-ii-prime-video-apac-and-anz-analytics-team) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Operations Manager, AMXL FC, BLX1](https://www.amazon.jobs/en/jobs/10595086/operations-manager-amxl-fc-blx1) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager I, Amazon Now Ops, Central Operations](https://www.amazon.jobs/en/jobs/10595120/manager-i-amazon-now-ops-central-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Area Manager](https://www.amazon.jobs/en/jobs/10595138/area-manager) · Ahmedabad, Gujarat, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595182/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595185/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595186/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595187/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595188/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595189/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595190/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595191/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Prod Compliance AssociateSr ML, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595195/prod-compliance-associatesr-ml-global-solutions-risk-and-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Team Lead -  AMZL Last Mile, Team Lead](https://www.amazon.jobs/en/jobs/10595201/team-lead-amzl-last-mile-team-lead) · Bhubaneswar, Odisha, IND · since 2026-11-29
+- 🆕 **Amazon** — [TEAM LEAD](https://www.amazon.jobs/en/jobs/10595208/team-lead) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596169/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596172/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10596304/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · New Delhi, Delhi, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Analyst Support, AOP Research Science](https://www.amazon.jobs/en/jobs/10596571/business-analyst-support-aop-research-science) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Procurement Program Manager, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10597390/procurement-program-manager-global-procurement-central-services-gpcs) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager II, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597453/program-manager-ii-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager-I, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597454/program-manager-i-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Cluster Manager, Quick Commerce, Project Tez](https://www.amazon.jobs/en/jobs/10597461/sr-cluster-manager-quick-commerce-project-tez) · Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager - AI/ML & analytics, Amazon Now, Amazon Now 3P](https://www.amazon.jobs/en/jobs/10597512/program-manager-ai-ml-analytics-amazon-now-amazon-now-3p) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Prod Compliance Associate Sr, Brand Protection](https://www.amazon.jobs/en/jobs/10597811/prod-compliance-associate-sr-brand-protection) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Software Dev Engineer II, Alexa AI - Personalization and Delivery Experiences](https://www.amazon.jobs/en/jobs/10598131/software-dev-engineer-ii-alexa-ai-personalization-and-delivery-experiences) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10598374/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598396/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598398/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager, Account Management, NA AVS](https://www.amazon.jobs/en/jobs/10598559/manager-account-management-na-avs) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr Program Manager- FC Returns, ACES](https://www.amazon.jobs/en/jobs/10598564/sr-program-manager-fc-returns-aces) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10598698/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Product Manager - Technical, RBS Tech](https://www.amazon.jobs/en/jobs/10599321/senior-product-manager-technical-rbs-tech) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10599644/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, Amazon Advertising](https://www.amazon.jobs/en/jobs/10599649/program-manager-amazon-advertising) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10599654/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager III, Support Engineer, Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599957/manager-iii-support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Support Engineer IV , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599959/support-engineer-iv-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10600801/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Area Manager-Fulfillment Centre, Operations](https://www.amazon.jobs/en/jobs/10600934/area-manager-fulfillment-centre-operations) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr Associate, Quality Services, QS, Access point QS](https://www.amazon.jobs/en/jobs/10600954/sr-associate-quality-services-qs-access-point-qs) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer I, DSP Analytics](https://www.amazon.jobs/en/jobs/10601582/data-engineer-i-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Product Manager, Technical, Amazon Business Analytics](https://www.amazon.jobs/en/jobs/10601871/senior-product-manager-technical-amazon-business-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Product Manager - Technical, Amazon Business](https://www.amazon.jobs/en/jobs/10601873/sr-product-manager-technical-amazon-business) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10602084/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Centre Engineering Operations (DCEO) Facility Manager](https://www.amazon.jobs/en/jobs/10602097/data-centre-engineering-operations-dceo-facility-manager) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer, Agentic Data Platform, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602102/data-engineer-agentic-data-platform-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602121/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602123/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10602148/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer, MIDAS, Digital Acceleration](https://www.amazon.jobs/en/jobs/10602226/data-engineer-midas-digital-acceleration) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Executive Assistant, Last Mile Quality and Analytics](https://www.amazon.jobs/en/jobs/10602249/executive-assistant-last-mile-quality-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602345/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Associate, Quality Services, Device Tech support](https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Intelligence Engineer II, Compliance Shared Services (CoSS)](https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer I, Business Data Technologies](https://www.amazon.jobs/en/jobs/10602774/data-engineer-i-business-data-technologies) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Delivery Consultant - AIML, Professional Services](https://www.amazon.jobs/en/jobs/10602804/delivery-consultant-aiml-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602983/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Team Lead, Sort Center](https://www.amazon.jobs/en/jobs/10603013/team-lead-sort-center) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr SAP OTC and Logistics Architect, AWS FinTech](https://www.amazon.jobs/en/jobs/10603016/sr-sap-otc-and-logistics-architect-aws-fintech) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Associate Mktplace Consultant, Account Management, UAE Marketplace](https://www.amazon.jobs/en/jobs/10603061/associate-mktplace-consultant-account-management-uae-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Quality Manager, Last Mile ACES - Quality](https://www.amazon.jobs/en/jobs/10603066/quality-manager-last-mile-aces-quality) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603085/vendor-consultant-arabic-vendor-consultant-program) · Delhi, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603087/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603091/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10603093/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Operations Manager, AMXL](https://www.amazon.jobs/en/jobs/10603306/operations-manager-amxl) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager I, B2B Marketplace](https://www.amazon.jobs/en/jobs/10603441/account-manager-i-b2b-marketplace) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager I, Seller Delight & Growth](https://www.amazon.jobs/en/jobs/10603442/account-manager-i-seller-delight-growth) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603917/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603918/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Product Manager, PV Commerce & Int'l Product](https://www.amazon.jobs/en/jobs/10603954/senior-product-manager-pv-commerce-int-l-product) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Team Lead, HYD8](https://www.amazon.jobs/en/jobs/10603973/team-lead-hyd8) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10603993/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Program Manager, Abuse Prevention](https://www.amazon.jobs/en/jobs/10603995/sr-program-manager-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Program Manager , Transportation Controllership](https://www.amazon.jobs/en/jobs/10604023/sr-program-manager-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10604058/transportation-representative-av) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604070/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604072/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
 - 🆕 **Amazon** — [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10604189/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, AI Governance Enablement](https://www.amazon.jobs/en/jobs/10605729/program-manager-ai-governance-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, SWA Claims](https://www.amazon.jobs/en/jobs/10606871/program-manager-swa-claims) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr Technical Program Manager, Last Mile Transporter Experience, Last Mile Transporter Experience](https://www.amazon.jobs/en/jobs/10607823/sr-technical-program-manager-last-mile-transporter-experience-last-mile-transporter-experience) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Central Operations Support Executive, Brazil, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10605154/central-operations-support-executive-brazil-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605157/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605158/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10605169/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Product Manager Technical, EU INTech - PGX](https://www.amazon.jobs/en/jobs/10605512/senior-product-manager-technical-eu-intech-pgx) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Associate Delivery Consultant, - AIML, Professional Services A2C Delivery, AWS ProServe A2C - VAR](https://www.amazon.jobs/en/jobs/10605571/associate-delivery-consultant-aiml-professional-services-a2c-delivery-aws-proserve-a2c-var) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Program Manager I, SPECS-Invictus](https://www.amazon.jobs/en/jobs/10605594/program-manager-i-specs-invictus) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10607707/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606027/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605640/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606029/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606021/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610110/central-operations-support-executive-in-external-fulfillment) · Delhi, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Intelligence Engineer, II, Amazon FinAuto - GREF Tech, Data and Analytics](https://www.amazon.jobs/en/jobs/10613999/business-intelligence-engineer-ii-amazon-finauto-gref-tech-data-and-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603091/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603087/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager, Vendor Consultant, AVS-NOP](https://www.amazon.jobs/en/jobs/10611246/manager-vendor-consultant-avs-nop) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603085/vendor-consultant-arabic-vendor-consultant-program) · Delhi, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10606831/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606014/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10610318/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606017/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605158/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10607794/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605157/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606026/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606012/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10607795/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606031/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606013/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605641/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Technical Program Manager, FinAuto Payables Tech](https://www.amazon.jobs/en/jobs/10608117/sr-technical-program-manager-finauto-payables-tech) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Product Manager - Tech, Buyer Abuse](https://www.amazon.jobs/en/jobs/10608493/sr-product-manager-tech-buyer-abuse) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Process Improvement Specialist, EU FBA](https://www.amazon.jobs/en/jobs/10612403/process-improvement-specialist-eu-fba) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer , Amazon Customer Service](https://www.amazon.jobs/en/jobs/10606994/data-engineer-amazon-customer-service) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Area Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612600/area-manager-fulfillment-operations-management) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Program Manager, Abuse Prevention](https://www.amazon.jobs/en/jobs/10603995/sr-program-manager-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Operations Manager, AMXL](https://www.amazon.jobs/en/jobs/10603306/operations-manager-amxl) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Executive Assistant, Last Mile Quality and Analytics](https://www.amazon.jobs/en/jobs/10602249/executive-assistant-last-mile-quality-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer, MIDAS, Digital Acceleration](https://www.amazon.jobs/en/jobs/10602226/data-engineer-midas-digital-acceleration) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer, DSP Analytics](https://www.amazon.jobs/en/jobs/10607821/data-engineer-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager II, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10605596/program-manager-ii-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer, Amazon Operations Finance Standardisation and Automation](https://www.amazon.jobs/en/jobs/10605597/data-engineer-amazon-operations-finance-standardisation-and-automation) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605601/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605602/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Operations Sr Workforce Planner, Prime Video Shared Services](https://www.amazon.jobs/en/jobs/10605633/operations-sr-workforce-planner-prime-video-shared-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Program Manager, ROW HCP](https://www.amazon.jobs/en/jobs/10605639/sr-program-manager-row-hcp) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605640/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605641/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr Technical Program Manager, Amazon Business, Private Brand, Recommerce](https://www.amazon.jobs/en/jobs/10605717/sr-technical-program-manager-amazon-business-private-brand-recommerce) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Intelligence Manager, Cross Border Science and Analytics](https://www.amazon.jobs/en/jobs/10605718/business-intelligence-manager-cross-border-science-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, AI Governance Enablement](https://www.amazon.jobs/en/jobs/10605729/program-manager-ai-governance-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, AI Enablement](https://www.amazon.jobs/en/jobs/10605736/program-manager-ai-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Electrical Colo Regional Engineer, Colocation Regional Engineering](https://www.amazon.jobs/en/jobs/10606009/sr-electrical-colo-regional-engineer-colocation-regional-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606012/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606013/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606014/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606017/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606021/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606026/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606027/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606029/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606031/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer, DIGI - Ads Marketing Finance](https://www.amazon.jobs/en/jobs/10606082/data-engineer-digi-ads-marketing-finance) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Analyst, Return Policy](https://www.amazon.jobs/en/jobs/10606593/business-analyst-return-policy) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Construction Cost Engineer, Cost Control](https://www.amazon.jobs/en/jobs/10606736/construction-cost-engineer-cost-control) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Analyst II, WW FBA, FBA Analytics](https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10606831/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sales Strategy and Operations Manager, APJ GSO](https://www.amazon.jobs/en/jobs/10606836/sales-strategy-and-operations-manager-apj-gso) · Gurugram, Haryana, IND · since 2026-11-29
 - 🆕 **Amazon** — [Support Engineer , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10606843/support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Support Engineer  , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10606844/support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Support Engineer, Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10606846/support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Sr. Business Intelligence Engineer, AOP (Analytics Operations and Programs), AOP](https://www.amazon.jobs/en/jobs/10606848/sr-business-intelligence-engineer-aop-analytics-operations-and-programs-aop) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr SAP OTC and Logistics Architect, AWS FinTech](https://www.amazon.jobs/en/jobs/10603016/sr-sap-otc-and-logistics-architect-aws-fintech) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604072/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604070/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Analyst, Return Policy](https://www.amazon.jobs/en/jobs/10606593/business-analyst-return-policy) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Area Manager-Fulfillment Centre, Operations](https://www.amazon.jobs/en/jobs/10600934/area-manager-fulfillment-centre-operations) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10603993/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Product Manager Technical](https://www.amazon.jobs/en/jobs/10606850/senior-product-manager-technical) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer I, Data Engineer I](https://www.amazon.jobs/en/jobs/10606861/data-engineer-i-data-engineer-i) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, SWA Claims](https://www.amazon.jobs/en/jobs/10606871/program-manager-swa-claims) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Risk Specialist I, WW - Ops Finance - Transportation Controllership](https://www.amazon.jobs/en/jobs/10606883/risk-specialist-i-ww-ops-finance-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, Amazon Ads](https://www.amazon.jobs/en/jobs/10606886/program-manager-amazon-ads) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Product Manager - IN Private Brands, IN Private Brands](https://www.amazon.jobs/en/jobs/10606887/product-manager-in-private-brands-in-private-brands) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Team Lead - Airhaul, Airhaul](https://www.amazon.jobs/en/jobs/10606913/team-lead-airhaul-airhaul) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Compliance Associate-Quality Analyst, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10606935/sr-compliance-associate-quality-analyst-global-solutions-risk-and-compliance-gsrc) · Pune, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer , Amazon Customer Service](https://www.amazon.jobs/en/jobs/10606994/data-engineer-amazon-customer-service) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10607707/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10607794/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10607795/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer, DSP Analytics](https://www.amazon.jobs/en/jobs/10607821/data-engineer-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr Technical Program Manager, Last Mile Transporter Experience, Last Mile Transporter Experience](https://www.amazon.jobs/en/jobs/10607823/sr-technical-program-manager-last-mile-transporter-experience-last-mile-transporter-experience) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager II](https://www.amazon.jobs/en/jobs/10607827/program-manager-ii) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, GCOI](https://www.amazon.jobs/en/jobs/10607828/program-manager-gcoi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Support Engineer, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10607845/support-engineer-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607846/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607847/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager II, ATS Programs, ATS Programs](https://www.amazon.jobs/en/jobs/10607954/program-manager-ii-ats-programs-ats-programs) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Technical Program Manager, FinAuto Payables Tech](https://www.amazon.jobs/en/jobs/10608117/sr-technical-program-manager-finauto-payables-tech) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Product Manager - Tech, Buyer Abuse](https://www.amazon.jobs/en/jobs/10608493/sr-product-manager-tech-buyer-abuse) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Electrical BIM Designer, DC Design Engineering](https://www.amazon.jobs/en/jobs/10609133/electrical-bim-designer-dc-design-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer, IN Data Engineering & Analytics](https://www.amazon.jobs/en/jobs/10609147/data-engineer-in-data-engineering-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager II](https://www.amazon.jobs/en/jobs/10609347/program-manager-ii) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Software Development Engineer II, Sales Abuse Prevention](https://www.amazon.jobs/en/jobs/10609444/software-development-engineer-ii-sales-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Program Manager, CS Service Delivery Transformation](https://www.amazon.jobs/en/jobs/10609469/sr-program-manager-cs-service-delivery-transformation) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Procurement Category Manager - Energy & Water Infrastructure Services](https://www.amazon.jobs/en/jobs/10610018/sr-procurement-category-manager-energy-water-infrastructure-services) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Business Intel Engineer, Customer Shopping and Delivery Experience](https://www.amazon.jobs/en/jobs/10610078/sr-business-intel-engineer-customer-shopping-and-delivery-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Program Manager, Fee Integrity and Seller Experience](https://www.amazon.jobs/en/jobs/10610099/senior-program-manager-fee-integrity-and-seller-experience) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610110/central-operations-support-executive-in-external-fulfillment) · Delhi, IND · since 2026-11-29
+- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610114/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10610137/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [GFOCC Tech, GFOCC](https://www.amazon.jobs/en/jobs/10610148/gfocc-tech-gfocc) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager II Program Management, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610313/manager-ii-program-management-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10610318/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610414/inv-specialist-in-worlwide-operations-investigations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610415/inv-specialist-in-worlwide-operations-investigations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Risk Manager II, Vendor Security, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/en/jobs/10611005/risk-manager-ii-vendor-security-finance-operations-risk-governance-experience-forge) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Quality Analyst II, Flex Investigations and Offboarding](https://www.amazon.jobs/en/jobs/10611080/quality-analyst-ii-flex-investigations-and-offboarding) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager, Vendor Consultant, RBS- Vendor  Consultant Program](https://www.amazon.jobs/en/jobs/10611117/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Military Pathways 2027 (Transitioning Service Members)](https://www.amazon.jobs/en/jobs/10611129/military-pathways-2027-transitioning-service-members) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Manager - Easy Ship Operations, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611169/sr-manager-easy-ship-operations-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10611170/quality-auditor-noc-vigil) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Growth Manager I, SmartBiz](https://www.amazon.jobs/en/jobs/10611188/growth-manager-i-smartbiz) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Product Manager II - SmartHub, Amazon Smart Commerce](https://www.amazon.jobs/en/jobs/10611189/product-manager-ii-smarthub-amazon-smart-commerce) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager, Vendor Consultant, AVS-NOP](https://www.amazon.jobs/en/jobs/10611246/manager-vendor-consultant-avs-nop) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager, Vendor Consultant, RBS-Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10611247/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611411/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611412/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611421/central-operations-support-executive-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Product Manager-Tech, Amazon Supply Chain Services](https://www.amazon.jobs/en/jobs/10611660/sr-product-manager-tech-amazon-supply-chain-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr Human Resources Consultant - Fixed Term Contract 12 months, Disability Leave Services - Global Medical Accommodations](https://www.amazon.jobs/en/jobs/10612072/sr-human-resources-consultant-fixed-term-contract-12-months-disability-leave-services-global-medical-accommodations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Operations Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612360/operations-manager-fulfillment-operations-management) · Ahmedabad, Gujarat, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10612363/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
 - 🆕 **Amazon** — [Business Analyst I, CMT](https://www.amazon.jobs/en/jobs/10612369/business-analyst-i-cmt) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer, DIGI - Ads Marketing Finance](https://www.amazon.jobs/en/jobs/10606082/data-engineer-digi-ads-marketing-finance) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10603093/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Central Operations Support Executive, Brazil, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10605154/central-operations-support-executive-brazil-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [TL - AMZL, Lastmile Operations](https://www.amazon.jobs/en/jobs/10613802/tl-amzl-lastmile-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612479/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Account Specialist German, MCCF](https://www.amazon.jobs/en/jobs/10612402/account-specialist-german-mccf) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Process Improvement Specialist, EU FBA](https://www.amazon.jobs/en/jobs/10612403/process-improvement-specialist-eu-fba) · Hyderabad, Telangana, IND · since 2026-11-29
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612429/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612430/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612431/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
@@ -980,134 +1108,58 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612436/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612437/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612438/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612465/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612464/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612465/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612466/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Delivery Consultant - AIML, Professional Services](https://www.amazon.jobs/en/jobs/10602804/delivery-consultant-aiml-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Buyer, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10615176/buyer-global-procurement-central-services-gpcs) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Product Manager Technical](https://www.amazon.jobs/en/jobs/10606850/senior-product-manager-technical) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10614409/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615636/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager, Account Management, NA AVS](https://www.amazon.jobs/en/jobs/10598559/manager-account-management-na-avs) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603918/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603917/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615635/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Operations Executive, Fulfillment Experience](https://www.amazon.jobs/en/jobs/10613766/senior-operations-executive-fulfillment-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10599654/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Product Manager - IN Private Brands, IN Private Brands](https://www.amazon.jobs/en/jobs/10606887/product-manager-in-private-brands-in-private-brands) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10613725/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10615167/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer I, DSP Analytics](https://www.amazon.jobs/en/jobs/10601582/data-engineer-i-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Product Manager, PV Commerce & Int'l Product](https://www.amazon.jobs/en/jobs/10603954/senior-product-manager-pv-commerce-int-l-product) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Intelligence Engineer II, Compliance Shared Services (CoSS)](https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10599644/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10598374/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, GCOI](https://www.amazon.jobs/en/jobs/10607828/program-manager-gcoi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Product Manager Technical, EU INTech - PGX](https://www.amazon.jobs/en/jobs/10605512/senior-product-manager-technical-eu-intech-pgx) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10602148/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Cluster Manager, Quick Commerce, Project Tez](https://www.amazon.jobs/en/jobs/10597461/sr-cluster-manager-quick-commerce-project-tez) · Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer, Amazon Operations Finance Standardisation and Automation](https://www.amazon.jobs/en/jobs/10605597/data-engineer-amazon-operations-finance-standardisation-and-automation) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Product Manager II - SmartHub, Amazon Smart Commerce](https://www.amazon.jobs/en/jobs/10611189/product-manager-ii-smarthub-amazon-smart-commerce) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr Human Resources Consultant - Fixed Term Contract 12 months, Disability Leave Services - Global Medical Accommodations](https://www.amazon.jobs/en/jobs/10612072/sr-human-resources-consultant-fixed-term-contract-12-months-disability-leave-services-global-medical-accommodations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Product Manager, Technical, Amazon Business Analytics](https://www.amazon.jobs/en/jobs/10601871/senior-product-manager-technical-amazon-business-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611412/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611411/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Program Manager , Transportation Controllership](https://www.amazon.jobs/en/jobs/10604023/sr-program-manager-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager II](https://www.amazon.jobs/en/jobs/10607827/program-manager-ii) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Centre Engineering Operations (DCEO) Facility Manager](https://www.amazon.jobs/en/jobs/10602097/data-centre-engineering-operations-dceo-facility-manager) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Analyst II, WW FBA, FBA Analytics](https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Associate Mktplace Consultant, Account Management, UAE Marketplace](https://www.amazon.jobs/en/jobs/10603061/associate-mktplace-consultant-account-management-uae-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager I, Seller Delight & Growth](https://www.amazon.jobs/en/jobs/10603442/account-manager-i-seller-delight-growth) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602983/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602345/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598396/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598398/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Software Dev Engineer II, Alexa AI - Personalization and Delivery Experiences](https://www.amazon.jobs/en/jobs/10598131/software-dev-engineer-ii-alexa-ai-personalization-and-delivery-experiences) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, Amazon Ads](https://www.amazon.jobs/en/jobs/10606886/program-manager-amazon-ads) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Software Development Engineer II, Sales Abuse Prevention](https://www.amazon.jobs/en/jobs/10609444/software-development-engineer-ii-sales-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Support Engineer IV , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599959/support-engineer-iv-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612479/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Area Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612600/area-manager-fulfillment-operations-management) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Content & Brand Marketing Manager, Smart Commerce by Amazon](https://www.amazon.jobs/en/jobs/10612618/content-brand-marketing-manager-smart-commerce-by-amazon) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Product Manager - Technical, RBS Tech](https://www.amazon.jobs/en/jobs/10599321/senior-product-manager-technical-rbs-tech) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Specialist German, MCCF](https://www.amazon.jobs/en/jobs/10612402/account-specialist-german-mccf) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr Associate, Quality Services, QS, Access point QS](https://www.amazon.jobs/en/jobs/10600954/sr-associate-quality-services-qs-access-point-qs) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager III Business Intel](https://www.amazon.jobs/en/jobs/10613005/manager-iii-business-intel) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager III, TESS](https://www.amazon.jobs/en/jobs/10613024/program-manager-iii-tess) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Technical Program Manager II, PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10613200/technical-program-manager-ii-paysec-storesec) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10613725/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613732/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613733/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Manager I, ROC, EU](https://www.amazon.jobs/en/jobs/10613738/manager-i-roc-eu) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Operations Executive, Fulfillment Experience](https://www.amazon.jobs/en/jobs/10613766/senior-operations-executive-fulfillment-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 **Amazon** — [Data Center Security Specialist, APJC ASSET Team](https://www.amazon.jobs/en/jobs/10613773/data-center-security-specialist-apjc-asset-team) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager II Program Management, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610313/manager-ii-program-management-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager II, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10605596/program-manager-ii-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611421/central-operations-support-executive-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager III, Support Engineer, Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599957/manager-iii-support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Team Lead, HYD8](https://www.amazon.jobs/en/jobs/10603973/team-lead-hyd8) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10602084/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607846/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607847/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10604058/transportation-representative-av) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr Technical Program Manager, Amazon Business, Private Brand, Recommerce](https://www.amazon.jobs/en/jobs/10605717/sr-technical-program-manager-amazon-business-private-brand-recommerce) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [TL - AMZL, Lastmile Operations](https://www.amazon.jobs/en/jobs/10613802/tl-amzl-lastmile-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Operations Lead, IN Transportation Compliance and Regulatory](https://www.amazon.jobs/en/jobs/10613811/operations-lead-in-transportation-compliance-and-regulatory) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, MFI, ROW Inbound NOC](https://www.amazon.jobs/en/jobs/10613815/program-manager-mfi-row-inbound-noc) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sr. Program Manager - Seller Reimbursement Tool, WW SAFE-T](https://www.amazon.jobs/en/jobs/10613857/sr-program-manager-seller-reimbursement-tool-ww-safe-t) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Operations Manager, AMXL FC](https://www.amazon.jobs/en/jobs/10613871/operations-manager-amxl-fc) · Thane, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Product Manager III, Returns with Amazon](https://www.amazon.jobs/en/jobs/10613910/product-manager-iii-returns-with-amazon) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Intelligence Engineer, II, Amazon FinAuto - GREF Tech, Data and Analytics](https://www.amazon.jobs/en/jobs/10613999/business-intelligence-engineer-ii-amazon-finauto-gref-tech-data-and-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Engineer I, CMT](https://www.amazon.jobs/en/jobs/10614089/data-engineer-i-cmt) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager, RWA, WW Returns & Recommerce](https://www.amazon.jobs/en/jobs/10614205/program-manager-rwa-ww-returns-recommerce) · Hyderabad, Telangana, IND · since 2026-11-29
 - 🆕 **Amazon** — [IT Support Engineer I, RAD](https://www.amazon.jobs/en/jobs/10614378/it-support-engineer-i-rad) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Channel Team Lead - AMZL , AMZL](https://www.amazon.jobs/en/jobs/10594320/channel-team-lead-amzl-amzl) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer I, Business Data Technologies](https://www.amazon.jobs/en/jobs/10602774/data-engineer-i-business-data-technologies) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Associate, Quality Services, Device Tech support](https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610415/inv-specialist-in-worlwide-operations-investigations) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [FinOps Manager - AP, Accounts Payable Operations team](https://www.amazon.jobs/en/jobs/10594348/finops-manager-ap-accounts-payable-operations-team) · Pune, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Intelligence Manager, Cross Border Science and Analytics](https://www.amazon.jobs/en/jobs/10605718/business-intelligence-manager-cross-border-science-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610414/inv-specialist-in-worlwide-operations-investigations) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Product Manager-Tech, Amazon Supply Chain Services](https://www.amazon.jobs/en/jobs/10611660/sr-product-manager-tech-amazon-supply-chain-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10614409/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10615141/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Technician, Data Center Operations (DCO)](https://www.amazon.jobs/en/jobs/10615143/data-center-technician-data-center-operations-dco) · Mumbai, Maharashtra, IND · since 2026-11-29
 - 🆕 **Amazon** — [Sr Associate - Account Manager, Omnichannel](https://www.amazon.jobs/en/jobs/10615154/sr-associate-account-manager-omnichannel) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [TEAM LEAD](https://www.amazon.jobs/en/jobs/10595208/team-lead) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Content Acquisition Manager - Prime Videos, Amazon Prime Video](https://www.amazon.jobs/en/jobs/10594269/content-acquisition-manager-prime-videos-amazon-prime-video) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10600801/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10598698/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Prod Compliance Associate Sr, Brand Protection](https://www.amazon.jobs/en/jobs/10597811/prod-compliance-associate-sr-brand-protection) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Procurement Program Manager, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10597390/procurement-program-manager-global-procurement-central-services-gpcs) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10594364/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [ICQA Research Analyst, ICQA](https://www.amazon.jobs/en/jobs/10594283/icqa-research-analyst-icqa) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Area Manager](https://www.amazon.jobs/en/jobs/10595138/area-manager) · Ahmedabad, Gujarat, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager II, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597453/program-manager-ii-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager-I, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597454/program-manager-i-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10596304/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · New Delhi, Delhi, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Intelligence Engineer II, Prime Video APAC and ANZ Analytics Team](https://www.amazon.jobs/en/jobs/10595085/business-intelligence-engineer-ii-prime-video-apac-and-anz-analytics-team) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr Program Manager- FC Returns, ACES](https://www.amazon.jobs/en/jobs/10598564/sr-program-manager-fc-returns-aces) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Product Manager - Technical, Amazon Business](https://www.amazon.jobs/en/jobs/10601873/sr-product-manager-technical-amazon-business) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Support Engineer, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10607845/support-engineer-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602121/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Analyst Support, AOP Research Science](https://www.amazon.jobs/en/jobs/10596571/business-analyst-support-aop-research-science) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Senior Delivery Consultant – (AI/ML Specialist), Telecommunications, AWS Professional Services](https://www.amazon.jobs/en/jobs/10595037/senior-delivery-consultant-ai-ml-specialist-telecommunications-aws-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605601/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager, Amazon Advertising](https://www.amazon.jobs/en/jobs/10599649/program-manager-amazon-advertising) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Tririga Solution Architect, Close Systems](https://www.amazon.jobs/en/jobs/10592064/tririga-solution-architect-close-systems) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Community Management Associate, Selling Partner Communities (SPC)](https://www.amazon.jobs/en/jobs/10593639/community-management-associate-selling-partner-communities-spc) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Growth Manager I, SmartBiz](https://www.amazon.jobs/en/jobs/10611188/growth-manager-i-smartbiz) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596172/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Program Manager, SFI](https://www.amazon.jobs/en/jobs/10594497/sr-program-manager-sfi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605602/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Risk Specialist I, WW - Ops Finance - Transportation Controllership](https://www.amazon.jobs/en/jobs/10606883/risk-specialist-i-ww-ops-finance-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, HYD-Infinity - DCEO](https://www.amazon.jobs/en/jobs/10591981/data-center-engineering-operations-engineer-hyd-infinity-dceo) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Team Lead, Sort Center](https://www.amazon.jobs/en/jobs/10603013/team-lead-sort-center) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [Brand Specialist](https://www.amazon.jobs/en/jobs/10595079/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Data Engineer, Agentic Data Platform, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602102/data-engineer-agentic-data-platform-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 **Amazon** — [BIE II, Tax](https://www.amazon.jobs/en/jobs/10593344/bie-ii-tax) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager I, Amazon Now Ops, Central Operations](https://www.amazon.jobs/en/jobs/10595120/manager-i-amazon-now-ops-central-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596169/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Construction Cost Engineer, Cost Control](https://www.amazon.jobs/en/jobs/10606736/construction-cost-engineer-cost-control) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Operations Manager, AMXL FC, BLX1](https://www.amazon.jobs/en/jobs/10595086/operations-manager-amxl-fc-blx1) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595185/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595186/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595190/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595187/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595188/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595189/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595191/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595182/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Sr. Technical Program Manager, Alexa Automotive](https://www.amazon.jobs/en/jobs/10590240/sr-technical-program-manager-alexa-automotive) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594467/cluster-manager-quick-commerce) · Ahmedabad, Gujarat, IND · since 2026-11-29
-- 🆕 **Amazon** — [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594461/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Account Manager I, B2B Marketplace](https://www.amazon.jobs/en/jobs/10603441/account-manager-i-b2b-marketplace) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 **Amazon** — [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594468/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 **Amazon** — [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602123/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Prod Compliance AssociateSr ML, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595195/prod-compliance-associatesr-ml-global-solutions-risk-and-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Program Manager - AI/ML & analytics, Amazon Now, Amazon Now 3P](https://www.amazon.jobs/en/jobs/10597512/program-manager-ai-ml-analytics-amazon-now-amazon-now-3p) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 **Amazon** — [Team Lead -  AMZL Last Mile, Team Lead](https://www.amazon.jobs/en/jobs/10595201/team-lead-amzl-last-mile-team-lead) · Bhubaneswar, Odisha, IND · since 2026-11-29
-- 🆕 **Amazon** — [Quality Manager, Last Mile ACES - Quality](https://www.amazon.jobs/en/jobs/10603066/quality-manager-last-mile-aces-quality) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10615159/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10615167/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Buyer, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10615176/buyer-global-procurement-central-services-gpcs) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
+- 🆕 **Amazon** — [Mgr II, Supply Chain, RSO NA IB , ROC](https://www.amazon.jobs/en/jobs/10615229/mgr-ii-supply-chain-rso-na-ib-roc) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Transportation Specialist, India Transport Execution](https://www.amazon.jobs/en/jobs/10615279/transportation-specialist-india-transport-execution) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615426/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615427/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Data Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615575/senior-data-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Senior Business Intelligence Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615576/senior-business-intelligence-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Analyst I, Business assessment and reinforcement (BAR)](https://www.amazon.jobs/en/jobs/10615622/business-analyst-i-business-assessment-and-reinforcement-bar) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Analyst, WHS Data](https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager (L4)](https://www.amazon.jobs/en/jobs/10615631/program-manager-l4) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615635/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615636/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10615641/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [L&D Program Manager - Supply Chain, Central Programs](https://www.amazon.jobs/en/jobs/10615643/l-d-program-manager-supply-chain-central-programs) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Area Manager](https://www.amazon.jobs/en/jobs/10615644/area-manager) · Thane, Maharashtra, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager I, AMXL Planning](https://www.amazon.jobs/en/jobs/10615654/program-manager-i-amxl-planning) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Program Manager II, IN Supply Chain](https://www.amazon.jobs/en/jobs/10615664/program-manager-ii-in-supply-chain) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Transportation Specialist, RoW Transportation Execution, Line Haul Field, Linehaul Field Fixed](https://www.amazon.jobs/en/jobs/10615681/transportation-specialist-row-transportation-execution-line-haul-field-linehaul-field-fixed) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Process Specialist, Operations as a Service (OaaS), North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10615691/process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 **Amazon** — [Business Intelligence Engineer, Prime Video Finance](https://www.amazon.jobs/en/jobs/10615772/business-intelligence-engineer-prime-video-finance) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 **Amazon** — [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist) · Mumbai, Maharashtra, IND · since 2026-11-29
 - 🆕 **Airbus** — Job 230119d78d0d033d · since 2026-11-29
 - 🆕 **Airbus** — Job 2857694451bb768d · since 2026-11-29
 - 🆕 **Airbus** — Job 3d8aceb6fa333190 · since 2026-11-29
@@ -1124,7 +1176,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Airbus** — Job f202b3f4304b29c7 · since 2026-11-29
 - 🆕 **Airbus** — Job feb980d32daada1f · since 2026-11-29
 - 🆕 **Airbnb** — Job 755ec3c089f24e16 · since 2026-11-29
-- 🆕 **Air India Express** — Job 888c257f57701521 · since 2026-11-29
+- 🆕 **Air India Express** — [Partnerships & Alliances](https://www.airindiaexpress.com/partnerships-and-alliances) · since 2026-11-29
 - 🆕 **Agoda** — Job 163f2146b6160b2b · since 2026-11-29
 - 🆕 **Agoda** — Job 25ea919cecab48ca · since 2026-11-29
 - 🆕 **Agoda** — Job 7c82f4b25558bcca · since 2026-11-29
@@ -1148,23 +1200,20 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Adidas** — Job 55a37e4f6e9fb4d4 · since 2026-11-29
 - 🆕 **Adidas** — Job 59b413285e02419d · since 2026-11-29
 - 🆕 **Adidas** — Job bcd190230f243849 · since 2026-11-29
-- 🆕 **Accor** — Job 025b501e8990d80a · since 2026-11-29
-- 🆕 **Accor** — Job 21e665a4dcab5e55 · since 2026-11-29
-- 🆕 **Accor** — Job 3f7a17d463cfb260 · since 2026-11-29
-- 🆕 **Accor** — Job d11a2ea9453ac437 · since 2026-11-29
-- 🆕 **Accor** — Job f75f6b0905666bbb · since 2026-11-29
+- 🆕 **Accor** — [Pricing & Revenue Management Jobs](https://careers.accor.com/pricing-revenue-management-jobs) · since 2026-11-29
+- 🆕 **Accor** — [Sales Jobs](https://careers.accor.com/sales-jobs) · since 2026-11-29
+- 🆕 **Accor** — [Marketing & Communications Jobs](https://careers.accor.com/marketing-communications-jobs) · since 2026-11-29
+- 🆕 **Accor** — [Procurement Jobs](https://careers.accor.com/procurement-jobs) · since 2026-11-29
+- 🆕 **Accor** — [Business Development Jobs](https://careers.accor.com/business-development-jobs) · since 2026-11-29
 
-## 🔎 Check these yourself (37)
+## 🔎 Check these yourself (29)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
-- **Abbott** (Pharma & Healthcare) — _too many requests_ — [Careers page](https://www.jobs.abbott/) · [Google](https://www.google.com/search?q=Abbott+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Abbott&location=India)
 - **Accenture** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://www.accenture.com/in-en/careers/jobsearch) · [Google](https://www.google.com/search?q=Accenture+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Accenture&location=India)
-- **Adobe** (Technology & Internet) — _too many requests_ — [Careers page](https://careers.adobe.com/us/en/search-results) · [Google](https://www.google.com/search?q=Adobe+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Adobe&location=India)
-- **Air Works** (Aviation & Aerospace) — [Careers page](https://www.airworks.in/careers) · [Google](https://www.google.com/search?q=Air+Works+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Air+Works&location=India)
+- **Air Works** (Aviation & Aerospace) — _couldn't open the site_ — [Careers page](https://www.airworks.in/careers) · [Google](https://www.google.com/search?q=Air+Works+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Air+Works&location=India)
 - **Barclays** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://search.jobs.barclays/) · [Google](https://www.google.com/search?q=Barclays+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Barclays&location=India)
 - **Bharti Airtel** (Auto, Manufacturing, Energy & Conglomerates) — [Careers page](https://www.airtel.in/careers/) · [Google](https://www.google.com/search?q=Bharti+Airtel+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Bharti+Airtel&location=India)
-- **Boeing** (Aviation & Aerospace) — _too many requests_ — [Careers page](https://jobs.boeing.com/search-jobs/India) · [Google](https://www.google.com/search?q=Boeing+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Boeing&location=India)
 - **BP** (Auto, Manufacturing, Energy & Conglomerates) — _too many requests_ — [Careers page](https://www.bp.com/en/global/corporate/careers.html) · [Google](https://www.google.com/search?q=BP+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=BP&location=India)
 - **Citi** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://jobs.citi.com/) · [Google](https://www.google.com/search?q=Citi+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Citi&location=India)
 - **Coca-Cola** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.coca-colacompany.com/) · [Google](https://www.google.com/search?q=Coca-Cola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Coca-Cola&location=India)
@@ -1174,13 +1223,11 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Dream Sports (Dream11)** (Technology & Internet) — _careers page not found_ — [Careers page](https://www.dreamsports.group/careers/) · [Google](https://www.google.com/search?q=Dream+Sports+%28Dream11%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dream+Sports+%28Dream11%29&location=India)
 - **FedEx** (Logistics & Supply Chain) — _too many requests_ — [Careers page](https://careers.fedex.com/) · [Google](https://www.google.com/search?q=FedEx+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=FedEx&location=India)
 - **Four Seasons** (Hospitality, Food Service & Travel) — [Careers page](https://careers.fourseasons.com/us/en/search-results) · [Google](https://www.google.com/search?q=Four+Seasons+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Four+Seasons&location=India)
-- **GE Aerospace** (Aviation & Aerospace) — _too many requests_ — [Careers page](https://careers.geaerospace.com/global/en/search-results) · [Google](https://www.google.com/search?q=GE+Aerospace+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=GE+Aerospace&location=India)
 - **GE HealthCare** (Pharma & Healthcare) — _too many requests_ — [Careers page](https://careers.gehealthcare.com/) · [Google](https://www.google.com/search?q=GE+HealthCare+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=GE+HealthCare&location=India)
-- **GSK** (Pharma & Healthcare) — _too many requests_ — [Careers page](https://jobs.gsk.com/) · [Google](https://www.google.com/search?q=GSK+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=GSK&location=India)
 - **Hindustan Unilever / Unilever** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.unilever.com/en/search-jobs) · [Google](https://www.google.com/search?q=Hindustan+Unilever+%2F+Unilever+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Hindustan+Unilever+%2F+Unilever&location=India)
 - **IDFC FIRST Bank** (Banking, Financial Services & Insurance) — [Careers page](https://www.idfcfirstbank.com/careers) · [Google](https://www.google.com/search?q=IDFC+FIRST+Bank+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=IDFC+FIRST+Bank&location=India)
 - **Kenvue** (FMCG & Consumer Goods) — [Careers page](https://jobs.kenvue.com/) · [Google](https://www.google.com/search?q=Kenvue+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Kenvue&location=India)
-- **Lemon Tree Hotels** (Hospitality, Food Service & Travel) — [Careers page](https://careers.lemontreehotels.com/) · [Google](https://www.google.com/search?q=Lemon+Tree+Hotels+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Lemon+Tree+Hotels&location=India)
+- **Lemon Tree Hotels** (Hospitality, Food Service & Travel) — _couldn't open the site_ — [Careers page](https://careers.lemontreehotels.com/) · [Google](https://www.google.com/search?q=Lemon+Tree+Hotels+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Lemon+Tree+Hotels&location=India)
 - **Mars** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.mars.com/) · [Google](https://www.google.com/search?q=Mars+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Mars&location=India)
 - **McKinsey & Company** (Consulting & Professional Services) — _couldn't open the site_ — [Careers page](https://www.mckinsey.com/careers/search-jobs) · [Google](https://www.google.com/search?q=McKinsey+%26+Company+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=McKinsey+%26+Company&location=India)
 - **Nike** (Retail, Fashion & E-commerce) — _too many requests_ — [Careers page](https://careers.nike.com/) · [Google](https://www.google.com/search?q=Nike+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nike&location=India)
@@ -1188,13 +1235,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Pernod Ricard** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pernod-ricard.com/en/careers) · [Google](https://www.google.com/search?q=Pernod+Ricard+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pernod+Ricard&location=India)
 - **Pfizer** (Pharma & Healthcare) — _too many requests_ — [Careers page](https://www.pfizer.com/about/careers) · [Google](https://www.google.com/search?q=Pfizer+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pfizer&location=India)
 - **Philips** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.careers.philips.com/) · [Google](https://www.google.com/search?q=Philips+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Philips&location=India)
-- **Procter & Gamble** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pgcareers.com/global/en/search-results) · [Google](https://www.google.com/search?q=Procter+%26+Gamble+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Procter+%26+Gamble&location=India)
-- **S&P Global** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://careers.spglobal.com/) · [Google](https://www.google.com/search?q=S%26P+Global+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=S%26P+Global&location=India)
 - **Samsung India** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.samsung.com/in/aboutsamsung/careers/) · [Google](https://www.google.com/search?q=Samsung+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Samsung+India&location=India)
 - **Shell** (Auto, Manufacturing, Energy & Conglomerates) — _too many requests_ — [Careers page](https://www.shell.com/careers) · [Google](https://www.google.com/search?q=Shell+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Shell&location=India)
 - **Sodexo** — [Google](https://www.google.com/search?q=Sodexo+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Sodexo&location=India)
 - **Sprinklr** (Technology & Internet) — _too many requests_ — [Careers page](https://www.sprinklr.com/careers/) · [Google](https://www.google.com/search?q=Sprinklr+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Sprinklr&location=India)
-- **Target India** (Retail, Fashion & E-commerce) — _too many requests_ — [Careers page](https://corporate.target.com/careers) · [Google](https://www.google.com/search?q=Target+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Target+India&location=India)
 
 ## Auto, Manufacturing, Energy & Conglomerates (48)
 
@@ -1279,11 +1323,11 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 Job bce2d251bb72a5b1 · since 2026-11-29
 - 🆕 Job c1f4d01f2f72508b · since 2026-11-29
 
-## Aviation & Aerospace (24)
+## Aviation & Aerospace (27)
 
 ### Air India Express (1)
 
-- 🆕 Job 888c257f57701521 · since 2026-11-29
+- 🆕 [Partnerships & Alliances](https://www.airindiaexpress.com/partnerships-and-alliances) · since 2026-11-29
 
 ### Airbus (15)
 
@@ -1303,27 +1347,36 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 Job f202b3f4304b29c7 · since 2026-11-29
 - 🆕 Job feb980d32daada1f · since 2026-11-29
 
+### Boeing (2)
+
+- 🆕 [Senior Business Operations Specialist](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Senior-Business-Operations-Specialist_JR2026526587-2) · IND - Bangalore, India · since 2026-11-30
+- 🆕 [Estimating & Pricing - Senior Manager](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/IND---Bangalore-India/Estimating---Pricing---Senior-Manager_JR2026530759) · IND - Bangalore, India · since 2026-11-30
+
 ### Emirates Group (2)
 
-- 🆕 Job 98b2e0719e495be0 · since 2026-11-29
-- 🆕 Job efeccf4d6d4ce964 · since 2026-11-29
+- 🆕 [Commercial](https://www.emiratesgroupcareers.com/search-and-apply/#Commercial) · since 2026-11-29
+- 🆕 [Airline & Airport Operations](https://www.emiratesgroupcareers.com/search-and-apply/#Airline & Airport Operations) · since 2026-11-29
 
 ### Etihad Airways (2)
 
 - 🆕 [Corporate Sales Representative (Washington)](https://jobs.smartrecruiters.com/EtihadAirways5/744000160166405) · Washington D.C, , United States (Remote) · since 2026-11-29
 - 🆕 [Sales Representative (Delhi)](https://jobs.smartrecruiters.com/EtihadAirways5/744000163156698) · Delhi, DL, India · since 2026-11-29
 
+### GE Aerospace (1)
+
+- 🆕 [Legacy Military Programs Sales Manager](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Brindisi/Legacy-Military-Programs-Sales-Manager_R5043656-1) · 3 Locations · since 2026-11-30
+
 ### Lufthansa Group (1)
 
-- 🆕 Job 572241853cd3d2a1 · since 2026-11-29
+- 🆕 [Mit Sicherheit ans Ziel: Airline Consulting trifft IT-Security](https://blog.lufthansagroup.careers/mit-sicherheit-ans-ziel-airline-consulting-trifft-it-security/) · since 2026-11-29
 
 ### Rolls-Royce (3)
 
-- 🆕 Job 01cd66753a7cf2a9 · since 2026-11-29
-- 🆕 Job b7d7d117ffc69b2f · since 2026-11-29
-- 🆕 Job f527b40d9d859745 · since 2026-11-29
+- 🆕 [Supply Chain & Procurement](https://careers.rolls-royce.com/en/professionals/supply-chain-and-procurement) · since 2026-11-29
+- 🆕 [Sales & Marketing](https://careers.rolls-royce.com/en/professionals/sales-and-marketing) · since 2026-11-29
+- 🆕 [Sales](https://careers.rolls-royce.com/en/jobs?department=Customer+Management) · since 2026-11-29
 
-## Banking, Financial Services & Insurance (204)
+## Banking, Financial Services & Insurance (211)
 
 ### Aditya Birla Capital (9)
 
@@ -1372,8 +1425,14 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Associate - Creative Technologist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812233) · Mumbai, Maharashtra, India · since 2026-11-29
 - 🆕 [Associate - Business Management Associate, Operations Analytics and Transformation](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812263) · Mumbai, Maharashtra, India · since 2026-11-29
 
-### Kotak Mahindra Bank (165)
+### Kotak Mahindra Bank (171)
 
+- 🆕 [Acquisition Manager_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277730) · Delhi, India · since 2026-11-30
+- 🆕 [Premier Relationship Manager_Digital Banking Kotak 811-Sales_Bhopal](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277731) · Bhopal, Madhya Pradesh, India · since 2026-11-30
+- 🆕 [Elite Relationship Manager - WC_Working Capital-Sales_Nagpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277734) · Nagpur, Maharashtra, India · since 2026-11-30
+- 🆕 [Acquisition Manager-Product GRA_Sales-Regional sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277736) · Ahmedabad, Gujarat, India · since 2026-11-30
+- 🆕 [Premier Acquisition Manager_Sales-Sales_Guwahati](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277737) · Guwahati, Assam, India · since 2026-11-30
+- 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277738) · Hyderabad, Telangana, India · since 2026-11-30
 - 🆕 [Strategy Manager-CREDIT CARD-Hardship Assistance Unit](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/256911) · Mumbai, Maharashtra, India · since 2026-11-29
 - 🆕 [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA_0405_4347_1056184_HRR](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/273655) · Sonipat, Haryana, India · since 2026-11-29
 - 🆕 [Acquisition Manager_Sales-Sales_Warangal](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277100) · Warangal, Telangana, India · since 2026-11-29
@@ -1556,6 +1615,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 Job b92bd48e56345ddf · since 2026-11-29
 - 🆕 Job e7e78ca15b857767 · since 2026-11-29
 
+### S&P Global (1)
+
+- 🆕 [Operations Specialist, Operations](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Operations-Specialist--Operations_332688-2) · Gurugram, Haryana · since 2026-11-30
+
 ### Tata Capital (2)
 
 - 🆕 Job 85598c3dec9b16af · since 2026-11-29
@@ -1565,25 +1628,27 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - 🆕 Job 94b18d00ee4d8369 · since 2026-11-29
 
-## Consulting & Professional Services (210)
+## Consulting & Professional Services (241)
 
 ### Bain & Company (5)
 
-- 🆕 Job 01c27b6667891e15 · since 2026-11-29
-- 🆕 Job 5ba38c9e9f5ea3b8 · since 2026-11-29
-- 🆕 Job 931cf89f771c9692 · since 2026-11-29
-- 🆕 Job 9d9f1a3a145e8238 · since 2026-11-29
-- 🆕 Job d93ad621d14e5ead · since 2026-11-29
+- 🆕 [Consultant Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 59 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10409) · since 2026-11-29
+- 🆕 [Associate Consultant Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 58 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10397) · since 2026-11-29
+- 🆕 [Senior Accountant, General Accounting (m/f/d) Business Operations Finance Permanent Full-Time Warsaw APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=111154) · since 2026-11-29
+- 🆕 [Performance Improvement - Senior Manager, Tokyo Management Consulting Permanent Full-Time Tokyo APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=112288) · since 2026-11-29
+- 🆕 [Senior Manager Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 37 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10439) · since 2026-11-29
 
 ### Deloitte (USI, India offices) (4)
 
-- 🆕 [Agent SecOps Engineer - Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Agent-SecOps-Engineer-Consultant-Data-and-Insights/376565) · since 2026-11-29
+- 🆕 [Specialist - Security Infrastructure Monitoring Analyst - Deloitte Security Operations Centre - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-ES-L35-DSOC-Security-Infrastructure-Monitoring-Analyst-Specialist/376456) · since 2026-11-29
 - 🆕 [Agent SecOps Engineer - Senior Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Agent-SecOps-Engineer-Senior-Consultant-Data-and-Insights/376564) · since 2026-11-29
 - 🆕 [Conversational AI Designer - Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Conversational-AI-Designer-Consultant-Data-and-Insights/376563) · since 2026-11-29
-- 🆕 [Specialist - Security Infrastructure Monitoring Analyst - Deloitte Security Operations Centre - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-ES-L35-DSOC-Security-Infrastructure-Monitoring-Analyst-Specialist/376456) · since 2026-11-29
+- 🆕 [Agent SecOps Engineer - Consultant, Data and Insights - Sales and Services - Customer](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-Customer-S-S-Agent-SecOps-Engineer-Consultant-Data-and-Insights/376565) · since 2026-11-29
 
-### EXL (13)
+### EXL (15)
 
+- 🆕 [Transformation Solution Consultant](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19328) · Pune, Maharashtra, India · since 2026-11-30
+- 🆕 [Associate - Business Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/21878) · Gurugram, Haryana, India · since 2026-11-30
 - 🆕 [Business Analyst A2](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/18152) · Ahmedabad, Gujarat, India · since 2026-11-29
 - 🆕 [Assistant Manager - Business Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/19440) · Chennai, Tamil Nadu, India · since 2026-11-29
 - 🆕 [Senior Executive - Operations](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20322) · Chennai, Tamil Nadu, India · since 2026-11-29
@@ -1602,73 +1667,102 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - 🆕 [Senior Consultant- Pharma](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Consultant--Pharma_SR-39944-1) · 2 Locations · since 2026-11-29
 - 🆕 [Strategic Sourcing Manager](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Procurement-Manager_SR-43139) · Bengaluru · since 2026-11-29
-- 🆕 [Senior Product Manager - Cogentiq CX](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842) · Bengaluru · since 2026-11-29
-- 🆕 [Account Growth Manager, Telecom](https://fractal.wd1.myworkdayjobs.com/Careers/job/Texas/Account-Growth-Manager--Telecom_SR-47771) · 5 Locations · since 2026-11-29
 - 🆕 [Senior CPG Account Growth Manager](https://fractal.wd1.myworkdayjobs.com/Careers/job/Texas/Senior-CPG-Account-Growth-Manager_SR-47695) · 3 Locations · since 2026-11-29
+- 🆕 [Account Growth Manager, Telecom](https://fractal.wd1.myworkdayjobs.com/Careers/job/Texas/Account-Growth-Manager--Telecom_SR-47771) · 5 Locations · since 2026-11-29
+- 🆕 [Senior Product Manager - Cogentiq CX](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Product-Manager---Cogentiq-CX_SR-47842) · Bengaluru · since 2026-11-29
 - 🆕 [Senior Consultant](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Senior-Consultant_SR-48074) · Bengaluru · since 2026-11-29
 
-### Gartner (11)
+### Gartner (12)
 
-- 🆕 Job 0d7747ecde892605 · since 2026-11-29
-- 🆕 Job 11fa08694a110cbf · since 2026-11-29
-- 🆕 Job 147bc732e91d0e02 · since 2026-11-29
-- 🆕 Job 17f22b1ef35c5320 · since 2026-11-29
-- 🆕 Job 2e7dd9cbaefcddae · since 2026-11-29
+- 🆕 [Sr Data Analyst (Advanced Analytics + LLM/GenAI)](https://jobs.gartner.com/jobs/job/113569-sr-data-analyst-advanced-analytics-llm-genai/) · since 2026-11-30
+- 🆕 [Global Technology Sales, Senior Recruiter, Public Sector](https://jobs.gartner.com/jobs/job/116383-global-technology-sales-senior-recruiter-public-sector/) · since 2026-11-29
+- 🆕 [Business Development Manager](https://jobs.gartner.com/jobs/job/111217-business-development-manager/) · since 2026-11-29
+- 🆕 [Business Development Executive (Large Enterprise), Gartner for Legal, Risk & Compliance](https://jobs.gartner.com/jobs/job/99729-business-development-executive-large-enterprise-gartner-for-legal-risk-compliance/) · since 2026-11-29
+- 🆕 [Business Development Executive (Mid-Size Enterprise), Gartner for Legal, Risk and Compliance Leaders](https://jobs.gartner.com/jobs/job/115916-business-development-executive-mid-size-enterprise-gartner-for-legal-risk-and-compliance-leaders/) · since 2026-11-29
+- 🆕 [Manager, Data Analytics](https://jobs.gartner.com/jobs/job/116186-manager-data-analytics/) · since 2026-11-29
 - 🆕 Job 78d463acf5a87844 · since 2026-11-29
-- 🆕 Job 7ce2f77d73d09c7c · since 2026-11-29
-- 🆕 Job 9d542433bc396606 · since 2026-11-29
-- 🆕 Job a2fc956eb9ede2d0 · since 2026-11-29
-- 🆕 Job ba60042d3f385f71 · since 2026-11-29
+- 🆕 [Marketing Associate](https://jobs.gartner.com/jobs/job/116163-marketing-associate/) · since 2026-11-29
+- 🆕 [Manager, Strategic Account Programs](https://jobs.gartner.com/jobs/job/114949-manager-strategic-account-programs/) · since 2026-11-29
+- 🆕 [Global Technology Sales Recruiter](https://jobs.gartner.com/jobs/job/116382-global-technology-sales-recruiter/) · since 2026-11-29
+- 🆕 [Global Technology Sales Recruiter](https://jobs.gartner.com/jobs/job/116381-global-technology-sales-recruiter/) · since 2026-11-29
 - 🆕 Job dfac7a8d262d2849 · since 2026-11-29
 
 ### Genpact (5)
 
-- 🆕 Job JR10026254 · since 2026-11-29
-- 🆕 Job JR10029850 · since 2026-11-29
-- 🆕 Job JR10034134 · since 2026-11-29
-- 🆕 Job JR10035321 · since 2026-11-29
-- 🆕 Job JR10037064 · since 2026-11-29
+- 🆕 [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Consultant---Enterprise-Risk-Advisory-4B_JR10026254) · 1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon · since 2026-11-29
+- 🆕 [Associate Consultant - Enterprise Risk Advisory 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Associate-Consultant---Enterprise-Risk-Advisory-4A_JR10029850) · 1415-G-ENTERPRISE RISK CONSULTING: FF, 22B, Gurgaon · since 2026-11-29
+- 🆕 [Lead Business Analyst 4D](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-The-Square-4th-Floor-Andheri-East-Mumbai/Lead-Business-Analyst-4D_JR10034134) · 1401-GIPL: The Square, 4th Floor, Andheri East, Mumbai · since 2026-11-29
+- 🆕 [Specialist - Sales Support 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Specialist---Sales-Support-4A_JR10035321-1) · 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad · since 2026-11-29
+- 🆕 [Analyst, Domain Analytics, SCM 5B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Analyst--Domain-Analytics--SCM-5B_JR10037064) · 1401-G-India: 14-45, Uppal, STPI, Hyderabad · since 2026-11-29
 
-### IBM (20)
+### IBM (33)
 
+- 🆕 [Data & Analytics Data Scientist-Artificial Intelligence Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130290&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Business Transformation Consultant-Finance Transformation Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130526&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130547&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130557&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Technical Consultant-AI Integration Professional PUNE, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131462&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Package Consultant-SAP BTP Professional Hyderabad, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131486&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Enterprise Operations Finance & Admin Business Analyst - RTR (Japanese Bilingual) Professional PETALING JAYA, MY](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132646&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134322&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Package Consultant-SAP Application Extensions Professional BHUBANESWAR, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136031&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Package Consultant-Workday Benefits & Compensation Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136383&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Data & Analytics Data Engineer-Data Platforms-SnowFlake Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138148&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Consulting Package Consultant-SAP HANA SCM EWM Professional PUNE, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138466&source=WEB_Search_NA) · since 2026-11-30
+- 🆕 [Enterprise Operations PROCESS DELIVERY SPECIALIST-RECORD TO REPORT Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137364&source=WEB_Search_NA) · since 2026-11-30
 - 🆕 Job 000ae9f5ee5cb9e1 · since 2026-11-29
 - 🆕 Job 090ee09ff7d21ce6 · since 2026-11-29
-- 🆕 Job 0de5a704e51fa859 · since 2026-11-29
+- 🆕 [Consulting Business Analyst - Banking Professional BANGKOK, TH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130451&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 Job 1b41d72f179df318 · since 2026-11-29
 - 🆕 Job 1d6e74fd22056d50 · since 2026-11-29
-- 🆕 Job 24dbcd4324f66a08 · since 2026-11-29
+- 🆕 [Consulting Security Consultant-Data Security Professional MUMBAI, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134219&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 Job 31f8bf2c2315fe8a · since 2026-11-29
 - 🆕 Job 3afaacd4a85a39a8 · since 2026-11-29
-- 🆕 Job 4249d7374a23b89a · since 2026-11-29
+- 🆕 [Consulting Application Consultant-AWS Cloud Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133206&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 Job 5537ff2eb02717b3 · since 2026-11-29
 - 🆕 Job 6aff880482c16047 · since 2026-11-29
 - 🆕 Job 70942246036fedc0 · since 2026-11-29
 - 🆕 Job 77f0f8f19a7937fd · since 2026-11-29
-- 🆕 Job 7c7713faf01eae45 · since 2026-11-29
+- 🆕 [Consulting Senior Managing Consultant - Warehousing & Logistics Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133466&source=WEB_Search_NA) · since 2026-11-29
 - 🆕 Job 930ef20c006a30a6 · since 2026-11-29
 - 🆕 Job b236d0d08b3a7001 · since 2026-11-29
 - 🆕 Job ba76b4c011a6a6dd · since 2026-11-29
 - 🆕 Job c677dc6ae875b6cf · since 2026-11-29
-- 🆕 Job edaa632aaed6c77c · since 2026-11-29
-- 🆕 Job f3eaabfb45bcfad8 · since 2026-11-29
+- 🆕 [Data & Analytics Data Warehouse Engineer Professional QUEZON CITY, PH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133581&source=WEB_Search_NA) · since 2026-11-29
+- 🆕 [Consulting Technical Consultant-AI Integration Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132337&source=WEB_Search_NA) · since 2026-11-29
 
 ### Kantar (1)
 
-- 🆕 Job 54130e62d7eb91c7 · since 2026-11-29
+- 🆕 [app-static.turtl.co js.hs-analytics.net 2](https://www.kantar.com/404) · since 2026-11-29
 
 ### Kearney (8)
 
-- 🆕 Job 1b09bcb332a7abf0 · since 2026-11-29
-- 🆕 Job 6807fe31c62deeaa · since 2026-11-29
-- 🆕 Job 7c7b0f795114380e · since 2026-11-29
-- 🆕 Job 985aaba2ea1918f7 · since 2026-11-29
-- 🆕 Job c6b0e182ec36e1cb · since 2026-11-29
-- 🆕 Job c8b7a8e141e5bab4 · since 2026-11-29
-- 🆕 Job e635b123519a1241 · since 2026-11-29
-- 🆕 Job ef25f47aac2115e5 · since 2026-11-29
+- 🆕 [Kearney Associate, Digital Operations, Supply Chain Design & Optimization](https://kearney.recsolu.com/jobs/1T_5zCIA_duB-Q74pb7hAQ?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 [Consultant, Kearney Activate - Prokura](https://kearney.recsolu.com/jobs/HPqwrcq7Kq59Yz_QKpyV4g?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 [Consulting/Non-Consulting](https://kearney.recsolu.com/job_boards/1#collapse-513) · since 2026-11-29
+- 🆕 [Prokura France 2027 - Senior Consultant](https://kearney.recsolu.com/jobs/UNUuLOJ8aghyLY3zAOF0FA?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 [Kearney Strategic Operations End-to-End Associate](https://kearney.recsolu.com/jobs/ILF8XA5SQkiEw3ugUd-4SA?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 [Kearney Foresight Senior Business Analyst / Associate](https://kearney.recsolu.com/jobs/eVRAFBgiU2dZU3ICKnVwdA?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 [Kearney Bogotá Senior Business Analyst](https://kearney.recsolu.com/jobs/l_pG5fHbeLAZKkjxUfVfTw?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
+- 🆕 [Kearney Manager, Digital Operations, Supply Chain Design & Optimization](https://kearney.recsolu.com/jobs/A76oF2GWzNWY5IpNh7pDZw?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
 
-### KPMG India (107)
+### KPMG India (122)
 
+- 🆕 [Consultant : M&A Tech](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30042998) · Gurgaon, Haryana, India · since 2026-11-30
+- 🆕 [Associate Consultant - FDD](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30041475) · Mumbai, Maharashtra, India · since 2026-11-30
+- 🆕 [Consultant - Integration and Separation (M&A)](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30039986) · Mumbai, Maharashtra, India · since 2026-11-30
+- 🆕 [Junior Engineer AIS Platform and Support - Associate Consultant - MFT - KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040616) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Senior Engineer AIS Release and Deployment - Consultant - MFT - KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040621) · Noida, Uttar Pradesh, India · since 2026-11-30
+- 🆕 [Global Immigration : Associate Consultant - Australia Inbound Immigration](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30033193) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Global Immigration : Associate Consultant - Australia Inbound Immigration](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30033219) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [AI Engineer  - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028615) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Azure Data Engineer - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30030221) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Azure Data Engineer - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30030222) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Cyber IAM-Associate Consultant-KDN](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028066) · Hyderabad, Telangana, India · since 2026-11-30
+- 🆕 [Cyber IAM-Associate Consultant-KDN](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028064) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Azure Cloud Operations Engineer - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30028729) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Cyber_MS_MDR - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30027722) · Bangalore, Karnataka, India · since 2026-11-30
+- 🆕 [Cyber_MS_MDR - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30027248) · Bangalore, Karnataka, India · since 2026-11-30
 - 🆕 [Junior Engineer AIS Integration Support - Associate Consultant - MFT - KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30040619) · Bangalore, Karnataka, India · since 2026-11-29
 - 🆕 [Manager - GTS - Data and Analytics Methodology team member](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30041139) · Hyderabad, Telangana, India · since 2026-11-29
 - 🆕 [Assistant Manager : Financial Transformation (M&A)](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30045200) · Gurgaon, Haryana, India · since 2026-11-29
@@ -1796,28 +1890,28 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### PwC India (7)
 
-- 🆕 Job 57545dd15ebabacd · since 2026-11-29
-- 🆕 Job 7ba0651f6964041c · since 2026-11-29
-- 🆕 Job 7e980f194d568f3b · since 2026-11-29
-- 🆕 Job 9f9feb0ca17169e0 · since 2026-11-29
-- 🆕 Job ab87689ee11f7150 · since 2026-11-29
-- 🆕 Job b269d5471c0626bd · since 2026-11-29
-- 🆕 Job bd8d868f99aaa4d5 · since 2026-11-29
+- 🆕 [Data and Analytics](https://www.pwc.in/consulting/technology/data-and-analytics.html) · since 2026-11-29
+- 🆕 [Consulting](https://www.pwc.in/consulting.html) · since 2026-11-29
+- 🆕 [Climate and energy consulting](https://www.pwc.in/consulting/esg-consulting.html) · since 2026-11-29
+- 🆕 [Search Strategy& jobs](https://www.strategyand.pwc.com/us/en/careers.html) · since 2026-11-29
+- 🆕 [Exit planning](https://www.pwc.in/industries/private-equity/exit-planning.html) · since 2026-11-29
+- 🆕 [Strategy Consulting](https://www.strategyand.pwc.com/in/en.html) · since 2026-11-29
+- 🆕 [Technology Consulting](https://www.pwc.in/consulting/technology.html) · since 2026-11-29
 
 ### Roland Berger (3)
 
-- 🆕 Job 3d86cb2d4ddcdabf · since 2026-11-29
-- 🆕 Job 5856b8f54c914dd5 · since 2026-11-29
-- 🆕 Job acdee5042cb37fe7 · since 2026-11-29
+- 🆕 [Consulting: Career Starter](https://www.rolandberger.com/en/join/join-us/career-starter) · since 2026-11-29
+- 🆕 [Forbes World's Best Management Consulting Firms 2026](https://www.forbes.com/lists/worlds-best-management-consulting-firms/) · since 2026-11-29
+- 🆕 [Consulting: Professionals](https://www.rolandberger.com/en/join/join-us/professionals) · since 2026-11-29
 
 ### ZS Associates (6)
 
-- 🆕 Job 2f73683eecf19c93 · since 2026-11-29
-- 🆕 Job 3116b3d3f7163b82 · since 2026-11-29
-- 🆕 Job 3987306c6005afa4 · since 2026-11-29
-- 🆕 Job 745da22485ad4586 · since 2026-11-29
-- 🆕 Job 9d0f33e093a0b5a5 · since 2026-11-29
-- 🆕 Job c3499424cda25b05 · since 2026-11-29
+- 🆕 [Decision Analytics Lead - Supply Chain Planning](https://jobs.zs.com/all/jobs/90168?lang=en-us) · since 2026-11-29
+- 🆕 [Decision Analytics Associate Consultant (CMC - In-silico)](https://jobs.zs.com/all/jobs/89136?lang=en-us) · since 2026-11-29
+- 🆕 [EDGE Decision Analytics - Analyst I](https://jobs.zs.com/all/jobs/88618?lang=en-us) · since 2026-11-29
+- 🆕 [Decision Analytics Consultant - Forecasting](https://jobs.zs.com/all/jobs/24154?lang=en-us) · since 2026-11-29
+- 🆕 [AI Strategy Consultant](https://jobs.zs.com/all/jobs/32710?lang=en-us) · since 2026-11-29
+- 🆕 [Business Technology Solutions Consultant](https://jobs.zs.com/all/jobs/89571?lang=en-us) · since 2026-11-29
 
 ## FMCG & Consumer Goods (29)
 
@@ -1865,15 +1959,15 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 Job 89e7a1f3696e6eb7 · since 2026-11-29
 - 🆕 Job b15e76e2c7b2546e · since 2026-11-29
 
-## Hospitality, Food Service & Travel (48)
+## Hospitality, Food Service & Travel (49)
 
 ### Accor (5)
 
-- 🆕 Job 025b501e8990d80a · since 2026-11-29
-- 🆕 Job 21e665a4dcab5e55 · since 2026-11-29
-- 🆕 Job 3f7a17d463cfb260 · since 2026-11-29
-- 🆕 Job d11a2ea9453ac437 · since 2026-11-29
-- 🆕 Job f75f6b0905666bbb · since 2026-11-29
+- 🆕 [Pricing & Revenue Management Jobs](https://careers.accor.com/pricing-revenue-management-jobs) · since 2026-11-29
+- 🆕 [Sales Jobs](https://careers.accor.com/sales-jobs) · since 2026-11-29
+- 🆕 [Marketing & Communications Jobs](https://careers.accor.com/marketing-communications-jobs) · since 2026-11-29
+- 🆕 [Procurement Jobs](https://careers.accor.com/procurement-jobs) · since 2026-11-29
+- 🆕 [Business Development Jobs](https://careers.accor.com/business-development-jobs) · since 2026-11-29
 
 ### Agoda (5)
 
@@ -1889,15 +1983,15 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Expedia Group (9)
 
-- 🆕 [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Spain---Madrid/Commercial-Finance-Manager_R-111495) · 2 Locations · since 2026-11-29
+- 🆕 [Senior Technical Product Manager, Bidding & Optimization](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Senior-Product-Manager_R-107410) · 2 Locations · since 2026-11-29
 - 🆕 [Senior Product Manager, Loyalty](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Product-Manager--Loyalty_R-109310-1) · 2 Locations · since 2026-11-29
+- 🆕 [Senior Technical Lead, Marketing Technology & AI](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Technology-Lead--Engineering_R-109316) · 3 Locations · since 2026-11-29
+- 🆕 [Strategic Initiative Manager](https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167) · 3 Locations · since 2026-11-29
+- 🆕 [Senior Manager, Corporate Strategy](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Manager--Strategy_R-111180-1) · 2 Locations · since 2026-11-29
+- 🆕 [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Commercial-Finance-Manager_R-111444-1) · 2 Locations · since 2026-11-29
+- 🆕 [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Spain---Madrid/Commercial-Finance-Manager_R-111495) · 2 Locations · since 2026-11-29
 - 🆕 [Marketing Operations Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Marketing-Operations-Manager_R-111549-1) · 3 Locations · since 2026-11-29
 - 🆕 [Senior Strategy Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Spain---Madrid/Senior-Strategy-Manager_R-111568) · 2 Locations · since 2026-11-29
-- 🆕 [Strategic Initiative Manager](https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167) · 3 Locations · since 2026-11-29
-- 🆕 [Commercial Finance Manager](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Commercial-Finance-Manager_R-111444-1) · 2 Locations · since 2026-11-29
-- 🆕 [Senior Manager, Corporate Strategy](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Senior-Manager--Strategy_R-111180-1) · 2 Locations · since 2026-11-29
-- 🆕 [Senior Technical Product Manager, Bidding & Optimization](https://expedia.wd108.myworkdayjobs.com/search/job/UK---London/Senior-Product-Manager_R-107410) · 2 Locations · since 2026-11-29
-- 🆕 [Senior Technical Lead, Marketing Technology & AI](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Technology-Lead--Engineering_R-109316) · 3 Locations · since 2026-11-29
 
 ### Hilton (7)
 
@@ -1918,8 +2012,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 Job c84af3dc7f720a1e · since 2026-11-29
 - 🆕 Job ffc692eaba356102 · since 2026-11-29
 
-### Marriott International (10)
+### Marriott International (11)
 
+- 🆕 [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26134073) · Haryana, India · since 2026-11-30
 - 🆕 [Sales Manager (Delhi Based)](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26139941) · Agra, Uttar Pradesh, India · since 2026-11-29
 - 🆕 [Dir-Sales & Marketing](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155383) · India · since 2026-11-29
 - 🆕 [AsstDir-Sales Catering Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155437) · Hyderabad, Telangana, India · since 2026-11-29
@@ -1940,7 +2035,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### The Leela Palaces (1)
 
-- 🆕 Job a589aa9443d8995f · since 2026-11-29
+- 🆕 [Responsible Supply Chain](https://www.theleela.com/responsible-sourcing) · since 2026-11-29
 
 ## Logistics & Supply Chain (22)
 
@@ -1984,13 +2079,22 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - 🆕 Job 326f9d8675c0b625 · since 2026-11-29
 
-## Pharma & Healthcare (1)
+## Pharma & Healthcare (4)
+
+### Abbott (1)
+
+- 🆕 [Territory Sales Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/INDIA---ODISHA---BHUBANESWAR/Territory-Sales-Manager_31168292) · INDIA - ODISHA - BHUBANESWAR · since 2026-11-30
+
+### GSK (2)
+
+- 🆕 [Associate - Skills and Learning Operations](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Associate---Skills-and-Learning-Operations_452377) · Bengaluru Luxor North Tower · since 2026-11-30
+- 🆕 [Logistics Process Manager – Manufacturing Warehouse (18-Month Secondment)](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK--London--New-Oxford-Street/Logistics-Process-Manager---Manufacturing-Warehouse--18-Month-Secondment-_451483-2) · 5 Locations · since 2026-11-30
 
 ### Sanofi (1)
 
 - 🆕 Job 07d04b09e8437ed4 · since 2026-11-29
 
-## Retail, Fashion & E-commerce (299)
+## Retail, Fashion & E-commerce (302)
 
 ### Adidas (5)
 
@@ -2002,130 +2106,206 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Amazon (262)
 
-- 🆕 [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Program Manager (L4)](https://www.amazon.jobs/en/jobs/10615631/program-manager-l4) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615427/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615426/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10615159/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Data Center Technician, Data Center Operations (DCO)](https://www.amazon.jobs/en/jobs/10615143/data-center-technician-data-center-operations-dco) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10615141/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Business Intelligence Engineer, Prime Video Finance](https://www.amazon.jobs/en/jobs/10615772/business-intelligence-engineer-prime-video-finance) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 [Business Analyst, WHS Data](https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Program Manager I, AMXL Planning](https://www.amazon.jobs/en/jobs/10615654/program-manager-i-amxl-planning) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Program Manager - Seller Reimbursement Tool, WW SAFE-T](https://www.amazon.jobs/en/jobs/10613857/sr-program-manager-seller-reimbursement-tool-ww-safe-t) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer I, CMT](https://www.amazon.jobs/en/jobs/10614089/data-engineer-i-cmt) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Transportation Specialist, India Transport Execution](https://www.amazon.jobs/en/jobs/10615279/transportation-specialist-india-transport-execution) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10615641/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Operations Lead, IN Transportation Compliance and Regulatory](https://www.amazon.jobs/en/jobs/10613811/operations-lead-in-transportation-compliance-and-regulatory) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613733/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Military Pathways 2027 (Transitioning Service Members)](https://www.amazon.jobs/en/jobs/10611129/military-pathways-2027-transitioning-service-members) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Program Manager II, IN Supply Chain](https://www.amazon.jobs/en/jobs/10615664/program-manager-ii-in-supply-chain) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager III, TESS](https://www.amazon.jobs/en/jobs/10613024/program-manager-iii-tess) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager, RWA, WW Returns & Recommerce](https://www.amazon.jobs/en/jobs/10614205/program-manager-rwa-ww-returns-recommerce) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613732/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Manager III Business Intel](https://www.amazon.jobs/en/jobs/10613005/manager-iii-business-intel) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10610137/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10612363/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Technical Program Manager II, PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10613200/technical-program-manager-ii-paysec-storesec) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10611170/quality-auditor-noc-vigil) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [GFOCC Tech, GFOCC](https://www.amazon.jobs/en/jobs/10610148/gfocc-tech-gfocc) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610114/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer, IN Data Engineering & Analytics](https://www.amazon.jobs/en/jobs/10609147/data-engineer-in-data-engineering-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Electrical BIM Designer, DC Design Engineering](https://www.amazon.jobs/en/jobs/10609133/electrical-bim-designer-dc-design-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Quality Analyst II, Flex Investigations and Offboarding](https://www.amazon.jobs/en/jobs/10611080/quality-analyst-ii-flex-investigations-and-offboarding) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Business Intel Engineer, Customer Shopping and Delivery Experience](https://www.amazon.jobs/en/jobs/10610078/sr-business-intel-engineer-customer-shopping-and-delivery-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Program Manager II, ATS Programs, ATS Programs](https://www.amazon.jobs/en/jobs/10607954/program-manager-ii-ats-programs-ats-programs) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Procurement Category Manager - Energy & Water Infrastructure Services](https://www.amazon.jobs/en/jobs/10610018/sr-procurement-category-manager-energy-water-infrastructure-services) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Manager I, ROC, EU](https://www.amazon.jobs/en/jobs/10613738/manager-i-roc-eu) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager II](https://www.amazon.jobs/en/jobs/10609347/program-manager-ii) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Mgr II, Supply Chain, RSO NA IB , ROC](https://www.amazon.jobs/en/jobs/10615229/mgr-ii-supply-chain-rso-na-ib-roc) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Team Lead - Airhaul, Airhaul](https://www.amazon.jobs/en/jobs/10606913/team-lead-airhaul-airhaul) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Senior Business Intelligence Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615576/senior-business-intelligence-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Compliance Associate-Quality Analyst, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10606935/sr-compliance-associate-quality-analyst-global-solutions-risk-and-compliance-gsrc) · Pune, Maharashtra, IND · since 2026-11-29
-- 🆕 [Senior Data Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615575/senior-data-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Manager, Vendor Consultant, RBS-Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10611247/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Manager, Vendor Consultant, RBS- Vendor  Consultant Program](https://www.amazon.jobs/en/jobs/10611117/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Process Specialist, Operations as a Service (OaaS), North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10615691/process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Senior Program Manager, Fee Integrity and Seller Experience](https://www.amazon.jobs/en/jobs/10610099/senior-program-manager-fee-integrity-and-seller-experience) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Area Manager](https://www.amazon.jobs/en/jobs/10615644/area-manager) · Thane, Maharashtra, IND · since 2026-11-29
-- 🆕 [Program Manager, MFI, ROW Inbound NOC](https://www.amazon.jobs/en/jobs/10613815/program-manager-mfi-row-inbound-noc) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Operations Manager, AMXL FC](https://www.amazon.jobs/en/jobs/10613871/operations-manager-amxl-fc) · Thane, Maharashtra, IND · since 2026-11-29
-- 🆕 [Sales Strategy and Operations Manager, APJ GSO](https://www.amazon.jobs/en/jobs/10606836/sales-strategy-and-operations-manager-apj-gso) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 [Risk Manager II, Vendor Security, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/en/jobs/10611005/risk-manager-ii-vendor-security-finance-operations-risk-governance-experience-forge) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Data Engineer I, Data Engineer I](https://www.amazon.jobs/en/jobs/10606861/data-engineer-i-data-engineer-i) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Product Manager III, Returns with Amazon](https://www.amazon.jobs/en/jobs/10613910/product-manager-iii-returns-with-amazon) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Business Analyst I, Business assessment and reinforcement (BAR)](https://www.amazon.jobs/en/jobs/10615622/business-analyst-i-business-assessment-and-reinforcement-bar) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Manager - Easy Ship Operations, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611169/sr-manager-easy-ship-operations-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Operations Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612360/operations-manager-fulfillment-operations-management) · Ahmedabad, Gujarat, IND · since 2026-11-29
-- 🆕 [Transportation Specialist, RoW Transportation Execution, Line Haul Field, Linehaul Field Fixed](https://www.amazon.jobs/en/jobs/10615681/transportation-specialist-row-transportation-execution-line-haul-field-linehaul-field-fixed) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Program Manager, CS Service Delivery Transformation](https://www.amazon.jobs/en/jobs/10609469/sr-program-manager-cs-service-delivery-transformation) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [L&D Program Manager - Supply Chain, Central Programs](https://www.amazon.jobs/en/jobs/10615643/l-d-program-manager-supply-chain-central-programs) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10605169/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Electrical Colo Regional Engineer, Colocation Regional Engineering](https://www.amazon.jobs/en/jobs/10606009/sr-electrical-colo-regional-engineer-colocation-regional-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Sr. Program Manager, ROW HCP](https://www.amazon.jobs/en/jobs/10605639/sr-program-manager-row-hcp) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager, AI Enablement](https://www.amazon.jobs/en/jobs/10605736/program-manager-ai-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Technical Program Manager, Alexa Automotive](https://www.amazon.jobs/en/jobs/10590240/sr-technical-program-manager-alexa-automotive) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer, HYD-Infinity - DCEO](https://www.amazon.jobs/en/jobs/10591981/data-center-engineering-operations-engineer-hyd-infinity-dceo) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Tririga Solution Architect, Close Systems](https://www.amazon.jobs/en/jobs/10592064/tririga-solution-architect-close-systems) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [BIE II, Tax](https://www.amazon.jobs/en/jobs/10593344/bie-ii-tax) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Community Management Associate, Selling Partner Communities (SPC)](https://www.amazon.jobs/en/jobs/10593639/community-management-associate-selling-partner-communities-spc) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Content Acquisition Manager - Prime Videos, Amazon Prime Video](https://www.amazon.jobs/en/jobs/10594269/content-acquisition-manager-prime-videos-amazon-prime-video) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [ICQA Research Analyst, ICQA](https://www.amazon.jobs/en/jobs/10594283/icqa-research-analyst-icqa) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 [Channel Team Lead - AMZL , AMZL](https://www.amazon.jobs/en/jobs/10594320/channel-team-lead-amzl-amzl) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [FinOps Manager - AP, Accounts Payable Operations team](https://www.amazon.jobs/en/jobs/10594348/finops-manager-ap-accounts-payable-operations-team) · Pune, Maharashtra, IND · since 2026-11-29
+- 🆕 [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10594364/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594461/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594467/cluster-manager-quick-commerce) · Ahmedabad, Gujarat, IND · since 2026-11-29
+- 🆕 [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594468/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Sr. Program Manager, SFI](https://www.amazon.jobs/en/jobs/10594497/sr-program-manager-sfi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Senior Delivery Consultant – (AI/ML Specialist), Telecommunications, AWS Professional Services](https://www.amazon.jobs/en/jobs/10595037/senior-delivery-consultant-ai-ml-specialist-telecommunications-aws-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10595079/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Business Intelligence Engineer II, Prime Video APAC and ANZ Analytics Team](https://www.amazon.jobs/en/jobs/10595085/business-intelligence-engineer-ii-prime-video-apac-and-anz-analytics-team) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Operations Manager, AMXL FC, BLX1](https://www.amazon.jobs/en/jobs/10595086/operations-manager-amxl-fc-blx1) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Manager I, Amazon Now Ops, Central Operations](https://www.amazon.jobs/en/jobs/10595120/manager-i-amazon-now-ops-central-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Area Manager](https://www.amazon.jobs/en/jobs/10595138/area-manager) · Ahmedabad, Gujarat, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595182/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595185/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595186/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595187/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595188/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595189/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595190/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595191/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Prod Compliance AssociateSr ML, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595195/prod-compliance-associatesr-ml-global-solutions-risk-and-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Team Lead -  AMZL Last Mile, Team Lead](https://www.amazon.jobs/en/jobs/10595201/team-lead-amzl-last-mile-team-lead) · Bhubaneswar, Odisha, IND · since 2026-11-29
+- 🆕 [TEAM LEAD](https://www.amazon.jobs/en/jobs/10595208/team-lead) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596169/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596172/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10596304/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · New Delhi, Delhi, IND · since 2026-11-29
+- 🆕 [Business Analyst Support, AOP Research Science](https://www.amazon.jobs/en/jobs/10596571/business-analyst-support-aop-research-science) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Procurement Program Manager, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10597390/procurement-program-manager-global-procurement-central-services-gpcs) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager II, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597453/program-manager-ii-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager-I, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597454/program-manager-i-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr. Cluster Manager, Quick Commerce, Project Tez](https://www.amazon.jobs/en/jobs/10597461/sr-cluster-manager-quick-commerce-project-tez) · Maharashtra, IND · since 2026-11-29
+- 🆕 [Program Manager - AI/ML & analytics, Amazon Now, Amazon Now 3P](https://www.amazon.jobs/en/jobs/10597512/program-manager-ai-ml-analytics-amazon-now-amazon-now-3p) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Prod Compliance Associate Sr, Brand Protection](https://www.amazon.jobs/en/jobs/10597811/prod-compliance-associate-sr-brand-protection) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Software Dev Engineer II, Alexa AI - Personalization and Delivery Experiences](https://www.amazon.jobs/en/jobs/10598131/software-dev-engineer-ii-alexa-ai-personalization-and-delivery-experiences) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10598374/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598396/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598398/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Manager, Account Management, NA AVS](https://www.amazon.jobs/en/jobs/10598559/manager-account-management-na-avs) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr Program Manager- FC Returns, ACES](https://www.amazon.jobs/en/jobs/10598564/sr-program-manager-fc-returns-aces) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10598698/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Senior Product Manager - Technical, RBS Tech](https://www.amazon.jobs/en/jobs/10599321/senior-product-manager-technical-rbs-tech) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10599644/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Program Manager, Amazon Advertising](https://www.amazon.jobs/en/jobs/10599649/program-manager-amazon-advertising) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10599654/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Manager III, Support Engineer, Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599957/manager-iii-support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Support Engineer IV , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599959/support-engineer-iv-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10600801/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Area Manager-Fulfillment Centre, Operations](https://www.amazon.jobs/en/jobs/10600934/area-manager-fulfillment-centre-operations) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 [Sr Associate, Quality Services, QS, Access point QS](https://www.amazon.jobs/en/jobs/10600954/sr-associate-quality-services-qs-access-point-qs) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Data Engineer I, DSP Analytics](https://www.amazon.jobs/en/jobs/10601582/data-engineer-i-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Senior Product Manager, Technical, Amazon Business Analytics](https://www.amazon.jobs/en/jobs/10601871/senior-product-manager-technical-amazon-business-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr. Product Manager - Technical, Amazon Business](https://www.amazon.jobs/en/jobs/10601873/sr-product-manager-technical-amazon-business) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10602084/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Data Centre Engineering Operations (DCEO) Facility Manager](https://www.amazon.jobs/en/jobs/10602097/data-centre-engineering-operations-dceo-facility-manager) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Data Engineer, Agentic Data Platform, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602102/data-engineer-agentic-data-platform-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602121/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602123/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10602148/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Engineer, MIDAS, Digital Acceleration](https://www.amazon.jobs/en/jobs/10602226/data-engineer-midas-digital-acceleration) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Executive Assistant, Last Mile Quality and Analytics](https://www.amazon.jobs/en/jobs/10602249/executive-assistant-last-mile-quality-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602345/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Associate, Quality Services, Device Tech support](https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Business Intelligence Engineer II, Compliance Shared Services (CoSS)](https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Engineer I, Business Data Technologies](https://www.amazon.jobs/en/jobs/10602774/data-engineer-i-business-data-technologies) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Delivery Consultant - AIML, Professional Services](https://www.amazon.jobs/en/jobs/10602804/delivery-consultant-aiml-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602983/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Team Lead, Sort Center](https://www.amazon.jobs/en/jobs/10603013/team-lead-sort-center) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Sr SAP OTC and Logistics Architect, AWS FinTech](https://www.amazon.jobs/en/jobs/10603016/sr-sap-otc-and-logistics-architect-aws-fintech) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Associate Mktplace Consultant, Account Management, UAE Marketplace](https://www.amazon.jobs/en/jobs/10603061/associate-mktplace-consultant-account-management-uae-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Quality Manager, Last Mile ACES - Quality](https://www.amazon.jobs/en/jobs/10603066/quality-manager-last-mile-aces-quality) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603085/vendor-consultant-arabic-vendor-consultant-program) · Delhi, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603087/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603091/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10603093/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
+- 🆕 [Operations Manager, AMXL](https://www.amazon.jobs/en/jobs/10603306/operations-manager-amxl) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Account Manager I, B2B Marketplace](https://www.amazon.jobs/en/jobs/10603441/account-manager-i-b2b-marketplace) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Account Manager I, Seller Delight & Growth](https://www.amazon.jobs/en/jobs/10603442/account-manager-i-seller-delight-growth) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603917/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603918/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Senior Product Manager, PV Commerce & Int'l Product](https://www.amazon.jobs/en/jobs/10603954/senior-product-manager-pv-commerce-int-l-product) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Team Lead, HYD8](https://www.amazon.jobs/en/jobs/10603973/team-lead-hyd8) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10603993/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Sr. Program Manager, Abuse Prevention](https://www.amazon.jobs/en/jobs/10603995/sr-program-manager-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Program Manager , Transportation Controllership](https://www.amazon.jobs/en/jobs/10604023/sr-program-manager-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10604058/transportation-representative-av) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604070/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
+- 🆕 [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604072/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
 - 🆕 [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10604189/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager, AI Governance Enablement](https://www.amazon.jobs/en/jobs/10605729/program-manager-ai-governance-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager, SWA Claims](https://www.amazon.jobs/en/jobs/10606871/program-manager-swa-claims) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr Technical Program Manager, Last Mile Transporter Experience, Last Mile Transporter Experience](https://www.amazon.jobs/en/jobs/10607823/sr-technical-program-manager-last-mile-transporter-experience-last-mile-transporter-experience) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Central Operations Support Executive, Brazil, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10605154/central-operations-support-executive-brazil-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
+- 🆕 [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605157/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605158/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10605169/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Senior Product Manager Technical, EU INTech - PGX](https://www.amazon.jobs/en/jobs/10605512/senior-product-manager-technical-eu-intech-pgx) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Associate Delivery Consultant, - AIML, Professional Services A2C Delivery, AWS ProServe A2C - VAR](https://www.amazon.jobs/en/jobs/10605571/associate-delivery-consultant-aiml-professional-services-a2c-delivery-aws-proserve-a2c-var) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Program Manager I, SPECS-Invictus](https://www.amazon.jobs/en/jobs/10605594/program-manager-i-specs-invictus) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10607707/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606027/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605640/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606029/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606021/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610110/central-operations-support-executive-in-external-fulfillment) · Delhi, IND · since 2026-11-29
-- 🆕 [Business Intelligence Engineer, II, Amazon FinAuto - GREF Tech, Data and Analytics](https://www.amazon.jobs/en/jobs/10613999/business-intelligence-engineer-ii-amazon-finauto-gref-tech-data-and-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603091/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603087/vendor-consultant-arabic-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Manager, Vendor Consultant, AVS-NOP](https://www.amazon.jobs/en/jobs/10611246/manager-vendor-consultant-avs-nop) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Arabic, Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10603085/vendor-consultant-arabic-vendor-consultant-program) · Delhi, IND · since 2026-11-29
-- 🆕 [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10606831/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606014/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10610318/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606017/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605158/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10607794/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Account Manager, RBS Flex](https://www.amazon.jobs/en/jobs/10605157/account-manager-rbs-flex) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606026/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606012/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10607795/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606031/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606013/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605641/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Technical Program Manager, FinAuto Payables Tech](https://www.amazon.jobs/en/jobs/10608117/sr-technical-program-manager-finauto-payables-tech) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Product Manager - Tech, Buyer Abuse](https://www.amazon.jobs/en/jobs/10608493/sr-product-manager-tech-buyer-abuse) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Process Improvement Specialist, EU FBA](https://www.amazon.jobs/en/jobs/10612403/process-improvement-specialist-eu-fba) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Data Engineer , Amazon Customer Service](https://www.amazon.jobs/en/jobs/10606994/data-engineer-amazon-customer-service) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Area Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612600/area-manager-fulfillment-operations-management) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Program Manager, Abuse Prevention](https://www.amazon.jobs/en/jobs/10603995/sr-program-manager-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Operations Manager, AMXL](https://www.amazon.jobs/en/jobs/10603306/operations-manager-amxl) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Executive Assistant, Last Mile Quality and Analytics](https://www.amazon.jobs/en/jobs/10602249/executive-assistant-last-mile-quality-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer, MIDAS, Digital Acceleration](https://www.amazon.jobs/en/jobs/10602226/data-engineer-midas-digital-acceleration) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Data Engineer, DSP Analytics](https://www.amazon.jobs/en/jobs/10607821/data-engineer-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager II, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10605596/program-manager-ii-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Data Engineer, Amazon Operations Finance Standardisation and Automation](https://www.amazon.jobs/en/jobs/10605597/data-engineer-amazon-operations-finance-standardisation-and-automation) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605601/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605602/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Operations Sr Workforce Planner, Prime Video Shared Services](https://www.amazon.jobs/en/jobs/10605633/operations-sr-workforce-planner-prime-video-shared-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Program Manager, ROW HCP](https://www.amazon.jobs/en/jobs/10605639/sr-program-manager-row-hcp) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605640/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Controls Engineer, Controls Deployment and Service](https://www.amazon.jobs/en/jobs/10605641/controls-engineer-controls-deployment-and-service) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr Technical Program Manager, Amazon Business, Private Brand, Recommerce](https://www.amazon.jobs/en/jobs/10605717/sr-technical-program-manager-amazon-business-private-brand-recommerce) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Business Intelligence Manager, Cross Border Science and Analytics](https://www.amazon.jobs/en/jobs/10605718/business-intelligence-manager-cross-border-science-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager, AI Governance Enablement](https://www.amazon.jobs/en/jobs/10605729/program-manager-ai-governance-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager, AI Enablement](https://www.amazon.jobs/en/jobs/10605736/program-manager-ai-enablement) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr. Electrical Colo Regional Engineer, Colocation Regional Engineering](https://www.amazon.jobs/en/jobs/10606009/sr-electrical-colo-regional-engineer-colocation-regional-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606012/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606013/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606014/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606017/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606021/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606026/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606027/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606029/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10606031/vendor-consultant-vendor-consultant) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Engineer, DIGI - Ads Marketing Finance](https://www.amazon.jobs/en/jobs/10606082/data-engineer-digi-ads-marketing-finance) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Business Analyst, Return Policy](https://www.amazon.jobs/en/jobs/10606593/business-analyst-return-policy) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Construction Cost Engineer, Cost Control](https://www.amazon.jobs/en/jobs/10606736/construction-cost-engineer-cost-control) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Business Analyst II, WW FBA, FBA Analytics](https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10606831/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sales Strategy and Operations Manager, APJ GSO](https://www.amazon.jobs/en/jobs/10606836/sales-strategy-and-operations-manager-apj-gso) · Gurugram, Haryana, IND · since 2026-11-29
 - 🆕 [Support Engineer , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10606843/support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Support Engineer  , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10606844/support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Support Engineer, Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10606846/support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Sr. Business Intelligence Engineer, AOP (Analytics Operations and Programs), AOP](https://www.amazon.jobs/en/jobs/10606848/sr-business-intelligence-engineer-aop-analytics-operations-and-programs-aop) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr SAP OTC and Logistics Architect, AWS FinTech](https://www.amazon.jobs/en/jobs/10603016/sr-sap-otc-and-logistics-architect-aws-fintech) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604072/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
-- 🆕 [Transportation Representative, NOC-NL](https://www.amazon.jobs/en/jobs/10604070/transportation-representative-noc-nl) · Telangana, IND · since 2026-11-29
-- 🆕 [Software Development Engineer, Customer Experience and Business Trends](https://www.amazon.jobs/en/jobs/10602542/software-development-engineer-customer-experience-and-business-trends) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Business Analyst, Return Policy](https://www.amazon.jobs/en/jobs/10606593/business-analyst-return-policy) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Area Manager-Fulfillment Centre, Operations](https://www.amazon.jobs/en/jobs/10600934/area-manager-fulfillment-centre-operations) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10603993/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Senior Product Manager Technical](https://www.amazon.jobs/en/jobs/10606850/senior-product-manager-technical) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Engineer I, Data Engineer I](https://www.amazon.jobs/en/jobs/10606861/data-engineer-i-data-engineer-i) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager, SWA Claims](https://www.amazon.jobs/en/jobs/10606871/program-manager-swa-claims) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Risk Specialist I, WW - Ops Finance - Transportation Controllership](https://www.amazon.jobs/en/jobs/10606883/risk-specialist-i-ww-ops-finance-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager, Amazon Ads](https://www.amazon.jobs/en/jobs/10606886/program-manager-amazon-ads) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Product Manager - IN Private Brands, IN Private Brands](https://www.amazon.jobs/en/jobs/10606887/product-manager-in-private-brands-in-private-brands) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Team Lead - Airhaul, Airhaul](https://www.amazon.jobs/en/jobs/10606913/team-lead-airhaul-airhaul) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Sr. Compliance Associate-Quality Analyst, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10606935/sr-compliance-associate-quality-analyst-global-solutions-risk-and-compliance-gsrc) · Pune, Maharashtra, IND · since 2026-11-29
+- 🆕 [Data Engineer , Amazon Customer Service](https://www.amazon.jobs/en/jobs/10606994/data-engineer-amazon-customer-service) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager, Policy and Process, Account Health Support, Account Health Support](https://www.amazon.jobs/en/jobs/10607707/program-manager-policy-and-process-account-health-support-account-health-support) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10607794/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10607795/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Engineer, DSP Analytics](https://www.amazon.jobs/en/jobs/10607821/data-engineer-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr Technical Program Manager, Last Mile Transporter Experience, Last Mile Transporter Experience](https://www.amazon.jobs/en/jobs/10607823/sr-technical-program-manager-last-mile-transporter-experience-last-mile-transporter-experience) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 [Program Manager II](https://www.amazon.jobs/en/jobs/10607827/program-manager-ii) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager, GCOI](https://www.amazon.jobs/en/jobs/10607828/program-manager-gcoi) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Support Engineer, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10607845/support-engineer-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607846/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607847/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Program Manager II, ATS Programs, ATS Programs](https://www.amazon.jobs/en/jobs/10607954/program-manager-ii-ats-programs-ats-programs) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr. Technical Program Manager, FinAuto Payables Tech](https://www.amazon.jobs/en/jobs/10608117/sr-technical-program-manager-finauto-payables-tech) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr. Product Manager - Tech, Buyer Abuse](https://www.amazon.jobs/en/jobs/10608493/sr-product-manager-tech-buyer-abuse) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Electrical BIM Designer, DC Design Engineering](https://www.amazon.jobs/en/jobs/10609133/electrical-bim-designer-dc-design-engineering) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Data Engineer, IN Data Engineering & Analytics](https://www.amazon.jobs/en/jobs/10609147/data-engineer-in-data-engineering-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager II](https://www.amazon.jobs/en/jobs/10609347/program-manager-ii) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Software Development Engineer II, Sales Abuse Prevention](https://www.amazon.jobs/en/jobs/10609444/software-development-engineer-ii-sales-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Program Manager, CS Service Delivery Transformation](https://www.amazon.jobs/en/jobs/10609469/sr-program-manager-cs-service-delivery-transformation) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr. Product Manager, WW MFN CSBA](https://www.amazon.jobs/en/jobs/10609572/sr-product-manager-ww-mfn-csba) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Procurement Category Manager - Energy & Water Infrastructure Services](https://www.amazon.jobs/en/jobs/10610018/sr-procurement-category-manager-energy-water-infrastructure-services) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Sr. Business Intel Engineer, Customer Shopping and Delivery Experience](https://www.amazon.jobs/en/jobs/10610078/sr-business-intel-engineer-customer-shopping-and-delivery-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Senior Program Manager, Fee Integrity and Seller Experience](https://www.amazon.jobs/en/jobs/10610099/senior-program-manager-fee-integrity-and-seller-experience) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610110/central-operations-support-executive-in-external-fulfillment) · Delhi, IND · since 2026-11-29
+- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10610114/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
+- 🆕 [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10610137/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [GFOCC Tech, GFOCC](https://www.amazon.jobs/en/jobs/10610148/gfocc-tech-gfocc) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Manager II Program Management, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610313/manager-ii-program-management-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10610318/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610414/inv-specialist-in-worlwide-operations-investigations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610415/inv-specialist-in-worlwide-operations-investigations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Risk Manager II, Vendor Security, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/en/jobs/10611005/risk-manager-ii-vendor-security-finance-operations-risk-governance-experience-forge) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Quality Analyst II, Flex Investigations and Offboarding](https://www.amazon.jobs/en/jobs/10611080/quality-analyst-ii-flex-investigations-and-offboarding) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Manager, Vendor Consultant, RBS- Vendor  Consultant Program](https://www.amazon.jobs/en/jobs/10611117/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Military Pathways 2027 (Transitioning Service Members)](https://www.amazon.jobs/en/jobs/10611129/military-pathways-2027-transitioning-service-members) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Manager - Easy Ship Operations, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611169/sr-manager-easy-ship-operations-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Quality Auditor, NOC Vigil](https://www.amazon.jobs/en/jobs/10611170/quality-auditor-noc-vigil) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Growth Manager I, SmartBiz](https://www.amazon.jobs/en/jobs/10611188/growth-manager-i-smartbiz) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Product Manager II - SmartHub, Amazon Smart Commerce](https://www.amazon.jobs/en/jobs/10611189/product-manager-ii-smarthub-amazon-smart-commerce) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Manager, Vendor Consultant, AVS-NOP](https://www.amazon.jobs/en/jobs/10611246/manager-vendor-consultant-avs-nop) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Manager, Vendor Consultant, RBS-Vendor Consultant Program](https://www.amazon.jobs/en/jobs/10611247/manager-vendor-consultant-rbs-vendor-consultant-program) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611254/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10611291/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611411/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611412/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611421/central-operations-support-executive-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr. Product Manager-Tech, Amazon Supply Chain Services](https://www.amazon.jobs/en/jobs/10611660/sr-product-manager-tech-amazon-supply-chain-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sr Human Resources Consultant - Fixed Term Contract 12 months, Disability Leave Services - Global Medical Accommodations](https://www.amazon.jobs/en/jobs/10612072/sr-human-resources-consultant-fixed-term-contract-12-months-disability-leave-services-global-medical-accommodations) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Operations Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612360/operations-manager-fulfillment-operations-management) · Ahmedabad, Gujarat, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10612363/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
 - 🆕 [Business Analyst I, CMT](https://www.amazon.jobs/en/jobs/10612369/business-analyst-i-cmt) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer, DIGI - Ads Marketing Finance](https://www.amazon.jobs/en/jobs/10606082/data-engineer-digi-ads-marketing-finance) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10603093/central-operations-support-executive-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
-- 🆕 [Central Operations Support Executive, Brazil, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10605154/central-operations-support-executive-brazil-in-external-fulfillment) · Karnataka, IND · since 2026-11-29
-- 🆕 [TL - AMZL, Lastmile Operations](https://www.amazon.jobs/en/jobs/10613802/tl-amzl-lastmile-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612479/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Account Specialist German, MCCF](https://www.amazon.jobs/en/jobs/10612402/account-specialist-german-mccf) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Process Improvement Specialist, EU FBA](https://www.amazon.jobs/en/jobs/10612403/process-improvement-specialist-eu-fba) · Hyderabad, Telangana, IND · since 2026-11-29
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612429/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612430/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612431/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
@@ -2136,134 +2316,58 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612436/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612437/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612438/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612465/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612464/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612465/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612466/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Delivery Consultant - AIML, Professional Services](https://www.amazon.jobs/en/jobs/10602804/delivery-consultant-aiml-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Buyer, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10615176/buyer-global-procurement-central-services-gpcs) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Senior Product Manager Technical](https://www.amazon.jobs/en/jobs/10606850/senior-product-manager-technical) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10614409/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615636/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Manager, Account Management, NA AVS](https://www.amazon.jobs/en/jobs/10598559/manager-account-management-na-avs) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603918/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Account Manager, US AVS, Paid Selling Partner Services](https://www.amazon.jobs/en/jobs/10603917/account-manager-us-avs-paid-selling-partner-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615635/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Senior Operations Executive, Fulfillment Experience](https://www.amazon.jobs/en/jobs/10613766/senior-operations-executive-fulfillment-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Quality Associate, LMAQ, Last Mile Analytics and Quality (LMAQ)](https://www.amazon.jobs/en/jobs/10599654/quality-associate-lmaq-last-mile-analytics-and-quality-lmaq) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Product Manager - IN Private Brands, IN Private Brands](https://www.amazon.jobs/en/jobs/10606887/product-manager-in-private-brands-in-private-brands) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10613725/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
-- 🆕 [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10615167/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
-- 🆕 [Data Engineer I, DSP Analytics](https://www.amazon.jobs/en/jobs/10601582/data-engineer-i-dsp-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Senior Product Manager, PV Commerce & Int'l Product](https://www.amazon.jobs/en/jobs/10603954/senior-product-manager-pv-commerce-int-l-product) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Business Intelligence Engineer II, Compliance Shared Services (CoSS)](https://www.amazon.jobs/en/jobs/10602691/business-intelligence-engineer-ii-compliance-shared-services-coss) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10599644/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Commissioning Engineer, APJC Commissioning](https://www.amazon.jobs/en/jobs/10598374/commissioning-engineer-apjc-commissioning) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Program Manager, GCOI](https://www.amazon.jobs/en/jobs/10607828/program-manager-gcoi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Senior Product Manager Technical, EU INTech - PGX](https://www.amazon.jobs/en/jobs/10605512/senior-product-manager-technical-eu-intech-pgx) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Marketplace Consultant, UAE 3P Marketplace](https://www.amazon.jobs/en/jobs/10602148/marketplace-consultant-uae-3p-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Cluster Manager, Quick Commerce, Project Tez](https://www.amazon.jobs/en/jobs/10597461/sr-cluster-manager-quick-commerce-project-tez) · Maharashtra, IND · since 2026-11-29
-- 🆕 [Data Engineer, Amazon Operations Finance Standardisation and Automation](https://www.amazon.jobs/en/jobs/10605597/data-engineer-amazon-operations-finance-standardisation-and-automation) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Product Manager II - SmartHub, Amazon Smart Commerce](https://www.amazon.jobs/en/jobs/10611189/product-manager-ii-smarthub-amazon-smart-commerce) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr Human Resources Consultant - Fixed Term Contract 12 months, Disability Leave Services - Global Medical Accommodations](https://www.amazon.jobs/en/jobs/10612072/sr-human-resources-consultant-fixed-term-contract-12-months-disability-leave-services-global-medical-accommodations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Associate, Quality Services](https://www.amazon.jobs/en/jobs/10604825/associate-quality-services) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Senior Product Manager, Technical, Amazon Business Analytics](https://www.amazon.jobs/en/jobs/10601871/senior-product-manager-technical-amazon-business-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611412/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Campaign Manager, Campaign & Creative Management](https://www.amazon.jobs/en/jobs/10611411/campaign-manager-campaign-creative-management) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Program Manager , Transportation Controllership](https://www.amazon.jobs/en/jobs/10604023/sr-program-manager-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager II](https://www.amazon.jobs/en/jobs/10607827/program-manager-ii) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Data Centre Engineering Operations (DCEO) Facility Manager](https://www.amazon.jobs/en/jobs/10602097/data-centre-engineering-operations-dceo-facility-manager) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Business Analyst II, WW FBA, FBA Analytics](https://www.amazon.jobs/en/jobs/10606827/business-analyst-ii-ww-fba-fba-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Associate Mktplace Consultant, Account Management, UAE Marketplace](https://www.amazon.jobs/en/jobs/10603061/associate-mktplace-consultant-account-management-uae-marketplace) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Account Manager I, Seller Delight & Growth](https://www.amazon.jobs/en/jobs/10603442/account-manager-i-seller-delight-growth) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602983/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Account Manager, RBS Flex org](https://www.amazon.jobs/en/jobs/10602345/account-manager-rbs-flex-org) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598396/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer II, Alexa AI - ML Engineering](https://www.amazon.jobs/en/jobs/10598398/data-engineer-ii-alexa-ai-ml-engineering) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Software Dev Engineer II, Alexa AI - Personalization and Delivery Experiences](https://www.amazon.jobs/en/jobs/10598131/software-dev-engineer-ii-alexa-ai-personalization-and-delivery-experiences) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Program Manager, Amazon Ads](https://www.amazon.jobs/en/jobs/10606886/program-manager-amazon-ads) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Software Development Engineer II, Sales Abuse Prevention](https://www.amazon.jobs/en/jobs/10609444/software-development-engineer-ii-sales-abuse-prevention) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Support Engineer IV , Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599959/support-engineer-iv-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Ops Support Expert, OaaS, Global Solutions and Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10612479/ops-support-expert-oaas-global-solutions-and-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Area Manager, Fulfillment & Operations Management](https://www.amazon.jobs/en/jobs/10612600/area-manager-fulfillment-operations-management) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Content & Brand Marketing Manager, Smart Commerce by Amazon](https://www.amazon.jobs/en/jobs/10612618/content-brand-marketing-manager-smart-commerce-by-amazon) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Senior Product Manager - Technical, RBS Tech](https://www.amazon.jobs/en/jobs/10599321/senior-product-manager-technical-rbs-tech) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Account Specialist German, MCCF](https://www.amazon.jobs/en/jobs/10612402/account-specialist-german-mccf) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr Associate, Quality Services, QS, Access point QS](https://www.amazon.jobs/en/jobs/10600954/sr-associate-quality-services-qs-access-point-qs) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Manager III Business Intel](https://www.amazon.jobs/en/jobs/10613005/manager-iii-business-intel) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Program Manager III, TESS](https://www.amazon.jobs/en/jobs/10613024/program-manager-iii-tess) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Technical Program Manager II, PaySec, StoreSec](https://www.amazon.jobs/en/jobs/10613200/technical-program-manager-ii-paysec-storesec) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10613725/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613732/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613733/data-center-engineering-operations-engineer-dceo-bom) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Manager I, ROC, EU](https://www.amazon.jobs/en/jobs/10613738/manager-i-roc-eu) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Senior Operations Executive, Fulfillment Experience](https://www.amazon.jobs/en/jobs/10613766/senior-operations-executive-fulfillment-experience) · Bengaluru, Karnataka, IND · since 2026-11-29
 - 🆕 [Data Center Security Specialist, APJC ASSET Team](https://www.amazon.jobs/en/jobs/10613773/data-center-security-specialist-apjc-asset-team) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Manager II Program Management, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610313/manager-ii-program-management-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Program Manager II, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10605596/program-manager-ii-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Central Operations Support Executive, IN External Fulfillment](https://www.amazon.jobs/en/jobs/10611421/central-operations-support-executive-in-external-fulfillment) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Manager III, Support Engineer, Amazon Pharmacy Operations](https://www.amazon.jobs/en/jobs/10599957/manager-iii-support-engineer-amazon-pharmacy-operations) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Team Lead, HYD8](https://www.amazon.jobs/en/jobs/10603973/team-lead-hyd8) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10602084/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607846/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Operations Lead, First Mile operations](https://www.amazon.jobs/en/jobs/10607847/operations-lead-first-mile-operations) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10604058/transportation-representative-av) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr Technical Program Manager, Amazon Business, Private Brand, Recommerce](https://www.amazon.jobs/en/jobs/10605717/sr-technical-program-manager-amazon-business-private-brand-recommerce) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [TL - AMZL, Lastmile Operations](https://www.amazon.jobs/en/jobs/10613802/tl-amzl-lastmile-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Operations Lead, IN Transportation Compliance and Regulatory](https://www.amazon.jobs/en/jobs/10613811/operations-lead-in-transportation-compliance-and-regulatory) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager, MFI, ROW Inbound NOC](https://www.amazon.jobs/en/jobs/10613815/program-manager-mfi-row-inbound-noc) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Sr. Program Manager - Seller Reimbursement Tool, WW SAFE-T](https://www.amazon.jobs/en/jobs/10613857/sr-program-manager-seller-reimbursement-tool-ww-safe-t) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Operations Manager, AMXL FC](https://www.amazon.jobs/en/jobs/10613871/operations-manager-amxl-fc) · Thane, Maharashtra, IND · since 2026-11-29
+- 🆕 [Product Manager III, Returns with Amazon](https://www.amazon.jobs/en/jobs/10613910/product-manager-iii-returns-with-amazon) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Business Intelligence Engineer, II, Amazon FinAuto - GREF Tech, Data and Analytics](https://www.amazon.jobs/en/jobs/10613999/business-intelligence-engineer-ii-amazon-finauto-gref-tech-data-and-analytics) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Data Engineer I, CMT](https://www.amazon.jobs/en/jobs/10614089/data-engineer-i-cmt) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager, RWA, WW Returns & Recommerce](https://www.amazon.jobs/en/jobs/10614205/program-manager-rwa-ww-returns-recommerce) · Hyderabad, Telangana, IND · since 2026-11-29
 - 🆕 [IT Support Engineer I, RAD](https://www.amazon.jobs/en/jobs/10614378/it-support-engineer-i-rad) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 [Channel Team Lead - AMZL , AMZL](https://www.amazon.jobs/en/jobs/10594320/channel-team-lead-amzl-amzl) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer I, Business Data Technologies](https://www.amazon.jobs/en/jobs/10602774/data-engineer-i-business-data-technologies) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Associate, Quality Services, Device Tech support](https://www.amazon.jobs/en/jobs/10602426/associate-quality-services-device-tech-support) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610415/inv-specialist-in-worlwide-operations-investigations) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [FinOps Manager - AP, Accounts Payable Operations team](https://www.amazon.jobs/en/jobs/10594348/finops-manager-ap-accounts-payable-operations-team) · Pune, Maharashtra, IND · since 2026-11-29
-- 🆕 [Business Intelligence Manager, Cross Border Science and Analytics](https://www.amazon.jobs/en/jobs/10605718/business-intelligence-manager-cross-border-science-and-analytics) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Inv Specialist, IN, Worlwide Operations Investigations](https://www.amazon.jobs/en/jobs/10610414/inv-specialist-in-worlwide-operations-investigations) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Sr. Product Manager-Tech, Amazon Supply Chain Services](https://www.amazon.jobs/en/jobs/10611660/sr-product-manager-tech-amazon-supply-chain-services) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10614409/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer](https://www.amazon.jobs/en/jobs/10615141/data-center-engineering-operations-engineer) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Data Center Technician, Data Center Operations (DCO)](https://www.amazon.jobs/en/jobs/10615143/data-center-technician-data-center-operations-dco) · Mumbai, Maharashtra, IND · since 2026-11-29
 - 🆕 [Sr Associate - Account Manager, Omnichannel](https://www.amazon.jobs/en/jobs/10615154/sr-associate-account-manager-omnichannel) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [TEAM LEAD](https://www.amazon.jobs/en/jobs/10595208/team-lead) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Content Acquisition Manager - Prime Videos, Amazon Prime Video](https://www.amazon.jobs/en/jobs/10594269/content-acquisition-manager-prime-videos-amazon-prime-video) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10600801/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [DSC Associate, Prime Video Sports](https://www.amazon.jobs/en/jobs/10598698/dsc-associate-prime-video-sports) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Prod Compliance Associate Sr, Brand Protection](https://www.amazon.jobs/en/jobs/10597811/prod-compliance-associate-sr-brand-protection) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Procurement Program Manager, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10597390/procurement-program-manager-global-procurement-central-services-gpcs) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10594364/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [ICQA Research Analyst, ICQA](https://www.amazon.jobs/en/jobs/10594283/icqa-research-analyst-icqa) · Gurugram, Haryana, IND · since 2026-11-29
-- 🆕 [Area Manager](https://www.amazon.jobs/en/jobs/10595138/area-manager) · Ahmedabad, Gujarat, IND · since 2026-11-29
-- 🆕 [Program Manager II, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597453/program-manager-ii-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Program Manager-I, Japan Transportation Systems](https://www.amazon.jobs/en/jobs/10597454/program-manager-i-japan-transportation-systems) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10596304/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · New Delhi, Delhi, IND · since 2026-11-29
-- 🆕 [Business Intelligence Engineer II, Prime Video APAC and ANZ Analytics Team](https://www.amazon.jobs/en/jobs/10595085/business-intelligence-engineer-ii-prime-video-apac-and-anz-analytics-team) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Sr Program Manager- FC Returns, ACES](https://www.amazon.jobs/en/jobs/10598564/sr-program-manager-fc-returns-aces) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Product Manager - Technical, Amazon Business](https://www.amazon.jobs/en/jobs/10601873/sr-product-manager-technical-amazon-business) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Support Engineer, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10607845/support-engineer-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602121/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Business Analyst Support, AOP Research Science](https://www.amazon.jobs/en/jobs/10596571/business-analyst-support-aop-research-science) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Senior Delivery Consultant – (AI/ML Specialist), Telecommunications, AWS Professional Services](https://www.amazon.jobs/en/jobs/10595037/senior-delivery-consultant-ai-ml-specialist-telecommunications-aws-professional-services) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605601/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Program Manager, Amazon Advertising](https://www.amazon.jobs/en/jobs/10599649/program-manager-amazon-advertising) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Tririga Solution Architect, Close Systems](https://www.amazon.jobs/en/jobs/10592064/tririga-solution-architect-close-systems) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Community Management Associate, Selling Partner Communities (SPC)](https://www.amazon.jobs/en/jobs/10593639/community-management-associate-selling-partner-communities-spc) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Growth Manager I, SmartBiz](https://www.amazon.jobs/en/jobs/10611188/growth-manager-i-smartbiz) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Software Development Engineer - Agentic Data Infrastructure, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602100/software-development-engineer-agentic-data-infrastructure-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596172/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Program Manager, SFI](https://www.amazon.jobs/en/jobs/10594497/sr-program-manager-sfi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Team Lead, Quality Control- Food Safety, Quick Commerce F F Center](https://www.amazon.jobs/en/jobs/10605602/team-lead-quality-control-food-safety-quick-commerce-f-f-center) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Risk Specialist I, WW - Ops Finance - Transportation Controllership](https://www.amazon.jobs/en/jobs/10606883/risk-specialist-i-ww-ops-finance-transportation-controllership) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Data Center Engineering Operations Engineer, HYD-Infinity - DCEO](https://www.amazon.jobs/en/jobs/10591981/data-center-engineering-operations-engineer-hyd-infinity-dceo) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Team Lead, Sort Center](https://www.amazon.jobs/en/jobs/10603013/team-lead-sort-center) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [Brand Specialist](https://www.amazon.jobs/en/jobs/10595079/brand-specialist) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Data Engineer, Agentic Data Platform, Partner Data And Analytics](https://www.amazon.jobs/en/jobs/10602102/data-engineer-agentic-data-platform-partner-data-and-analytics) · Chennai, Tamil Nadu, IND · since 2026-11-29
-- 🆕 [BIE II, Tax](https://www.amazon.jobs/en/jobs/10593344/bie-ii-tax) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Manager I, Amazon Now Ops, Central Operations](https://www.amazon.jobs/en/jobs/10595120/manager-i-amazon-now-ops-central-operations) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Business Intelligence Engineer, Last Mile BI](https://www.amazon.jobs/en/jobs/10596169/business-intelligence-engineer-last-mile-bi) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Construction Cost Engineer, Cost Control](https://www.amazon.jobs/en/jobs/10606736/construction-cost-engineer-cost-control) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Operations Manager, AMXL FC, BLX1](https://www.amazon.jobs/en/jobs/10595086/operations-manager-amxl-fc-blx1) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595185/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595186/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595190/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595187/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595188/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595189/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595191/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Associate - Quality Analyst, Global Solutions & Risk Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595182/sr-associate-quality-analyst-global-solutions-risk-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Sr. Technical Program Manager, Alexa Automotive](https://www.amazon.jobs/en/jobs/10590240/sr-technical-program-manager-alexa-automotive) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594467/cluster-manager-quick-commerce) · Ahmedabad, Gujarat, IND · since 2026-11-29
-- 🆕 [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594461/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Account Manager I, B2B Marketplace](https://www.amazon.jobs/en/jobs/10603441/account-manager-i-b2b-marketplace) · Hyderabad, Telangana, IND · since 2026-11-29
-- 🆕 [Cluster Manager , Quick Commerce](https://www.amazon.jobs/en/jobs/10594468/cluster-manager-quick-commerce) · Mumbai, Maharashtra, IND · since 2026-11-29
-- 🆕 [Manager, Operations as a Service, North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10602123/manager-operations-as-a-service-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Prod Compliance AssociateSr ML, Global Solutions Risk and Compliance (GSRC)](https://www.amazon.jobs/en/jobs/10595195/prod-compliance-associatesr-ml-global-solutions-risk-and-compliance-gsrc) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Program Manager - AI/ML & analytics, Amazon Now, Amazon Now 3P](https://www.amazon.jobs/en/jobs/10597512/program-manager-ai-ml-analytics-amazon-now-amazon-now-3p) · Bengaluru, Karnataka, IND · since 2026-11-29
-- 🆕 [Team Lead -  AMZL Last Mile, Team Lead](https://www.amazon.jobs/en/jobs/10595201/team-lead-amzl-last-mile-team-lead) · Bhubaneswar, Odisha, IND · since 2026-11-29
-- 🆕 [Quality Manager, Last Mile ACES - Quality](https://www.amazon.jobs/en/jobs/10603066/quality-manager-last-mile-aces-quality) · Chennai, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Data Center Manager, Data Center Operations](https://www.amazon.jobs/en/jobs/10615159/data-center-manager-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Transportation Representative, Transportation Representative](https://www.amazon.jobs/en/jobs/10615167/transportation-representative-transportation-representative) · Telangana, IND · since 2026-11-29
+- 🆕 [Buyer, Global Procurement Central Services (GPCS)](https://www.amazon.jobs/en/jobs/10615176/buyer-global-procurement-central-services-gpcs) · Coimbatore, Tamil Nadu, IND · since 2026-11-29
+- 🆕 [Mgr II, Supply Chain, RSO NA IB , ROC](https://www.amazon.jobs/en/jobs/10615229/mgr-ii-supply-chain-rso-na-ib-roc) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Transportation Specialist, India Transport Execution](https://www.amazon.jobs/en/jobs/10615279/transportation-specialist-india-transport-execution) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615426/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Data Center Engineering Operations Engineer, Data center engineering operation](https://www.amazon.jobs/en/jobs/10615427/data-center-engineering-operations-engineer-data-center-engineering-operation) · Mumbai, Maharashtra, IND · since 2026-11-29
+- 🆕 [Senior Data Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615575/senior-data-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Senior Business Intelligence Engineer, FBA Growth Segments Intelligence](https://www.amazon.jobs/en/jobs/10615576/senior-business-intelligence-engineer-fba-growth-segments-intelligence) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Business Analyst I, Business assessment and reinforcement (BAR)](https://www.amazon.jobs/en/jobs/10615622/business-analyst-i-business-assessment-and-reinforcement-bar) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Business Analyst, WHS Data](https://www.amazon.jobs/en/jobs/10615630/business-analyst-whs-data) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager (L4)](https://www.amazon.jobs/en/jobs/10615631/program-manager-l4) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615635/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Support Engineer - Intelligent Document Processing, CORS - Rapid Solutions](https://www.amazon.jobs/en/jobs/10615636/support-engineer-intelligent-document-processing-cors-rapid-solutions) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Sales Manager, SWA Sales](https://www.amazon.jobs/en/jobs/10615641/sales-manager-swa-sales) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [L&D Program Manager - Supply Chain, Central Programs](https://www.amazon.jobs/en/jobs/10615643/l-d-program-manager-supply-chain-central-programs) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Area Manager](https://www.amazon.jobs/en/jobs/10615644/area-manager) · Thane, Maharashtra, IND · since 2026-11-29
+- 🆕 [Program Manager I, AMXL Planning](https://www.amazon.jobs/en/jobs/10615654/program-manager-i-amxl-planning) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Program Manager II, IN Supply Chain](https://www.amazon.jobs/en/jobs/10615664/program-manager-ii-in-supply-chain) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Transportation Specialist, RoW Transportation Execution, Line Haul Field, Linehaul Field Fixed](https://www.amazon.jobs/en/jobs/10615681/transportation-specialist-row-transportation-execution-line-haul-field-linehaul-field-fixed) · Hyderabad, Telangana, IND · since 2026-11-29
+- 🆕 [Process Specialist, Operations as a Service (OaaS), North America Supply Chain (NASC)](https://www.amazon.jobs/en/jobs/10615691/process-specialist-operations-as-a-service-oaas-north-america-supply-chain-nasc) · Bengaluru, Karnataka, IND · since 2026-11-29
+- 🆕 [Business Intelligence Engineer, Prime Video Finance](https://www.amazon.jobs/en/jobs/10615772/business-intelligence-engineer-prime-video-finance) · Gurugram, Haryana, IND · since 2026-11-29
+- 🆕 [Data Center Logistics Specialist, Data Center Logistics Specialist](https://www.amazon.jobs/en/jobs/10615801/data-center-logistics-specialist-data-center-logistics-specialist) · Mumbai, Maharashtra, IND · since 2026-11-29
 
 ### DMart (Avenue Supermarts) (2)
 
@@ -2283,21 +2387,23 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 Job adf658c6cb39e6db · since 2026-11-29
 - 🆕 Job c879e5aebe073091 · since 2026-11-29
 
-### Levi Strauss (13)
+### Levi Strauss (15)
 
-- 🆕 [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0160359-1) · since 2026-11-29
-- 🆕 [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0159524) · since 2026-11-29
+- 🆕 [SALES STYLIST 10H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-10H-LFO-LA-ROCA_R-0160631) · since 2026-11-30
+- 🆕 [sales stylist contratto a chiamata](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-VENEZIA-CAMPO-SAN-LUCA-Venezia-Italy/sales-stylist-contratto-a-chiamata_R-0160585) · since 2026-11-30
 - 🆕 [Beyond Yoga Part Time Sales Stylist](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Los-Angeles-CA-USA-BY-L704/Beyond-Yoga-Part-Time-Sales-Stylist_R-0155834) · since 2026-11-29
-- 🆕 [Operations Manager](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-CHESTER-CHESHIRE-OAKS-DESIGNER-OUTLET-Ellesmere-Port-United-Kingdom/Operations-Manager_R-0160507) · since 2026-11-29
-- 🆕 [SALES STYLIST 24H](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-GOYA-Madrid-Spain/SALES-STYLIST-24H_R-0160706) · since 2026-11-29
+- 🆕 [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0159524) · since 2026-11-29
+- 🆕 [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0160359-1) · since 2026-11-29
 - 🆕 [Sales Stylist - Part Time](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-MILANO-OREFICI-Milan-Italy/Sales-Stylist---Part-Time_R-0160455) · since 2026-11-29
-- 🆕 [SALES STYLIST 10H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-10H-LFO-LA-ROCA_R-0160632) · since 2026-11-29
-- 🆕 [Sales Stylist Full Time](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-ATHENS-DESIGNER-OUTLET-Spata-Greece/Sales-Stylist-Full-Time_R-0160630) · since 2026-11-29
+- 🆕 [Operations Manager](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-CHESTER-CHESHIRE-OAKS-DESIGNER-OUTLET-Ellesmere-Port-United-Kingdom/Operations-Manager_R-0160507) · since 2026-11-29
 - 🆕 [Seasonal Store Sales Associate](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Sherway-Gardens-Toronto-ON-CAN/Seasonal-Store-Sales-Associate_R-0160568) · since 2026-11-29
-- 🆕 [Sales Stylist – Contratto a chiamata](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-SICILIA-VILLAGE-Agira-Italy/Sales-Stylist---Contratto-a-chiamata_R-0160610) · since 2026-11-29
+- 🆕 [Sales Stylist/ Verkäufer auf geringfügiger Basis (für Minijobber)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/DEU-LS-Schwerin/Sales-Stylist--Verkufer-auf-geringfgiger-Basis--fr-Minijobber-_R-0160594) · since 2026-11-29
 - 🆕 [Sales Stylist in Vollzeit (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-BOCHUM-RUHR-PARK-Bochum-Germany/Sales-Stylist-in-Vollzeit--m-w-d-_R-0160603) · since 2026-11-29
 - 🆕 [SALES STYLIST 15H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-15H-LFO-LA-ROCA_R-0160604) · since 2026-11-29
-- 🆕 [Sales Stylist/ Verkäufer auf geringfügiger Basis (für Minijobber)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/DEU-LS-Schwerin/Sales-Stylist--Verkufer-auf-geringfgiger-Basis--fr-Minijobber-_R-0160594) · since 2026-11-29
+- 🆕 [Sales Stylist – Contratto a chiamata](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-SICILIA-VILLAGE-Agira-Italy/Sales-Stylist---Contratto-a-chiamata_R-0160610) · since 2026-11-29
+- 🆕 [Sales Stylist Full Time](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-ATHENS-DESIGNER-OUTLET-Spata-Greece/Sales-Stylist-Full-Time_R-0160630) · since 2026-11-29
+- 🆕 [SALES STYLIST 10H LFO LA ROCA](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Barcelona-Spain/SALES-STYLIST-10H-LFO-LA-ROCA_R-0160632) · since 2026-11-29
+- 🆕 [SALES STYLIST 24H](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-GOYA-Madrid-Spain/SALES-STYLIST-24H_R-0160706) · since 2026-11-29
 
 ### Lowe's India (2)
 
@@ -2314,11 +2420,22 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 Job b5870191d7cb9bf5 · since 2026-11-29
 - 🆕 Job d3ca67c5e9cbf890 · since 2026-11-29
 
+### Target India (1)
+
+- 🆕 [Product Manager - Organic Social](https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Product-Manager---Organic-Social_R0000481753) · Bangalore,India · since 2026-11-30
+
 ### Walmart (1)
 
 - 🆕 Job 2ba488cf0fd4e242 · since 2026-11-29
 
-## Technology & Internet (261)
+## Technology & Internet (265)
+
+### Adobe (4)
+
+- 🆕 [Group Manager, Global Customer Operations & Growth](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Group-Manager--Global-Customer-Operations---Growth_R171692) · 2 Locations · since 2026-11-30
+- 🆕 [Solutions Consulting Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Solutions-Consulting-Manager_R173687) · 3 Locations · since 2026-11-30
+- 🆕 [Group Manager, Product Marketing - Creative Cloud Portfolio and Monetization](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/Group-Manager--Product-Marketing_R171707) · 5 Locations · since 2026-11-30
+- 🆕 [Procurement - Technology - Cloud Category Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/Procurement---Technology---Cloud-Category-Manager_R166065) · 2 Locations · since 2026-11-30
 
 ### Apple (2)
 
