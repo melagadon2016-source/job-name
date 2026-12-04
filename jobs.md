@@ -1,20 +1,24 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-12-04 · **1160 jobs** at 99 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
+Updated 2026-12-04 · **1166 jobs** at 99 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
-## 🆕 New in the last 3 days (579)
+## 🆕 New in the last 3 days (585)
 
+- 🆕 **Target India** — [Executive Team Leader Specialty Sales (Assistant Manager Merchandising and Service) - Rochester, NY](https://target.wd5.myworkdayjobs.com/targetcareers/job/1050-Ridge-Rd-WebsterNY-14580-2908/Executive-Team-Leader-Specialty-Sales--Assistant-Manager-Merchandising-and-Service----Rochester--NY_R0000482895) · 2 Locations · since 2026-12-04
 - 🆕 **Oliver Wyman** — [Defined Contribution Consultant](https://mmc.wd1.myworkdayjobs.com/MMC/job/Tampa---N-Rocky-Point/Defined-Contribution-Consultant_R_369880-1) · 2 Locations · since 2026-12-04
-- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158582) · India · since 2026-12-04
-- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158606) · Mumbai, Maharashtra, India · since 2026-12-04
+- 🆕 **Oliver Wyman** — [Growth Leader, Northeast](https://mmc.wd1.myworkdayjobs.com/MMC/job/Philadelphia---South-17th/Growth-Leader--Northeast_R_374831) · 5 Locations · since 2026-12-04
+- 🆕 **NielsenIQ** — [Data Operations Analyst (Process Hub)](https://jobs.smartrecruiters.com/NielsenIQ/744000165300940) · Ciudad de México, DIF, Mexico (Remote) · since 2026-12-04
 - 🆕 **Marriott International** — [Sales Executive - Proactive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26139389) · Dehradun, Uttarakhand, India · since 2026-12-04
 - 🆕 **Marriott International** — [F&B Sales Executive -Food & Beverage](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26144586) · Hyderabad, Telangana, India · since 2026-12-04
 - 🆕 **Marriott International** — [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26146613) · India · since 2026-12-04
+- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158582) · India · since 2026-12-04
+- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158606) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 **Marriott International** — [Assistant Manager - Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158683) · Agra, Uttar Pradesh, India · since 2026-12-04
 - 🆕 **Marriott International** — [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158730) · Kochi, Kerala, India · since 2026-12-04
 - 🆕 **Marriott International** — [Food and Beverage Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158737) · Bangalore, Karnataka, India · since 2026-12-04
+- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158828) · Karnataka, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager-COMMERCIAL VEHICLE-Marketing Branches Operations](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/257327) · Patiala, Punjab, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Sky Command Center Tech-Associate_Sky Channel-Product Manager_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278576) · Thane, Maharashtra, India · since 2026-12-04
@@ -90,27 +94,29 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_5676_1084822](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278757) · Patna, Bihar, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_6604_1089998](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278759) · Kolkata, West Bengal, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_6604_1089998](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278760) · Kolkata, West Bengal, India · since 2026-12-04
-- 🆕 **Kotak Mahindra Bank** — [Sales Executive_CREDIT CARD_0216_4658_1042716](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278764) · Delhi, India · since 2026-12-04
-- 🆕 **Kotak Mahindra Bank** — [Sales Executive_Vishwas_0412_3715_1002175](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278766) · Kota, Rajasthan, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Business Analyst_Digital Banking Kotak 811_0434_1419_1092820](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278761) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Product Manager_Digital Banking Kotak 811_0434_1419_1079828](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278762) · Mumbai, Maharashtra, India · since 2026-12-04
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278769) · Kolkata, West Bengal, India · since 2026-12-04
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278770) · Kolkata, West Bengal, India · since 2026-12-04
+- 🆕 **Kotak Mahindra Bank** — [Sales Executive_CREDIT CARD_0216_4658_1042716](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278764) · Delhi, India · since 2026-12-04
+- 🆕 **Kotak Mahindra Bank** — [Sales Executive_Vishwas_0412_3715_1002175](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278766) · Kota, Rajasthan, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Product Manager_Digital Banking Kotak 811_0434_1419_1084993](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278767) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 **Kotak Mahindra Bank** — [Product Manager_Digital Banking Kotak 811_0434_1419_1085287](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278768) · Mumbai, Maharashtra, India · since 2026-12-04
-- 🆕 **KPMG India** — [Associate Consultant / A2 - GTS](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052353) · Bangalore, Karnataka, India · since 2026-12-04
-- 🆕 **KPMG India** — [Associate Consultant - FDD](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052620) · Gurgaon, Haryana, India · since 2026-12-04
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278769) · Kolkata, West Bengal, India · since 2026-12-04
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278770) · Kolkata, West Bengal, India · since 2026-12-04
 - 🆕 **KPMG India** — [Consultant- Oracle Security & Controls](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051419) · Gurgaon, Haryana, India · since 2026-12-04
+- 🆕 **KPMG India** — [Associate Consultant / A2 - GTS](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052353) · Bangalore, Karnataka, India · since 2026-12-04
 - 🆕 **KPMG India** — [Consultant : M&A Tech](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052612) · Bangalore, Karnataka, India · since 2026-12-04
+- 🆕 **KPMG India** — [Associate Consultant - FDD](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052620) · Gurgaon, Haryana, India · since 2026-12-04
 - 🆕 **JPMorgan Chase** — [Associate - Quantitative Insights Analytics & Advisory (QIAA)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812842) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 **JPMorgan Chase** — [India Branch – Currencies, FX, Derivatives Operations Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814321) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 **Hilton** — [F&B Sales Manager](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/219158) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 **Genpact** — [Enterprise Program Manager 3](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Enterprise-Program-Manager-3_JR10036801) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-04
+- 🆕 **Citi** — [Operations Support Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Operations-Support-Analyst_261009146) · Pune Maharashtra India · since 2026-12-04
 - 🆕 **Bosch India** — [Sales Development Manager - New York City](https://jobs.smartrecruiters.com/BoschGroup/744000165120627) · New York, NY, United States (Remote) · since 2026-12-04
-- 🆕 **Bosch India** — [Workshop Sales Representative - Dallas Metro Area](https://jobs.smartrecruiters.com/BoschGroup/744000165262149) · Dallas, TX, United States (Remote) · since 2026-12-04
-- 🆕 **Bosch India** — [Workshop Sales Representative - San Francisco Bay Area](https://jobs.smartrecruiters.com/BoschGroup/744000165261090) · San Francisco, CA, United States (Remote) · since 2026-12-04
-- 🆕 **Bosch India** — [Area Sales Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165241354) · Columbus, OH, United States (Remote) · since 2026-12-04
 - 🆕 **Bosch India** — [SAP SD and TM Functional consultant](https://jobs.smartrecruiters.com/BoschGroup/744000165217319) · telangana, , India · since 2026-12-04
+- 🆕 **Bosch India** — [Area Sales Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165241354) · Columbus, OH, United States (Remote) · since 2026-12-04
+- 🆕 **Bosch India** — [Workshop Sales Representative - San Francisco Bay Area](https://jobs.smartrecruiters.com/BoschGroup/744000165261090) · San Francisco, CA, United States (Remote) · since 2026-12-04
+- 🆕 **Bosch India** — [Workshop Sales Representative - Dallas Metro Area](https://jobs.smartrecruiters.com/BoschGroup/744000165262149) · Dallas, TX, United States (Remote) · since 2026-12-04
+- 🆕 **Bosch India** — [Junior Sales Manager (w/m/div.) für sicherheitstechnische Anlagen](https://jobs.smartrecruiters.com/BoschGroup/744000165298528) · Eschborn, HE, Germany (Remote) · since 2026-12-04
 - 🆕 **Amazon** — [Catalog Associate, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610889/catalog-associate-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-12-04
 - 🆕 **Amazon** — [Catalog Associate, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610890/catalog-associate-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-12-04
 - 🆕 **Amazon** — [Catalog Associate, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10612666/catalog-associate-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-12-04
@@ -118,22 +124,22 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Amazon** — [German AI Benchmarking Specialist, SP Support , International Seller Growth](https://www.amazon.jobs/en/jobs/10620601/german-ai-benchmarking-specialist-sp-support-international-seller-growth) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 **Amazon** — [Catalog Specialist I, Everyday Essentials Business Operations (EE Biz Ops)](https://www.amazon.jobs/en/jobs/10620642/catalog-specialist-i-everyday-essentials-business-operations-ee-biz-ops) · Chennai, Tamil Nadu, IND · since 2026-12-04
 - 🆕 **Amazon** — [Data Engineer I, ISS Central Science and Analytics](https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620855/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
 - 🆕 **Abbott** — [Manager Financial Planning and Analysis](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Chicago/Manager-Financial-Planning-and-Analysis_31167458-1) · 2 Locations · since 2026-12-04
 - 🆕 **Abbott** — [Clinic Network & Customer Operations Gross Margin Improvement Manager](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Lake-Forest/Clinic-Network---Customer-Operations-Gross-Margin-Improvement-Manager_31168805-1) · 2 Locations · since 2026-12-04
@@ -588,34 +594,35 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 
 ## 🎓 Fresher-friendly (21)
 
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620855/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 **Amazon** — [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
 - 🎓 **Paytm** — [Relationship Manager - Field Sales (PIBL)](https://jobs.lever.co/paytm/dbe8bea9-f0bd-4ab3-a403-97828bcff9a3) · Noida, Uttar Pradesh · since 2026-11-29
 - 🎓 **L'Oréal** — [L'Oréal SeedZ Management Trainee Programme](https://careers.loreal.com/en/loreal-seedz-management-trainee-programme) · since 2026-11-29
 - 🎓 **Kotak Mahindra Bank** — [Management Trainee-Risk Analyst_SUPPORT SERVICES-Risk Analytics_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277579) · Mumbai, Maharashtra, India · since 2026-11-29
 - 🎓 **Deutsche Bank** — [Graduate Programme](https://careers.db.com/students-graduates/graduate-programme) · since 2026-11-29
 
-## 🔎 Check these yourself (65)
+## 🔎 Check these yourself (66)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
 - **Abbott** (Pharma & Healthcare) — _too many requests_ — [Careers page](https://www.jobs.abbott/) · [Google](https://www.google.com/search?q=Abbott+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Abbott&location=India)
 - **Accenture** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://www.accenture.com/in-en/careers/jobsearch) · [Google](https://www.google.com/search?q=Accenture+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Accenture&location=India)
+- **Adobe** (Technology & Internet) — _too many requests_ — [Careers page](https://careers.adobe.com/us/en/search-results) · [Google](https://www.google.com/search?q=Adobe+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Adobe&location=India)
 - **Air Works** (Aviation & Aerospace) — _couldn't open the site_ — [Careers page](https://www.airworks.in/careers) · [Google](https://www.google.com/search?q=Air+Works+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Air+Works&location=India)
 - **Airbus** (Aviation & Aerospace) — _too many requests_ — [Careers page](https://www.airbus.com/en/careers/search-and-apply) · [Google](https://www.google.com/search?q=Airbus+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Airbus&location=India)
 - **Akasa Air** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://www.akasaair.com/careers) · [Google](https://www.google.com/search?q=Akasa+Air+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Akasa+Air&location=India)
@@ -648,13 +655,13 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **IHG Hotels & Resorts** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://careers.ihg.com/) · [Google](https://www.google.com/search?q=IHG+Hotels+%26+Resorts+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=IHG+Hotels+%26+Resorts&location=India)
 - **Infosys** (Consulting & Professional Services) — _blocks automated visitors_ — [Careers page](https://career.infosys.com/joblist) · [Google](https://www.google.com/search?q=Infosys+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Infosys&location=India)
 - **Jubilant FoodWorks (Domino's)** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.jubilantfoodworks.com/careers) · [Google](https://www.google.com/search?q=Jubilant+FoodWorks+%28Domino%27s%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Jubilant+FoodWorks+%28Domino%27s%29&location=India)
-- **Kenvue** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://jobs.kenvue.com/) · [Google](https://www.google.com/search?q=Kenvue+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Kenvue&location=India)
 - **Kimberly-Clark** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://careers.kimberly-clark.com/) · [Google](https://www.google.com/search?q=Kimberly-Clark+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Kimberly-Clark&location=India)
 - **Larsen & Toubro** (Auto, Manufacturing, Energy & Conglomerates) — _careers page not found_ — [Careers page](https://www.larsentoubro.com/corporate/careers/) · [Google](https://www.google.com/search?q=Larsen+%26+Toubro+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Larsen+%26+Toubro&location=India)
 - **Lemon Tree Hotels** (Hospitality, Food Service & Travel) — _couldn't open the site_ — [Careers page](https://careers.lemontreehotels.com/) · [Google](https://www.google.com/search?q=Lemon+Tree+Hotels+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Lemon+Tree+Hotels&location=India)
 - **Lenskart** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.lenskart.com/careers) · [Google](https://www.google.com/search?q=Lenskart+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Lenskart&location=India)
 - **Levi Strauss** (Retail, Fashion & E-commerce) — _too many requests_ — [Careers page](https://www.levistrauss.com/work-with-us/) · [Google](https://www.google.com/search?q=Levi+Strauss+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Levi+Strauss&location=India)
 - **Mars** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.mars.com/) · [Google](https://www.google.com/search?q=Mars+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Mars&location=India)
+- **Mastercard** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://careers.mastercard.com/) · [Google](https://www.google.com/search?q=Mastercard+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Mastercard&location=India)
 - **McKinsey & Company** (Consulting & Professional Services) — _couldn't open the site_ — [Careers page](https://www.mckinsey.com/careers/search-jobs) · [Google](https://www.google.com/search?q=McKinsey+%26+Company+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=McKinsey+%26+Company&location=India)
 - **Nestlé India** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nestle.in/jobs) · [Google](https://www.google.com/search?q=Nestl%C3%A9+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nestl%C3%A9+India&location=India)
 - **Nike** (Retail, Fashion & E-commerce) — _too many requests_ — [Careers page](https://careers.nike.com/) · [Google](https://www.google.com/search?q=Nike+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nike&location=India)
@@ -672,15 +679,15 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Shell** (Auto, Manufacturing, Energy & Conglomerates) — _too many requests_ — [Careers page](https://www.shell.com/careers) · [Google](https://www.google.com/search?q=Shell+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Shell&location=India)
 - **Sodexo** — [Google](https://www.google.com/search?q=Sodexo+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Sodexo&location=India)
 - **Sprinklr** (Technology & Internet) — _too many requests_ — [Careers page](https://www.sprinklr.com/careers/) · [Google](https://www.google.com/search?q=Sprinklr+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Sprinklr&location=India)
-- **Target India** (Retail, Fashion & E-commerce) — _too many requests_ — [Careers page](https://corporate.target.com/careers) · [Google](https://www.google.com/search?q=Target+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Target+India&location=India)
 - **Tata Consumer Products** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.tataconsumer.com/careers) · [Google](https://www.google.com/search?q=Tata+Consumer+Products+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Tata+Consumer+Products&location=India)
 - **Tata Starbucks** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.starbucks.in/careers) · [Google](https://www.google.com/search?q=Tata+Starbucks+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Tata+Starbucks&location=India)
 - **The Oberoi Group** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.oberoihotels.com/careers/) · [Google](https://www.google.com/search?q=The+Oberoi+Group+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=The+Oberoi+Group&location=India)
 - **TVS Motor** (Auto, Manufacturing, Energy & Conglomerates) — _careers page not found_ — [Careers page](https://www.tvsmotor.com/careers) · [Google](https://www.google.com/search?q=TVS+Motor+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=TVS+Motor&location=India)
+- **Visa** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://corporate.visa.com/en/jobs/) · [Google](https://www.google.com/search?q=Visa+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Visa&location=India)
 - **Westlife Foodworld (McDonald's)** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.westlife.co.in/careers.html) · [Google](https://www.google.com/search?q=Westlife+Foodworld+%28McDonald%27s%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Westlife+Foodworld+%28McDonald%27s%29&location=India)
 - **Zoho** (Technology & Internet) — _job list not found_ — [Careers page](https://www.zoho.com/careers.html) · [Google](https://www.google.com/search?q=Zoho+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Zoho&location=India)
 
-## Auto, Manufacturing, Energy & Conglomerates (45)
+## Auto, Manufacturing, Energy & Conglomerates (46)
 
 ### Aditya Birla Group (3)
 
@@ -688,13 +695,14 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Aditya Birla Group Leadership Program](https://www.abglp.adityabirla.com/) · since 2026-11-29
 - [Global Manufacturing Leadership Program](https://www.abgmlp.adityabirla.com/) · since 2026-11-29
 
-### Bosch India (20)
+### Bosch India (21)
 
 - 🆕 [Sales Development Manager - New York City](https://jobs.smartrecruiters.com/BoschGroup/744000165120627) · New York, NY, United States (Remote) · since 2026-12-04
-- 🆕 [Workshop Sales Representative - Dallas Metro Area](https://jobs.smartrecruiters.com/BoschGroup/744000165262149) · Dallas, TX, United States (Remote) · since 2026-12-04
-- 🆕 [Workshop Sales Representative - San Francisco Bay Area](https://jobs.smartrecruiters.com/BoschGroup/744000165261090) · San Francisco, CA, United States (Remote) · since 2026-12-04
-- 🆕 [Area Sales Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165241354) · Columbus, OH, United States (Remote) · since 2026-12-04
 - 🆕 [SAP SD and TM Functional consultant](https://jobs.smartrecruiters.com/BoschGroup/744000165217319) · telangana, , India · since 2026-12-04
+- 🆕 [Area Sales Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165241354) · Columbus, OH, United States (Remote) · since 2026-12-04
+- 🆕 [Workshop Sales Representative - San Francisco Bay Area](https://jobs.smartrecruiters.com/BoschGroup/744000165261090) · San Francisco, CA, United States (Remote) · since 2026-12-04
+- 🆕 [Workshop Sales Representative - Dallas Metro Area](https://jobs.smartrecruiters.com/BoschGroup/744000165262149) · Dallas, TX, United States (Remote) · since 2026-12-04
+- 🆕 [Junior Sales Manager (w/m/div.) für sicherheitstechnische Anlagen](https://jobs.smartrecruiters.com/BoschGroup/744000165298528) · Eschborn, HE, Germany (Remote) · since 2026-12-04
 - 🆕 [Area Sales Manager - Western Canada](https://jobs.smartrecruiters.com/BoschGroup/744000165081219) · Calgary, Alberta, Canada (Remote) · since 2026-12-03
 - 🆕 [Sales Development Manager - Atlanta](https://jobs.smartrecruiters.com/BoschGroup/744000165116780) · Atlanta, GA, United States (Remote) · since 2026-12-03
 - 🆕 [SAP Consultant EWM](https://jobs.smartrecruiters.com/BoschGroup/744000164466159) · bangalore, , India · since 2026-12-01
@@ -793,7 +801,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Sales & Marketing](https://careers.rolls-royce.com/en/professionals/sales-and-marketing) · since 2026-11-29
 - [Sales](https://careers.rolls-royce.com/en/jobs?department=Customer+Management) · since 2026-11-29
 
-## Banking, Financial Services & Insurance (413)
+## Banking, Financial Services & Insurance (414)
 
 ### Aditya Birla Capital (9)
 
@@ -812,8 +820,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Career Growth, Opportunities and New Challenges at BlackRock Read more](https://careers.blackrock.com/blog-career-growth-opportunities-and-new-challenges-at-blackrock) · since 2026-11-29
 - [How BlackRock Prioritizes Career Growth Read more](https://careers.blackrock.com/blog-how-blackrock-prioritizes-career-growth) · since 2026-11-29
 
-### Citi (1)
+### Citi (2)
 
+- 🆕 [Operations Support Analyst](https://citi.wd5.myworkdayjobs.com/2/job/Pune-Maharashtra-India/Operations-Support-Analyst_261009146) · Pune Maharashtra India · since 2026-12-04
 - 🆕 [Oracle EBS Fixed Assets or Project accounting Functional Consultant](https://citi.wd5.myworkdayjobs.com/2/job/1124-SHIVAJI-GARDENS-MOONLI/Oracle-EBS-Fixed-Assets-or-Project-accounting-Functional-Consultant_26997049) · 2 Locations · since 2026-12-03
 
 ### Deutsche Bank (1)
@@ -925,14 +934,14 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Premier Acquisition Manager_Sales_0412_5676_1084822](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278757) · Patna, Bihar, India · since 2026-12-04
 - 🆕 [Acquisition Manager_Sales_0412_6604_1089998](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278759) · Kolkata, West Bengal, India · since 2026-12-04
 - 🆕 [Acquisition Manager_Sales_0412_6604_1089998](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278760) · Kolkata, West Bengal, India · since 2026-12-04
-- 🆕 [Sales Executive_CREDIT CARD_0216_4658_1042716](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278764) · Delhi, India · since 2026-12-04
-- 🆕 [Sales Executive_Vishwas_0412_3715_1002175](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278766) · Kota, Rajasthan, India · since 2026-12-04
 - 🆕 [Business Analyst_Digital Banking Kotak 811_0434_1419_1092820](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278761) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 [Product Manager_Digital Banking Kotak 811_0434_1419_1079828](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278762) · Mumbai, Maharashtra, India · since 2026-12-04
-- 🆕 [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278769) · Kolkata, West Bengal, India · since 2026-12-04
-- 🆕 [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278770) · Kolkata, West Bengal, India · since 2026-12-04
+- 🆕 [Sales Executive_CREDIT CARD_0216_4658_1042716](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278764) · Delhi, India · since 2026-12-04
+- 🆕 [Sales Executive_Vishwas_0412_3715_1002175](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278766) · Kota, Rajasthan, India · since 2026-12-04
 - 🆕 [Product Manager_Digital Banking Kotak 811_0434_1419_1084993](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278767) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 [Product Manager_Digital Banking Kotak 811_0434_1419_1085287](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278768) · Mumbai, Maharashtra, India · since 2026-12-04
+- 🆕 [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278769) · Kolkata, West Bengal, India · since 2026-12-04
+- 🆕 [Premier Acquisition Manager_Sales_0412_6567_1085810](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278770) · Kolkata, West Bengal, India · since 2026-12-04
 - 🆕 [Relationship Manager - Commercial Vehicles-SCV - Small Commercial Vehicle-Retail Sales](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/231105) · Thane, Maharashtra, India · since 2026-12-03
 - 🆕 [Business Relationship Manager - WC-SALARIED PL AND WORKING CAPITAL-Sales](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/247697) · Surat, Gujarat, India · since 2026-12-03
 - 🆕 [Sales Executive - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)_0405_3009_1094628](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268322) · Hajipur, Gujarat, India · since 2026-12-03
@@ -1253,7 +1262,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Cybersecurity Consultant, Incident Response & Security Monitoring](https://visa.wd5.myworkdayjobs.com/Visa/job/BR---Remote---Brazil/Cybersecurity-Consultant--Incident-Response---Security-Monitoring_REF090891W) · BR - Remote - Brazil · since 2026-12-03
 - 🆕 [Product Manager, Consumer Credit Product Strategy](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Product-Manager--Consumer-Credit-Commercialization_REF090235W) · 2 Locations · since 2026-12-01
 
-## Consulting & Professional Services (264)
+## Consulting & Professional Services (266)
 
 ### Accenture (9)
 
@@ -1381,10 +1390,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### KPMG India (141)
 
-- 🆕 [Associate Consultant / A2 - GTS](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052353) · Bangalore, Karnataka, India · since 2026-12-04
-- 🆕 [Associate Consultant - FDD](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052620) · Gurgaon, Haryana, India · since 2026-12-04
 - 🆕 [Consultant- Oracle Security & Controls](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051419) · Gurgaon, Haryana, India · since 2026-12-04
+- 🆕 [Associate Consultant / A2 - GTS](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052353) · Bangalore, Karnataka, India · since 2026-12-04
 - 🆕 [Consultant : M&A Tech](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052612) · Bangalore, Karnataka, India · since 2026-12-04
+- 🆕 [Associate Consultant - FDD](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052620) · Gurgaon, Haryana, India · since 2026-12-04
 - 🆕 [Consultant - AI Engineer](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30041187) · Bangalore, Karnataka, India · since 2026-12-03
 - 🆕 [Cloud DevOps & Integration - Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047217) · Gurgaon, Haryana, India · since 2026-12-03
 - 🆕 [Cloud Engineering - Consultant - DevOps](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30048243) · Gurgaon, Haryana, India · since 2026-12-03
@@ -1523,8 +1532,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Associate Consultant _ QA](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052324) · Bangalore, Karnataka, India · since 2026-11-29
 - [Consultant S&O](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052326) · Bangalore, Karnataka, India · since 2026-11-29
 
-### NielsenIQ (10)
+### NielsenIQ (11)
 
+- 🆕 [Data Operations Analyst (Process Hub)](https://jobs.smartrecruiters.com/NielsenIQ/744000165300940) · Ciudad de México, DIF, Mexico (Remote) · since 2026-12-04
 - 🆕 [Data Operations Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000165041200) · Chennai, TN, India · since 2026-12-03
 - 🆕 [Data Operations Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000164818443) · Chennai, TN, India · since 2026-12-02
 - 🆕 [Image Procurement Specialist](https://jobs.smartrecruiters.com/NielsenIQ/744000164558199) · Gurgaon, HR, India · since 2026-12-01
@@ -1536,9 +1546,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Sales & Commission Data Governance Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000163148569) · Pune, MH, India · since 2026-11-29
 - [Global Marketing Science Leader](https://jobs.smartrecruiters.com/NielsenIQ/744000163437269) · Gurgaon, HR, India · since 2026-11-29
 
-### Oliver Wyman (3)
+### Oliver Wyman (4)
 
 - 🆕 [Defined Contribution Consultant](https://mmc.wd1.myworkdayjobs.com/MMC/job/Tampa---N-Rocky-Point/Defined-Contribution-Consultant_R_369880-1) · 2 Locations · since 2026-12-04
+- 🆕 [Growth Leader, Northeast](https://mmc.wd1.myworkdayjobs.com/MMC/job/Philadelphia---South-17th/Growth-Leader--Northeast_R_374831) · 5 Locations · since 2026-12-04
 - 🆕 [Business Development Manager - Investments](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Tower-Place-West/Business-Development-Manager---Investments_R_369368) · 9 Locations · since 2026-12-01
 - 🆕 [Insurance Investment Consultant](https://mmc.wd1.myworkdayjobs.com/MMC/job/Chicago---155-Wacker/Insurance-Investment-Consultant_R_371376-1) · 4 Locations · since 2026-12-01
 
@@ -1622,7 +1633,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Apply Now TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/apply?jobSeqNo=TVPTITINP101162ENIN) · since 2026-11-29
 - [TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/job/P-101162/TEAL-Business-Analyst-IT) · since 2026-11-29
 
-## Hospitality, Food Service & Travel (55)
+## Hospitality, Food Service & Travel (56)
 
 ### Accor (5)
 
@@ -1662,16 +1673,17 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Sales & Events Administrative Assistant](https://careers.hyatt.com/en-US/careers/jobdetails/10780/POR002308?searchable=%5B%5D) · since 2026-12-03
 - 🆕 [Event Sales Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10880/MUM002072?searchable=%5B%5D) · since 2026-12-02
 
-### Marriott International (27)
+### Marriott International (28)
 
-- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158582) · India · since 2026-12-04
-- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158606) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 [Sales Executive - Proactive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26139389) · Dehradun, Uttarakhand, India · since 2026-12-04
 - 🆕 [F&B Sales Executive -Food & Beverage](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26144586) · Hyderabad, Telangana, India · since 2026-12-04
 - 🆕 [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26146613) · India · since 2026-12-04
+- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158582) · India · since 2026-12-04
+- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158606) · Mumbai, Maharashtra, India · since 2026-12-04
 - 🆕 [Assistant Manager - Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158683) · Agra, Uttar Pradesh, India · since 2026-12-04
 - 🆕 [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158730) · Kochi, Kerala, India · since 2026-12-04
 - 🆕 [Food and Beverage Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158737) · Bangalore, Karnataka, India · since 2026-12-04
+- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158828) · Karnataka, India · since 2026-12-04
 - 🆕 [Marketing Coordinator / Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26149130) · India · since 2026-12-03
 - 🆕 [Marketing Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26157962) · Gurugram, Haryana, India · since 2026-12-03
 - 🆕 [Sales Coordinator](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158058) · Hyderabad, Telangana, India · since 2026-12-03
@@ -1742,7 +1754,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - 🆕 [Associate Manager I – Reg CMC Strategy](https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/India---Mumbai/Associate-Manager-I---Reg-CMC-Strategy_4968877) · India - Mumbai · since 2026-12-03
 
-## Retail, Fashion & E-commerce (147)
+## Retail, Fashion & E-commerce (148)
 
 ### Adidas (5)
 
@@ -1754,22 +1766,22 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Amazon (112)
 
-- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
-- 🆕 🎓 [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620851/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620852/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620853/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620854/investigation-specialist-de-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620855/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620856/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620857/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620858/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620860/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-ES, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620861/investigation-specialist-es-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620863/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620864/investigation-specialist-it-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
+- 🆕 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🆕 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
 - 🆕 [Catalog Associate, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610889/catalog-associate-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-12-04
 - 🆕 [Catalog Associate, Global Catalog Operations](https://www.amazon.jobs/en/jobs/10610890/catalog-associate-global-catalog-operations) · Chennai, Tamil Nadu, IND · since 2026-12-04
@@ -1913,8 +1925,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - 🆕 [Herzogenaurach, Germany Product Owner Marketing Solutions Information Systems / IT / Business Solutions](https://about.puma.com/en/jobs/product-owner-marketing-solutions-r44700) · since 2026-12-02
 
-### Target India (1)
+### Target India (2)
 
+- 🆕 [Executive Team Leader Specialty Sales (Assistant Manager Merchandising and Service) - Rochester, NY](https://target.wd5.myworkdayjobs.com/targetcareers/job/1050-Ridge-Rd-WebsterNY-14580-2908/Executive-Team-Leader-Specialty-Sales--Assistant-Manager-Merchandising-and-Service----Rochester--NY_R0000482895) · 2 Locations · since 2026-12-04
 - 🆕 [Executive Team Leader GM & Food Sales-(Assistant Manager Grocery)- Stafford, NJ](https://target.wd5.myworkdayjobs.com/targetcareers/job/209-Stafford-Park-Blvd-Manahawkin-NJ-08050-2734/Executive-Team-Leader-GM---Food-Sales--Assistant-Manager-Grocery---Stafford--NJ_R0000482644) · 3 Locations · since 2026-12-03
 
 ### Walmart (1)
