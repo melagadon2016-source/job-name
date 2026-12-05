@@ -17,13 +17,14 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159004) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
 - 🆕 **Marriott International** — [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159008) · Mumbai, Maharashtra, India · since 2026-12-05
 - 🆕 **Marriott International** — [Mgr-Marketing Communications I](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159012) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
-- 🆕 **Levi Strauss** — [Seasonal Sales Assistant](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-CARDIFF-GRAND-ARCADE-Cardiff-United-Kingdom/Seasonal-Sales-Assistant_R-0160981) · since 2026-12-05
 - 🆕 **Levi Strauss** — [Seasonal Store Sales Associate, Levi's®, Tsawwassen Mills, Tsawwassen, BC](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tsawwassen-Mills-Mall-Tsawwassen-BC-CAN/Seasonal-Store-Sales-Associate--Levi-s---Tsawwassen-Mills--Tsawwassen--BC_R-0155486) · since 2026-12-05
-- 🆕 **Levi Strauss** — [VACANTE SALES STILYST 30H ( LS ECI CASTELLANA)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-CASTELLANA-Madrid-Spain/VACANTE-SALES-STILYST-30H---LS-ECI-CASTELLANA-_R-0160973) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Sales Stylist, Levi’s® Retail, Outlet Marketplace, Orlando, FL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Orlando-FL-USA/Sales-Stylist--Levi-s--Retail--Outlet-Marketplace--Orlando--FL_R-0160972) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Part-time Sales Associate, Levi's Outlet Store Lake BUenavista, Orlando -Florida](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lake-Buena-Vista-Outlet-Orlando-FL-USA/Part-time-Sales-Associate--Levi-s-Outlet-Store-Lake-BUenavista--Orlando--Florida_R-0160963) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Verkäufer / Sales Stylist (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Chiemsee-Bavaria-Germany-Bernau-Outlet/Verkufer---Sales-Stylist--m-w-d-_R-0160950) · since 2026-12-05
 - 🆕 **Levi Strauss** — [Sales Stylist- contratto a chiamata -Levi's Vicolungo Outlet](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-VICOLUNGO-THE-STYLE-OUTLET-Vicolungo-Italy/Sales-Stylist--contratto-a-chiamata--Levi-s-Vicolungo-Outlet_R-0160949) · since 2026-12-05
+- 🆕 **Levi Strauss** — [Verkäufer / Sales Stylist (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Chiemsee-Bavaria-Germany-Bernau-Outlet/Verkufer---Sales-Stylist--m-w-d-_R-0160950) · since 2026-12-05
+- 🆕 **Levi Strauss** — [Part-time Sales Associate, Levi's Outlet Store Lake BUenavista, Orlando -Florida](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lake-Buena-Vista-Outlet-Orlando-FL-USA/Part-time-Sales-Associate--Levi-s-Outlet-Store-Lake-BUenavista--Orlando--Florida_R-0160963) · since 2026-12-05
+- 🆕 **Levi Strauss** — [Sales Stylist, Levi’s® Retail, Outlet Marketplace, Orlando, FL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Orlando-FL-USA/Sales-Stylist--Levi-s--Retail--Outlet-Marketplace--Orlando--FL_R-0160972) · since 2026-12-05
+- 🆕 **Levi Strauss** — [VACANTE SALES STILYST 30H ( LS ECI CASTELLANA)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-CASTELLANA-Madrid-Spain/VACANTE-SALES-STILYST-30H---LS-ECI-CASTELLANA-_R-0160973) · since 2026-12-05
+- 🆕 **Levi Strauss** — [Seasonal Sales Assistant](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-CARDIFF-GRAND-ARCADE-Cardiff-United-Kingdom/Seasonal-Sales-Assistant_R-0160981) · since 2026-12-05
+- 🆕 **Kotak Mahindra Bank** — [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272962) · Pune, Maharashtra, India · since 2026-12-05
 - 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_8553_1027319](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/273403) · Tamil Nadu, India · since 2026-12-05
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA-Retail Sales_Latur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278771) · Latur, Maharashtra, India · since 2026-12-05
 - 🆕 **Kotak Mahindra Bank** — [Territory Business Manager-SBE_Small Business Enterprise-Sales_Panipat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278773) · Panipat, Haryana, India · since 2026-12-05
@@ -50,7 +51,6 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_5391_1108849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278846) · Uttar Pradesh, India · since 2026-12-05
 - 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager - CASA_Sales_0412_5391_1108847](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278848) · Uttar Pradesh, India · since 2026-12-05
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_5238_1089370](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278852) · Moradabad, Uttar Pradesh, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272962) · Pune, Maharashtra, India · since 2026-12-05
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager-Business Banking_Sales_0126_6573_1087968](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278853) · Kolkata, West Bengal, India · since 2026-12-05
 - 🆕 **IBM** — [Package Consultant-SAP UX](https://careers.ibm.com/en_US/careers/JobDetail?jobId=146084&source=WEB_Search_NA) · COIMBATORE, IN · since 2026-12-05
 - 🆕 **IBM** — [Security Consultant-Data Security](https://careers.ibm.com/en_US/careers/JobDetail?jobId=147302&source=WEB_Search_NA) · MUMBAI, IN · since 2026-12-05
@@ -511,7 +511,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 🎓 **Amazon** — [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
 - 🎓 **Paytm** — [Relationship Manager - Field Sales (PIBL)](https://jobs.lever.co/paytm/dbe8bea9-f0bd-4ab3-a403-97828bcff9a3) · Noida, Uttar Pradesh · since 2026-11-29
 
-## 🔎 Check these yourself (53)
+## 🔎 Check these yourself (54)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
@@ -551,6 +551,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Nestlé India** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nestle.in/jobs) · [Google](https://www.google.com/search?q=Nestl%C3%A9+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nestl%C3%A9+India&location=India)
 - **Nykaa** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nykaa.com/careers) · [Google](https://www.google.com/search?q=Nykaa+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nykaa&location=India)
 - **Ola** (Technology & Internet) — _blocks automated visitors_ — [Careers page](https://www.olacabs.com/careers) · [Google](https://www.google.com/search?q=Ola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Ola&location=India)
+- **Oliver Wyman** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://www.oliverwyman.com/careers.html) · [Google](https://www.google.com/search?q=Oliver+Wyman+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Oliver+Wyman&location=India)
 - **Pernod Ricard** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pernod-ricard.com/en/careers) · [Google](https://www.google.com/search?q=Pernod+Ricard+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pernod+Ricard&location=India)
 - **Pfizer** (Pharma & Healthcare) — _blocks automated visitors_ — [Careers page](https://www.pfizer.com/about/careers) · [Google](https://www.google.com/search?q=Pfizer+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pfizer&location=India)
 - **Philips** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.careers.philips.com/) · [Google](https://www.google.com/search?q=Philips+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Philips&location=India)
@@ -690,6 +691,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Kotak Mahindra Bank (306)
 
+- 🆕 [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272962) · Pune, Maharashtra, India · since 2026-12-05
 - 🆕 [Premier Acquisition Manager_Sales_0412_8553_1027319](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/273403) · Tamil Nadu, India · since 2026-12-05
 - 🆕 [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA-Retail Sales_Latur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278771) · Latur, Maharashtra, India · since 2026-12-05
 - 🆕 [Territory Business Manager-SBE_Small Business Enterprise-Sales_Panipat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278773) · Panipat, Haryana, India · since 2026-12-05
@@ -716,7 +718,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Acquisition Manager_Sales_0412_5391_1108849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278846) · Uttar Pradesh, India · since 2026-12-05
 - 🆕 [Premier Acquisition Manager - CASA_Sales_0412_5391_1108847](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278848) · Uttar Pradesh, India · since 2026-12-05
 - 🆕 [Acquisition Manager_Sales_0412_5238_1089370](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278852) · Moradabad, Uttar Pradesh, India · since 2026-12-05
-- 🆕 [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272962) · Pune, Maharashtra, India · since 2026-12-05
 - 🆕 [Acquisition Manager-Business Banking_Sales_0126_6573_1087968](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278853) · Kolkata, West Bengal, India · since 2026-12-05
 - 🆕 [Relationship Manager-COMMERCIAL VEHICLE-Marketing Branches Operations](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/257327) · Patiala, Punjab, India · since 2026-12-04
 - 🆕 [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Mumbai, Maharashtra, India · since 2026-12-04
@@ -1545,13 +1546,13 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Levi Strauss (21)
 
-- 🆕 [Seasonal Sales Assistant](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-CARDIFF-GRAND-ARCADE-Cardiff-United-Kingdom/Seasonal-Sales-Assistant_R-0160981) · since 2026-12-05
 - 🆕 [Seasonal Store Sales Associate, Levi's®, Tsawwassen Mills, Tsawwassen, BC](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tsawwassen-Mills-Mall-Tsawwassen-BC-CAN/Seasonal-Store-Sales-Associate--Levi-s---Tsawwassen-Mills--Tsawwassen--BC_R-0155486) · since 2026-12-05
-- 🆕 [VACANTE SALES STILYST 30H ( LS ECI CASTELLANA)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-CASTELLANA-Madrid-Spain/VACANTE-SALES-STILYST-30H---LS-ECI-CASTELLANA-_R-0160973) · since 2026-12-05
-- 🆕 [Sales Stylist, Levi’s® Retail, Outlet Marketplace, Orlando, FL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Orlando-FL-USA/Sales-Stylist--Levi-s--Retail--Outlet-Marketplace--Orlando--FL_R-0160972) · since 2026-12-05
-- 🆕 [Part-time Sales Associate, Levi's Outlet Store Lake BUenavista, Orlando -Florida](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lake-Buena-Vista-Outlet-Orlando-FL-USA/Part-time-Sales-Associate--Levi-s-Outlet-Store-Lake-BUenavista--Orlando--Florida_R-0160963) · since 2026-12-05
-- 🆕 [Verkäufer / Sales Stylist (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Chiemsee-Bavaria-Germany-Bernau-Outlet/Verkufer---Sales-Stylist--m-w-d-_R-0160950) · since 2026-12-05
 - 🆕 [Sales Stylist- contratto a chiamata -Levi's Vicolungo Outlet](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-VICOLUNGO-THE-STYLE-OUTLET-Vicolungo-Italy/Sales-Stylist--contratto-a-chiamata--Levi-s-Vicolungo-Outlet_R-0160949) · since 2026-12-05
+- 🆕 [Verkäufer / Sales Stylist (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Chiemsee-Bavaria-Germany-Bernau-Outlet/Verkufer---Sales-Stylist--m-w-d-_R-0160950) · since 2026-12-05
+- 🆕 [Part-time Sales Associate, Levi's Outlet Store Lake BUenavista, Orlando -Florida](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lake-Buena-Vista-Outlet-Orlando-FL-USA/Part-time-Sales-Associate--Levi-s-Outlet-Store-Lake-BUenavista--Orlando--Florida_R-0160963) · since 2026-12-05
+- 🆕 [Sales Stylist, Levi’s® Retail, Outlet Marketplace, Orlando, FL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Orlando-FL-USA/Sales-Stylist--Levi-s--Retail--Outlet-Marketplace--Orlando--FL_R-0160972) · since 2026-12-05
+- 🆕 [VACANTE SALES STILYST 30H ( LS ECI CASTELLANA)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-CASTELLANA-Madrid-Spain/VACANTE-SALES-STILYST-30H---LS-ECI-CASTELLANA-_R-0160973) · since 2026-12-05
+- 🆕 [Seasonal Sales Assistant](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-CARDIFF-GRAND-ARCADE-Cardiff-United-Kingdom/Seasonal-Sales-Assistant_R-0160981) · since 2026-12-05
 - 🆕 [Digital Key Account Manager](https://levistraussandco.wd5.myworkdayjobs.com/External/job/London-United-Kingdom/Digital-Key-Account-Manager_R-0160392) · since 2026-12-03
 - 🆕 [Product Manager I, Last Mile](https://levistraussandco.wd5.myworkdayjobs.com/External/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Product-Manager-I--Last-Mile_R-0160402) · since 2026-12-03
 - 🆕 [Associate Product Manager - Sizing](https://levistraussandco.wd5.myworkdayjobs.com/External/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Associate-Product-Manager---Sizing_R-0160403-1) · since 2026-12-03
