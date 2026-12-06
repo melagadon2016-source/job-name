@@ -1,6 +1,6 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-12-06 · **967 jobs** at 94 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
+Updated 2026-12-06 · **972 jobs** at 95 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
@@ -43,14 +43,14 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **IBM** — [Enterprise Operations PROCESS DELIVERY SPECIALIST-RISK & COMPLIANCE Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137452&source=WEB_Search_NA) · since 2026-12-06
 - 🆕 🎓 **IBM** — [Consulting Associate Designer-User Experience Design-(Fresh Graduates) Entry Level BANGKOK, TH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140004&source=WEB_Search_NA) · since 2026-12-06
 - 🆕 **IBM** — [Consulting Technical Consultant-Threat Detection Response & Intelligence Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138670&source=WEB_Search_NA) · since 2026-12-06
-- 🆕 **Hyatt** — [Sales Executive - Coconut Cove](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4367264) · since 2026-12-06
 - 🆕 **Hyatt** — [Outside Sales Manager](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4380686) · since 2026-12-06
+- 🆕 **Hyatt** — [Sales Executive - Coconut Cove](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4367264) · since 2026-12-06
 - 🆕 **Hero MotoCorp** — [Territory Manager- Customer Experience](https://jobs.heromotocorp.com/job/Varanasi-Territory-Manager-Customer-Experience-UP-221010/1371284966/) · since 2026-12-06
 - 🆕 **HDFC Bank** — [ABCP-Mgr-Bus Analytics & Data Mgmt](https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/100748) · since 2026-12-06
 - 🆕 **Goldman Sachs** — [HCM–Dallas-Associate, Data Analytics & Reporting-10327376 Dallas · United States · Associate](https://higher.gs.com/roles/189471) · since 2026-12-06
+- 🆕 **Goldman Sachs** — [Global Market& Banking Operations -Security Lending Ops -Associate -Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188575) · since 2026-12-06
 - 🆕 **Goldman Sachs** — [Internal Audit - New York - Associate, Data Analytics & Reporting - 10122198 New York · United States · Associate](https://higher.gs.com/roles/190571) · since 2026-12-06
 - 🆕 **Goldman Sachs** — [Asset Management Operations - Portfolio Control Custody Reconciliations - Dallas-Associate Dallas · United States · Associate](https://higher.gs.com/roles/190415) · since 2026-12-06
-- 🆕 **Goldman Sachs** — [Global Market& Banking Operations -Security Lending Ops -Associate -Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188575) · since 2026-12-06
 - 🆕 **Gartner** — [Sales Manager, LE, GBS](https://jobs.gartner.com/jobs/job/112754-sales-manager-le-gbs/) · since 2026-12-06
 - 🆕 **Gartner** — [Manager, Exhibit Operations, Global Conferences](https://jobs.gartner.com/jobs/job/115946-manager-exhibit-operations-global-conferences/) · since 2026-12-06
 - 🆕 **Gartner** — [Business Development Executive (Large Enterprise), Gartner for Legal, Risk and Compliance Leaders - French Speaker](https://jobs.gartner.com/jobs/job/112603-business-development-executive-large-enterprise-gartner-for-legal-risk-and-compliance-leaders-french-speaker/) · since 2026-12-06
@@ -62,14 +62,14 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Diageo India** — [Junior Manager - Global Immigration Operations](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Bangalore-India/Junior-Manager---Global-Immigration-Operations_JR1132876) · Bangalore, India · since 2026-12-06
 - 🆕 **Cargill** — [Revenue Growth Manager Wayzata, Minnesota](https://careers.cargill.com/en/job/wayzata/revenue-growth-manager/23251/103215746096) · since 2026-12-06
 - 🆕 **Cargill** — [ServiceNow Strategic Portfolio Management (SPM) Demand Manager Wayzata, Minnesota / Atlanta, Georgia](https://careers.cargill.com/en/job/wayzata/servicenow-strategic-portfolio-management-spm-demand-manager/23251/103266332400) · since 2026-12-06
-- 🆕 🎓 **Atlassian** — [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) · since 2026-12-06
-- 🆕 **Atlassian** — [Sales Development Representative, Enterprise France](https://www.atlassian.com/company/careers/details/29220) · since 2026-12-06
 - 🆕 **Atlassian** — [Sales Development Representative, Strategic/Enterprise](https://www.atlassian.com/company/careers/details/25560) · since 2026-12-06
-- 🆕 **Apple** — [Business Analyst - Sales](https://jobs.apple.com/en-in/details/200696735-0321/business-analyst-sales?team=OPMFG) · since 2026-12-06
+- 🆕 **Atlassian** — [Sales Development Representative, Enterprise France](https://www.atlassian.com/company/careers/details/29220) · since 2026-12-06
+- 🆕 🎓 **Atlassian** — [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) · since 2026-12-06
 - 🆕 **Apple** — [Business Operations Team Specialist, WTE](https://jobs.apple.com/en-in/details/200695635-0321/business-operations-team-specialist-wte?team=OPMFG) · since 2026-12-06
-- 🆕 **Aditya Birla Group** — [FLO Engg Procurement](https://careers.adityabirla.com/job-search/job-details/ABG117133) · since 2026-12-06
+- 🆕 **Apple** — [Business Analyst - Sales](https://jobs.apple.com/en-in/details/200696735-0321/business-analyst-sales?team=OPMFG) · since 2026-12-06
 - 🆕 **Aditya Birla Group** — [Assistant Manager - Brand - Galeries Lafayette](https://careers.adityabirla.com/job-search/job-details/ABG113946) · since 2026-12-06
 - 🆕 **Aditya Birla Group** — [SH Mines Operations - Drilling & Blasting](https://careers.adityabirla.com/job-search/job-details/ABG107901) · since 2026-12-06
+- 🆕 **Aditya Birla Group** — [FLO Engg Procurement](https://careers.adityabirla.com/job-search/job-details/ABG117133) · since 2026-12-06
 - 🆕 **Visa** — [Product Manager, AI/ML Reconciliation Platforms](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Manager_REF091174W) · 2 Locations · since 2026-12-05
 - 🆕 🎓 **The Leela Palaces** — [Kitchen Management Trainee](https://leela.rabbitt.ai/lldp) · since 2026-12-05
 - 🆕 **Tech Mahindra** — [Program Manager](https://careers.techmahindra.com/#PostResume) · PUNE · since 2026-12-05
@@ -428,12 +428,14 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **BNP Paribas** (Banking, Financial Services & Insurance) — _blocks automated visitors_ — [Careers page](https://group.bnpparibas/en/careers/all-job-offers) · [Google](https://www.google.com/search?q=BNP+Paribas+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=BNP+Paribas&location=India)
 - **BP** (Auto, Manufacturing, Energy & Conglomerates) — _too many requests_ — [Careers page](https://www.bp.com/en/global/corporate/careers.html) · [Google](https://www.google.com/search?q=BP+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=BP&location=India)
 - **Cleartrip** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.cleartrip.com/careers) · [Google](https://www.google.com/search?q=Cleartrip+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cleartrip&location=India)
+- **Coca-Cola** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.coca-colacompany.com/) · [Google](https://www.google.com/search?q=Coca-Cola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Coca-Cola&location=India)
 - **Cummins** (Auto, Manufacturing, Energy & Conglomerates) — _blocks automated visitors_ — [Careers page](https://careers.cummins.com/) · [Google](https://www.google.com/search?q=Cummins+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cummins&location=India)
 - **Deloitte India** — [Google](https://www.google.com/search?q=Deloitte+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Deloitte+India&location=India)
 - **Dentsu** (Media & Advertising) — _too many requests_ — [Careers page](https://www.dentsu.com/careers) · [Google](https://www.google.com/search?q=Dentsu+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dentsu&location=India)
 - **Devyani International (KFC, Pizza Hut)** (Hospitality, Food Service & Travel) — _careers page not found_ — [Careers page](https://www.dil-rjcorp.com/careers) · [Google](https://www.google.com/search?q=Devyani+International+%28KFC%2C+Pizza+Hut%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Devyani+International+%28KFC%2C+Pizza+Hut%29&location=India)
 - **Dream Sports (Dream11)** (Technology & Internet) — _careers page not found_ — [Careers page](https://www.dreamsports.group/careers/) · [Google](https://www.google.com/search?q=Dream+Sports+%28Dream11%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dream+Sports+%28Dream11%29&location=India)
 - **Four Seasons** (Hospitality, Food Service & Travel) — _too many requests_ — [Careers page](https://careers.fourseasons.com/us/en/search-results) · [Google](https://www.google.com/search?q=Four+Seasons+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Four+Seasons&location=India)
+- **Fractal Analytics** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://fractal.ai/careers/) · [Google](https://www.google.com/search?q=Fractal+Analytics+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Fractal+Analytics&location=India)
 - **H&M** (Retail, Fashion & E-commerce) — _blocks automated visitors_ — [Careers page](https://career.hm.com/) · [Google](https://www.google.com/search?q=H%26M+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=H%26M&location=India)
 - **Havells** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.havells.com/en/discover-havells/careers.html) · [Google](https://www.google.com/search?q=Havells+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Havells&location=India)
 - **HDFC Life** (Banking, Financial Services & Insurance) — _careers page not found_ — [Careers page](https://www.hdfclife.com/careers) · [Google](https://www.google.com/search?q=HDFC+Life+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=HDFC+Life&location=India)
@@ -443,7 +445,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **IHG Hotels & Resorts** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://careers.ihg.com/) · [Google](https://www.google.com/search?q=IHG+Hotels+%26+Resorts+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=IHG+Hotels+%26+Resorts&location=India)
 - **Infosys** (Consulting & Professional Services) — _blocks automated visitors_ — [Careers page](https://career.infosys.com/joblist) · [Google](https://www.google.com/search?q=Infosys+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Infosys&location=India)
 - **Jubilant FoodWorks (Domino's)** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.jubilantfoodworks.com/careers) · [Google](https://www.google.com/search?q=Jubilant+FoodWorks+%28Domino%27s%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Jubilant+FoodWorks+%28Domino%27s%29&location=India)
-- **Kenvue** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://jobs.kenvue.com/) · [Google](https://www.google.com/search?q=Kenvue+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Kenvue&location=India)
 - **Kimberly-Clark** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://careers.kimberly-clark.com/) · [Google](https://www.google.com/search?q=Kimberly-Clark+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Kimberly-Clark&location=India)
 - **Larsen & Toubro** (Auto, Manufacturing, Energy & Conglomerates) — _careers page not found_ — [Careers page](https://www.larsentoubro.com/corporate/careers/) · [Google](https://www.google.com/search?q=Larsen+%26+Toubro+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Larsen+%26+Toubro&location=India)
 - **Lenskart** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.lenskart.com/careers) · [Google](https://www.google.com/search?q=Lenskart+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Lenskart&location=India)
@@ -456,7 +457,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Oliver Wyman** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://www.oliverwyman.com/careers.html) · [Google](https://www.google.com/search?q=Oliver+Wyman+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Oliver+Wyman&location=India)
 - **Pfizer** (Pharma & Healthcare) — _blocks automated visitors_ — [Careers page](https://www.pfizer.com/about/careers) · [Google](https://www.google.com/search?q=Pfizer+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pfizer&location=India)
 - **Philips** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.careers.philips.com/) · [Google](https://www.google.com/search?q=Philips+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Philips&location=India)
-- **Procter & Gamble** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pgcareers.com/global/en/search-results) · [Google](https://www.google.com/search?q=Procter+%26+Gamble+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Procter+%26+Gamble&location=India)
 - **Radisson Hotel Group** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://careers.radissonhotels.com/) · [Google](https://www.google.com/search?q=Radisson+Hotel+Group+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Radisson+Hotel+Group&location=India)
 - **Royal Enfield** (Auto, Manufacturing, Energy & Conglomerates) — _couldn't open the site_ — [Careers page](https://www.royalenfield.com/in/en/our-world/careers/) · [Google](https://www.google.com/search?q=Royal+Enfield+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Royal+Enfield&location=India)
 - **RTX (Collins, Pratt & Whitney)** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://careers.rtx.com/global/en/search-results) · [Google](https://www.google.com/search?q=RTX+%28Collins%2C+Pratt+%26+Whitney%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=RTX+%28Collins%2C+Pratt+%26+Whitney%29&location=India)
@@ -475,9 +475,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Aditya Birla Group (5)
 
-- 🆕 [FLO Engg Procurement](https://careers.adityabirla.com/job-search/job-details/ABG117133) · since 2026-12-06
 - 🆕 [Assistant Manager - Brand - Galeries Lafayette](https://careers.adityabirla.com/job-search/job-details/ABG113946) · since 2026-12-06
 - 🆕 [SH Mines Operations - Drilling & Blasting](https://careers.adityabirla.com/job-search/job-details/ABG107901) · since 2026-12-06
+- 🆕 [FLO Engg Procurement](https://careers.adityabirla.com/job-search/job-details/ABG117133) · since 2026-12-06
 - [Aditya Birla Group Leadership Program](https://www.abglp.adityabirla.com/) · since 2026-11-29
 - [Global Manufacturing Leadership Program](https://www.abgmlp.adityabirla.com/) · since 2026-11-29
 
@@ -615,9 +615,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 ### Goldman Sachs (5)
 
 - 🆕 [HCM–Dallas-Associate, Data Analytics & Reporting-10327376 Dallas · United States · Associate](https://higher.gs.com/roles/189471) · since 2026-12-06
+- 🆕 [Global Market& Banking Operations -Security Lending Ops -Associate -Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188575) · since 2026-12-06
 - 🆕 [Internal Audit - New York - Associate, Data Analytics & Reporting - 10122198 New York · United States · Associate](https://higher.gs.com/roles/190571) · since 2026-12-06
 - 🆕 [Asset Management Operations - Portfolio Control Custody Reconciliations - Dallas-Associate Dallas · United States · Associate](https://higher.gs.com/roles/190415) · since 2026-12-06
-- 🆕 [Global Market& Banking Operations -Security Lending Ops -Associate -Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188575) · since 2026-12-06
 - [Global Banking & Markets Operations - Liquidity Trade Management - Associate- Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188834) · since 2026-11-29
 
 ### HDFC Bank (1)
@@ -1276,7 +1276,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Apply Now TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/apply?jobSeqNo=TVPTITINP101162ENIN) · since 2026-11-29
 - [TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/job/P-101162/TEAL-Business-Analyst-IT) · since 2026-11-29
 
-## Hospitality, Food Service & Travel (36)
+## Hospitality, Food Service & Travel (41)
 
 ### Agoda (3)
 
@@ -1302,8 +1302,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Hyatt (3)
 
-- 🆕 [Sales Executive - Coconut Cove](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4367264) · since 2026-12-06
 - 🆕 [Outside Sales Manager](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4380686) · since 2026-12-06
+- 🆕 [Sales Executive - Coconut Cove](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4367264) · since 2026-12-06
 - 🆕 [Assistant Operations Manager - Front Office](https://careers.hyatt.com/en-US/careers/jobdetails/10780/HON006985?searchable=%5B%5D) · since 2026-12-05
 
 ### Marriott International (17)
@@ -1326,14 +1326,22 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Sales Coordinator](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158058) · Hyderabad, Telangana, India · since 2026-12-03
 - 🆕 [Food & Beverage Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158153) · New Delhi, Delhi, India · since 2026-12-03
 
+### OYO (4)
+
+- [economictimes.indiatimes.com OYO-owned European holiday home brand DanCenter plans to add 250 vacation homes in India in FY26 Jul 04, 2025](https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/oyo-owned-european-holiday-home-brand-dancenter-plans-to-add-250-vacation-homes-in-india-in-fy26/articleshow/122246642.cms?from=mdr) · since 2026-11-29
+- [business-standard.com Oyo adds 3,500 new corporate clients in FY25, logs 20% annual growth June 23, 2026](https://www.business-standard.com/companies/news/oyo-adds-3-500-new-corporate-clients-in-fy25-logs-20-annual-growth-125051600601_1.html) · since 2026-11-29
+- [economictimes.indiatimes.com OYO's premium brand Sunday plans to add 40 hotels in 2025-26 September 17, 2025](https://economictimes.indiatimes.com/industry/services/hotels-/-restaurants/oyos-premium-brand-sunday-plans-to-add-40-hotels-in-2025-26/articleshow/123880505.cms?from=mdr) · since 2026-11-29
+- [economictimes.indiatimes.com OYO parent company PRISM's G6 scales extended stay strategy with 38 new hotel openings across the US May 25, 2026](https://hospitality.economictimes.indiatimes.com/news/hotels/ipo-bound-prisms-g6-scales-extended-stay-strategy-with-38-new-hotel-openings-across-the-us/131307092) · since 2026-11-29
+
 ### Sodexo India (2)
 
 - 🆕 [Associate - F&B IJP601009 1 - 2 years Location : VE COMMERCIAL VEHICLES LIMITED , DHAR , MADHYA PRADESH Posted Date: 04, December 2026](https://accesshr.in.sodexo.com/#/jobs/eyJpdiI6Ik1USXpORFUyTnpnNU1UQXhNVEV5TVE9PSIsInZhbHVlIjoianhVdXg1clR4QVZiSU1CS2xxOEEwdz09IiwibWFjIjoiMjE0ZmMwMTI4ZjliNmY0Yjg5NTM1MDdlNWQ0OGYzZTcwOThjOTQ3ZGNiZjY4OGU4MTIxNDMzOGMxM2FiMGFmMiIsInRhZyI6IiJ9) · since 2026-12-05
 - 🆕 [Associate - F&B IJP601000 1 - 2 years Location : VE COMMERCIAL VEHICLES LIMITED , DHAR , MADHYA PRADESH Posted Date: 04, December 2026](https://accesshr.in.sodexo.com/#/jobs/eyJpdiI6Ik1USXpORFUyTnpnNU1UQXhNVEV5TVE9PSIsInZhbHVlIjoialJYSkZ2ZWR2ejNod2JUREZyUHNoQT09IiwibWFjIjoiN2IzYjM5MGM2MzE5ZjljNTU2NTI5NDJhZmM1M2NkZjQ0YTgxM2ViYjc5ZWI4NjYyNTgzZTUyMWY4M2U1MDUxNyIsInRhZyI6IiJ9) · since 2026-12-05
 
-### The Leela Palaces (1)
+### The Leela Palaces (2)
 
 - 🆕 🎓 [Kitchen Management Trainee](https://leela.rabbitt.ai/lldp) · since 2026-12-05
+- [Responsible Supply Chain](https://www.theleela.com/responsible-sourcing) · since 2026-11-29
 
 ## Pharma & Healthcare (15)
 
@@ -1540,15 +1548,15 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Apple (3)
 
-- 🆕 [Business Analyst - Sales](https://jobs.apple.com/en-in/details/200696735-0321/business-analyst-sales?team=OPMFG) · since 2026-12-06
 - 🆕 [Business Operations Team Specialist, WTE](https://jobs.apple.com/en-in/details/200695635-0321/business-operations-team-specialist-wte?team=OPMFG) · since 2026-12-06
+- 🆕 [Business Analyst - Sales](https://jobs.apple.com/en-in/details/200696735-0321/business-analyst-sales?team=OPMFG) · since 2026-12-06
 - [Security Operations (SecOps) Engineer](https://jobs.apple.com/en-in/details/200696589-0321/security-operations-secops-engineer?team=SFTWR) · since 2026-12-02
 
 ### Atlassian (48)
 
 - 🆕 🎓 [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) · since 2026-12-06
-- 🆕 [Sales Development Representative, Enterprise France](https://www.atlassian.com/company/careers/details/29220) · since 2026-12-06
 - 🆕 [Sales Development Representative, Strategic/Enterprise](https://www.atlassian.com/company/careers/details/25560) · since 2026-12-06
+- 🆕 [Sales Development Representative, Enterprise France](https://www.atlassian.com/company/careers/details/29220) · since 2026-12-06
 - [Regional Sales Development Manager, EMEA](https://www.atlassian.com/company/careers/details/29716) · since 2026-12-01
 - [Sales Development Manager - West & Central](https://www.atlassian.com/company/careers/details/30145) · since 2026-12-01
 - [Regional Sales Development Leader - West & Central](https://www.atlassian.com/company/careers/details/30111) · since 2026-12-01
