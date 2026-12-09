@@ -1,11 +1,81 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-12-08 · **1116 jobs** at 99 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
+Updated 2026-12-09 · **1097 jobs** at 74 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
-## 🆕 New in the last 3 days (420)
+## 🆕 New in the last 3 days (413)
 
+- 🆕 **S&P Global** — [Fixed Income Pricing Analyst](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1) · Noida, Uttarpradesh · since 2026-12-09
+- 🆕 **S&P Global** — [Event Marketing Manager](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Singapore-SG/Event-Marketing-Manager_332398-1) · 4 Locations · since 2026-12-09
+- 🆕 **Oliver Wyman** — [Specialist - Data Analytics & Insight](https://mmc.wd1.myworkdayjobs.com/MMC/job/Gurugram---DLF-Building/Specialist---Data-Analytics---Insight_R_372942-1) · 2 Locations · since 2026-12-09
+- 🆕 **Mastercard** — [Manager, Franchise Growth & Enablement team](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Manager--Franchise-Growth---Enablement-team_R-292886-1) · 2 Locations · since 2026-12-09
+- 🆕 **Levi Strauss** — [Seasonal Store Sales Associate, Levi's®, Tsawwassen Mills, Tsawwassen, BC](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tsawwassen-Mills-Mall-Tsawwassen-BC-CAN/Seasonal-Store-Sales-Associate--Levi-s---Tsawwassen-Mills--Tsawwassen--BC_R-0161044) · since 2026-12-09
+- 🆕 **Levi Strauss** — [Seasonal Store Sales Associate](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Sherway-Gardens-Toronto-ON-CAN/Seasonal-Store-Sales-Associate_R-0161048) · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Business Relationship Manager - Business Loans_Business Loans-Sales_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279392) · Kolkata, West Bengal, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279394) · Kolkata, West Bengal, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager-Business Banking_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279390) · Delhi, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Operations Team Member_WBG Operations (Ops)-Commercial Operations_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279393) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Portfolio Relationship Manager_SME-Sales_Raipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279395) · Raipur, Chhattisgarh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA-Marketing Branches Ops_Tiruchirappalli](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279402) · Tamil Nadu, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Ambala Cantonment](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279404) · Haryana, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Dalan](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279403) · Bihar, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Relationship Manager_Digital Banking Kotak 811-Sales_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279405) · Chennai, Tamil Nadu, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279409) · Bangalore, Karnataka, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Agri Business Group (ABG)-Marketing Branches Operations_Kanpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279412) · Kanpur, Uttar Pradesh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Agri-Fin-Dealer Funding(DF)-Sales_Akluj](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279416) · Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Chhatrapati Sambhajinagar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279423) · Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279428) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279415) · Bangalore, Karnataka, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279424) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA-Marketing Branches Ops_Vengikkal](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279431) · Vengikkal, Tamil Nadu, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Sales Manager-Business Banking_Sales-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279432) · Ahmedabad, Gujarat, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Relationship Manager_Digital Banking Kotak 811-Sales_Surat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279433) · Surat, Gujarat, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Operations Team Member - DVU_AFD Services-RA Operations_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279434) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Product GRA_Sales-Regional sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279436) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA-Retail Sales_Chandigarh](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279440) · Chandigarh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279441) · Kolkata, West Bengal, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Lucknow](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279442) · Lucknow, Uttar Pradesh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Operations Team Member_Liability Operations-RPC Operations_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279444) · Karnataka, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279449) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Territory Business Manager - Healthcare Finance_Health Care Finance-Sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279453) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Tractors and Farm Equipments (TFE)-Retail Sales_Osmanabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279459) · Osmanabad, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279460) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279462) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA-Marketing Branches Ops_Palakkad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279464) · Palakkad, Kerala, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Vishwas-Sales_Haveri](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279466) · Haveri, Karnataka, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Vishwas-Sales_Chhatrapati Sambhajinagar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279467) · Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager - LAP_Loan Against Property-Sales_Ludhiana](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279468) · Ludhiana, Punjab, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Portfolio Relationship Manager - SBE_Small Business Enterprise-Sales_Bareilly](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279469) · Uttar Pradesh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Sales Manager_Personal Loan-Sales_Bharuch](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279470) · Bharuch, Gujarat, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Tembhurni](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279471) · Tembhurni, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Operations Team Member_WBG Operations (Ops)-Customer Service Desk_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279472) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Manesar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279477) · Manesar, Haryana, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Sales Manager-Business Banking_Sales-Sales_Ludhiana](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279483) · Ludhiana, Punjab, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Rajkot](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279487) · Rajkot, Gujarat, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Sales Manager_Personal Loan-Sales_Chandigarh](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279489) · Chandigarh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [HO Area Sales Manager-Digital Sales_Digital Banking Kotak 811-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279491) · Ahmedabad, Gujarat, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Agri Business Group (ABG)-Marketing Branches Operations_Kanpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279494) · Kanpur, Uttar Pradesh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Jabalpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279495) · Jabalpur, Madhya Pradesh, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Retail Sales_Nashik](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279496) · Nashik, Maharashtra, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Business Relationship Manager - WC_Working Capital-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279502) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Product GRA_Sales-Regional sales_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279503) · Bangalore, Karnataka, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279504) · Chennai, Tamil Nadu, India · since 2026-12-09
+- 🆕 **Kotak Mahindra Bank** — [Operations Team Member_Support Services-Quality Control-Operations 360_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279505) · Chennai, Tamil Nadu, India · since 2026-12-09
+- 🆕 **IBM** — [Consulting Package Consultant-SAP HANA EPM Professional AHMEDABAD, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141169&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 **IBM** — [Data & Analytics Data Scientist-Artificial Intelligence Professional Hyderabad, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141094&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 **IBM** — [Consulting Security Consultant-AI-Driven Threat Management Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141427&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 **IBM** — [Enterprise Operations PROCESS INNOVATION PROFESSIONAL-PROCURE TO PAY Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141443&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 **IBM** — [Consulting Technical Consultant-Threat Detection Response & Intelligence Professional MUMBAI, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141363&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 **Hilton** — [Property Operations Supervisor - Conrad Indianapolis](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234569) · Indianapolis, IN, United States · since 2026-12-09
+- 🆕 **Gartner** — [Sales Development Associate](https://jobs.gartner.com/jobs/job/116631-sales-development-associate/) · since 2026-12-09
+- 🆕 **Gartner** — [Program Manager- HR Employee Experience](https://jobs.gartner.com/jobs/job/114015-program-manager-hr-employee-experience/) · since 2026-12-09
+- 🆕 **Deloitte (USI, India offices)** — [Specialist Manager - Talent Business Advisors (Consulting) - Mumbai](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Talent-Business-Advisors-CS-Specialist-Manager-Mumbai/377637) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 **Deloitte (USI, India offices)** — [Consultant, Cyber Engineering- Cyber Data Protection- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Cyber-Security-USI-Cyber-Engineering-Consultant-Data-Protection/377592) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 **Deloitte (USI, India offices)** — [Specialist Assistant Manager - Deployment-Resource Management - Consulting - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Deployment-Resource-Management-Consulting-Specialist-Assistant-Manager/377580) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 **Deloitte (USI, India offices)** — [Specialist Assistant Manager - Deployment-Resource Management - Consulting - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Deployment-Resource-Management-Consulting-Specialist-Assistant-Manager/377579) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 **Deloitte (USI, India offices)** — [CS&G – USI Digital – Assistant Manager, Data Strategy and Governance- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-USI-Digital-L40-Assistant-Manager-Data-Strategy-Governance-Hyderabad/377476) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 **Coca-Cola** — [Warehouse Distributor Sales Manager, North](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US--REMOTE/Warehouse-Distributor-Sales-Manager--North_R-149988) · 6 Locations · since 2026-12-09
 - 🆕 **ZS Associates** — [Strategy & Operations Consultant](https://jobs.zs.com/all/jobs/68118?lang=en-us) · since 2026-12-08
 - 🆕 **ZS Associates** — [Process Engineering Consultant – Decision Analytics (Pharmaceutical Manufacturing)](https://jobs.zs.com/all/jobs/91611?lang=en-us) · since 2026-12-08
 - 🆕 **ZS Associates** — [Strategy Insights & Planning Associate Consultant m/w/d](https://jobs.zs.com/all/jobs/69569?lang=en-us) · since 2026-12-08
@@ -19,22 +89,24 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Procter & Gamble** — [Sales Manager (Chef de Secteur)](https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/Sales-Manager--Chef-de-Secteur-_R000162240) · 3 Locations · since 2026-12-08
 - 🆕 **NielsenIQ** — [Retail Business Development Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000165837196) · Chicago, IL, United States (Remote) · since 2026-12-08
 - 🆕 **NielsenIQ** — [Data Operations Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000165906979) · Chennai, TN, India · since 2026-12-08
-- 🆕 **NielsenIQ** — [Product Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000166020146) · Pune, MH, India · since 2026-12-08
 - 🆕 **NielsenIQ** — [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000165993617) · Boston, MA, United States (Remote) · since 2026-12-08
-- 🆕 **Mastercard** — [Associate Managing Consultant, Client Advisory](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Associate-Managing-Consultant--Client-Advisory_R-296404) · 2 Locations · since 2026-12-08
+- 🆕 **NielsenIQ** — [Product Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000166020146) · Pune, MH, India · since 2026-12-08
 - 🆕 **Mastercard** — [Sales Manager– Issuer Processors](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Sales-Manager--Issuer-Processors_R-296234) · 5 Locations · since 2026-12-08
+- 🆕 **Mastercard** — [Associate Managing Consultant, Client Advisory](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Associate-Managing-Consultant--Client-Advisory_R-296404) · 2 Locations · since 2026-12-08
+- 🆕 **Marriott International** — [Assistant Manager- Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26148677) · Bangalore, Karnataka, India · since 2026-12-08
+- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158209) · Sriperumbudur, Tamil Nadu, India · since 2026-12-08
 - 🆕 **Marriott International** — [Sales Manager - Delhi Based](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159844) · Rajasthan, India · since 2026-12-08
 - 🆕 **Marriott International** — [Assistant Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159877) · Mumbai, Maharashtra, India · since 2026-12-08
 - 🆕 **Marriott International** — [Regional Manager Sales Proactive (Mumbai Market )](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159910) · India · since 2026-12-08
 - 🆕 **Marriott International** — [Regional Assist. Manager Sales - Proactive (Mumbai Market)](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159914) · India · since 2026-12-08
-- 🆕 **Marriott International** — [Assistant Manager- Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26148677) · Bangalore, Karnataka, India · since 2026-12-08
-- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158209) · Sriperumbudur, Tamil Nadu, India · since 2026-12-08
 - 🆕 **Marriott International** — [Sales Manager - Proactive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159962) · Pune, Maharashtra, India · since 2026-12-08
 - 🆕 **Marriott International** — [AsstDir-Sales I](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160063) · Bhopal, Madhya Pradesh, India · since 2026-12-08
-- 🆕 **Levi Strauss** — [Sales Stylist 15h Portal de l'Angel](https://levistraussandco.wd5.myworkdayjobs.com/External/job/BARCELONA-ESP-LS-BARCELONA-PORTAL-DE-LANGEL/Sales-Stylist-15h-Portal-de-l-Angel_R-0161047) · since 2026-12-08
-- 🆕 **Levi Strauss** — [Sales Stylist (m/w/d) auf geringfügiger Basis](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Mittelstrasse-Duesseldorf-40213-Germany/Sales-Stylist--m-w-d--auf-geringfgiger-Basis_R-0161029) · since 2026-12-08
 - 🆕 **Levi Strauss** — [Sales Associate, Levis® Outlet Store Tilton, NH](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tanger-Outlets-Tilton-Tilton-NH-USA/Sales-Associate--Levis--Outlet-Store-Tilton--NH_R-0133619) · since 2026-12-08
+- 🆕 **Levi Strauss** — [Sales Stylist (m/w/d) auf geringfügiger Basis](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Mittelstrasse-Duesseldorf-40213-Germany/Sales-Stylist--m-w-d--auf-geringfgiger-Basis_R-0161029) · since 2026-12-08
+- 🆕 **Levi Strauss** — [Sales Stylist 15h Portal de l'Angel](https://levistraussandco.wd5.myworkdayjobs.com/External/job/BARCELONA-ESP-LS-BARCELONA-PORTAL-DE-LANGEL/Sales-Stylist-15h-Portal-de-l-Angel_R-0161047) · since 2026-12-08
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_Jaipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/263788) · Jaipur, Rajasthan, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales_0412_7451_1089211](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/270762) · Hyderabad, Telangana, India · since 2026-12-08
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_5006_1086402](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275208) · Agra, Uttar Pradesh, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Product Sales Manager-NR_RETAIL NR-NRI Acquisition Centre_Kochi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279072) · Kochi, Kerala, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279074) · Mumbai, Maharashtra, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Veraval](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279076) · Veraval, Gujarat, India · since 2026-12-08
@@ -145,8 +217,6 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Kotak Mahindra Bank** — [Sales Manager-Business Banking_Sales_0412_1353_1013979](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279357) · Maharashtra, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager-Business Banking_Sales_0412_2892_1096394](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279358) · Gujarat, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Commercial Vehicle (CV)-Retail_0405_7875_1089454_HRR](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279359) · Andhra Pradesh, India · since 2026-12-08
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_Jaipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/263788) · Jaipur, Rajasthan, India · since 2026-12-08
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_5006_1086402](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275208) · Agra, Uttar Pradesh, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA_0405_3718_1063735_HRR](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279369) · Ganganagar, Rajasthan, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA_0436_1984_1040376](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279370) · Tembhurni, Maharashtra, India · since 2026-12-08
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA_0436_1984_1040376](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279371) · Tembhurni, Maharashtra, India · since 2026-12-08
@@ -162,19 +232,19 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **IBM** — [Data & Analytics Data Engineer-Data Platforms Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=144307&source=WEB_Search_NA) · since 2026-12-08
 - 🆕 **IBM** — [Consulting HORIZON HEALTHCARE SERVICES INC Professional PARAMUS, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=145035&source=WEB_Search_NA) · since 2026-12-08
 - 🆕 **IBM** — [Consulting Technical Consultant-zOS Professional San Francisco, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=144075&source=WEB_Search_NA) · since 2026-12-08
+- 🆕 **Genpact** — [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-GERCTower-A-Peninsula-Business-Park-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10024478) · 1415-GERC:Tower A, Peninsula Business Park, Mumbai · since 2026-12-08
+- 🆕 **Genpact** — [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10030432) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
+- 🆕 **Genpact** — [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10034037) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
 - 🆕 **Genpact** — [Specialist - S&P - Procurement Ops 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Specialist---S-P---Procurement-Ops-4A_JR10039665-1) · 1401-G-India: 14-45, Uppal, STPI, Hyderabad · since 2026-12-08
 - 🆕 **Genpact** — [Analyst, Domain Analytics, Actuarial 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-301-Silver-Metropolis-3Fl-Mumbai/Analyst--Domain-Analytics--Actuarial-4A_JR10039869) · 1401-GIPL: 301, Silver Metropolis, 3Fl, Mumbai · since 2026-12-08
-- 🆕 **Genpact** — [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10030432) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
-- 🆕 **Genpact** — [Specialist - S&P - Procurement Ops 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---S-P---Procurement-Ops-4A_JR10039978) · 1401-G-India: Stellar, STPI, Noida · since 2026-12-08
-- 🆕 **Genpact** — [Solution Architect - Data and Analytics 3](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Solution-Architect---Data-and-Analytics-3_JR10039953) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
 - 🆕 **Genpact** — [Solution Architect - Data and Analytics 3](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Solution-Architect---Data-and-Analytics-3_JR10039952) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
-- 🆕 **Genpact** — [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10034037) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
-- 🆕 **Genpact** — [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-GERCTower-A-Peninsula-Business-Park-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10024478) · 1415-GERC:Tower A, Peninsula Business Park, Mumbai · since 2026-12-08
+- 🆕 **Genpact** — [Solution Architect - Data and Analytics 3](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Solution-Architect---Data-and-Analytics-3_JR10039953) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
+- 🆕 **Genpact** — [Specialist - S&P - Procurement Ops 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---S-P---Procurement-Ops-4A_JR10039978) · 1401-G-India: Stellar, STPI, Noida · since 2026-12-08
 - 🆕 **Gartner** — [Enterprise Sales Executive, C-level Communities Conferences](https://jobs.gartner.com/jobs/job/115065-enterprise-sales-executive-c-level-communities-conferences/) · since 2026-12-08
 - 🆕 **Gartner** — [Sales Development Associate](https://jobs.gartner.com/jobs/job/106307-sales-development-associate/) · since 2026-12-08
 - 🆕 **Gartner** — [Enterprise Exhibitor Sales Executive, Destination Conferences](https://jobs.gartner.com/jobs/job/115066-enterprise-exhibitor-sales-executive-destination-conferences/) · since 2026-12-08
 - 🆕 **EXL** — [Associate - Business Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23438) · Noida, Uttar Pradesh, India · since 2026-12-08
-- 🆕 **Deloitte (USI, India offices)** — [Service Associate - Canada Background Checks - Risk and Brand Protection - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-R-BP-L25-Service-Associate-Canada-Background-Checks-Hyderabad/377501) · since 2026-12-08
+- 🆕 **Deloitte (USI, India offices)** — [Service Associate - Canada Background Checks - Risk and Brand Protection - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-R-BP-L25-Service-Associate-Canada-Background-Checks-Hyderabad/377501) · Hyderabad, Telangana, India · since 2026-12-08
 - 🆕 **Deloitte (USI, India offices)** — [Deloitte USI - Go-To-Market – Specialist – Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-GCS-Go-To-Markets-Specialist/377464) · since 2026-12-08
 - 🆕 **Bosch India** — [SAP FSA (FSM) Consultant](https://jobs.smartrecruiters.com/BoschGroup/744000165902940) · bengaluru, , India · since 2026-12-08
 - 🆕 **Bosch India** — [Asst Manager- Supply chain Electronics](https://jobs.smartrecruiters.com/BoschGroup/744000165906688) · bangalore, , India · since 2026-12-08
@@ -184,8 +254,8 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Amazon** — [Digital Marketing Associate, Optimus](https://www.amazon.jobs/en/jobs/10622554/digital-marketing-associate-optimus) · Chennai, Tamil Nadu, IND · since 2026-12-08
 - 🆕 **Amazon** — [Digital Marketing Associate, Optimus](https://www.amazon.jobs/en/jobs/10622556/digital-marketing-associate-optimus) · Chennai, Tamil Nadu, IND · since 2026-12-08
 - 🆕 **Amazon** — [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10622931/associate-ml-data-operations-go-ai-operations) · Mumbai, Maharashtra, IND · since 2026-12-08
-- 🆕 **Amazon** — [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10623095/transportation-representative-av) · Telangana, IND · since 2026-12-08
 - 🆕 **Amazon** — [SalesOps Program Manager, Center of Excellence, MEATR 3P](https://www.amazon.jobs/en/jobs/10622983/salesops-program-manager-center-of-excellence-meatr-3p) · Bengaluru, Karnataka, IND · since 2026-12-08
+- 🆕 **Amazon** — [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10623095/transportation-representative-av) · Telangana, IND · since 2026-12-08
 - 🆕 **Akasa Air** — [Customer Experience](https://www.akasaair.com/product-and-services/customer-experience) · since 2026-12-08
 - 🆕 **Adobe** — [Renewal Sales Specialist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Renewal-Sales-Specialist_R173883) · Remote India · since 2026-12-08
 - 🆕 **Abbott** — [Regulatory Affairs Operations Specialist – Vascular (on-site)](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Temecula/Regulatory-Affairs-Operations-Specialist---Vascular--on-site-_31164576-1) · 2 Locations · since 2026-12-08
@@ -305,9 +375,6 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Airbnb** — [Field Sales, Services](https://magnit-airbnb.talentnet.community/jobs/1d261c29-a36b-4c5c-9857-7e848e3297a9) · since 2026-12-07
 - 🆕 **Abbott** — [Key Account Specialist](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Egypt---Remote/Key-Account-Specialist_31166887) · Egypt - Remote · since 2026-12-07
 - 🆕 **Abbott** — [Key Account Manager - Lifecare - Trivandrum](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/INDIA---KERALA---THIRUVANANTHAPURAM/Key-Account-Manager---Lifecare---Trivandrum_31169154) · INDIA - KERALA - THIRUVANANTHAPURAM · since 2026-12-07
-- 🆕 **Samsung India** — [Chief Manager, Branch Marketing](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/Gummidelli-Towers-Hyderabad-India/Chief-Manager--Branch-Marketing_R122517) · Gummidelli Towers, Hyderabad, India · since 2026-12-06
-- 🆕 **Puma** — [Somerville, United States of America Apprentice Marketing Production Marketing](https://about.puma.com/en/jobs/apprentice-marketing-production-r44735) · since 2026-12-06
-- 🆕 **Puma** — [Cremorne VIC, Australia Golf - Junior Planner Sales / Wholesale](https://about.puma.com/en/jobs/golf-junior-planner-r44648) · since 2026-12-06
 - 🆕 **Meta** — [Supply Chain Capacity Engineer Menlo Park, CA ⋅ Fremont, CA ⋅ Remote, US AI Infrastructure Data Center Operations](https://www.metacareers.com/profile/job_details/2412478939225801) · since 2026-12-06
 - 🆕 **Marriott International** — [Catering Sales Executive - Courtyard by Marriott Vitthalapur](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159164) · Ahmedabad, Gujarat, India · since 2026-12-06
 - 🆕 **Kotak Mahindra Bank** — [Area Sales Manager - LAP_Loan Against Property-Sales_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278861) · Kolkata, West Bengal, India · since 2026-12-06
@@ -341,98 +408,23 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager - CASA_Sales-Sales_Jaipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278915) · Jaipur, Rajasthan, India · since 2026-12-06
 - 🆕 **Kotak Mahindra Bank** — [Business Relationship Manager - WC_Working Capital-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278921) · Hyderabad, Telangana, India · since 2026-12-06
 - 🆕 **IBM** — [Enterprise Operations PROCESS DELIVERY SPECIALIST-RISK & COMPLIANCE Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137452&source=WEB_Search_NA) · since 2026-12-06
-- 🆕 🎓 **IBM** — [Consulting Associate Designer-User Experience Design-(Fresh Graduates) Entry Level BANGKOK, TH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140004&source=WEB_Search_NA) · since 2026-12-06
 - 🆕 **IBM** — [Consulting Technical Consultant-Threat Detection Response & Intelligence Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138670&source=WEB_Search_NA) · since 2026-12-06
-- 🆕 **Hyatt** — [Outside Sales Manager](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4380686) · since 2026-12-06
-- 🆕 **Hyatt** — [Sales Executive - Coconut Cove](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4367264) · since 2026-12-06
-- 🆕 **Hero MotoCorp** — [Territory Manager- Customer Experience](https://jobs.heromotocorp.com/job/Varanasi-Territory-Manager-Customer-Experience-UP-221010/1371284966/) · since 2026-12-06
-- 🆕 **HDFC Bank** — [ABCP-Mgr-Bus Analytics & Data Mgmt](https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/100748) · since 2026-12-06
-- 🆕 **Goldman Sachs** — [HCM–Dallas-Associate, Data Analytics & Reporting-10327376 Dallas · United States · Associate](https://higher.gs.com/roles/189471) · since 2026-12-06
-- 🆕 **Goldman Sachs** — [Global Market& Banking Operations -Security Lending Ops -Associate -Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188575) · since 2026-12-06
-- 🆕 **Goldman Sachs** — [Internal Audit - New York - Associate, Data Analytics & Reporting - 10122198 New York · United States · Associate](https://higher.gs.com/roles/190571) · since 2026-12-06
-- 🆕 **Goldman Sachs** — [Asset Management Operations - Portfolio Control Custody Reconciliations - Dallas-Associate Dallas · United States · Associate](https://higher.gs.com/roles/190415) · since 2026-12-06
 - 🆕 **Gartner** — [Sales Manager, LE, GBS](https://jobs.gartner.com/jobs/job/112754-sales-manager-le-gbs/) · since 2026-12-06
 - 🆕 **Gartner** — [Manager, Exhibit Operations, Global Conferences](https://jobs.gartner.com/jobs/job/115946-manager-exhibit-operations-global-conferences/) · since 2026-12-06
 - 🆕 **Gartner** — [Business Development Executive (Large Enterprise), Gartner for Legal, Risk and Compliance Leaders - French Speaker](https://jobs.gartner.com/jobs/job/112603-business-development-executive-large-enterprise-gartner-for-legal-risk-and-compliance-leaders-french-speaker/) · since 2026-12-06
-- 🆕 **Gartner** — [Business Development Executive (Mid-Size Enterprise), Gartner for Finance Leaders](https://jobs.gartner.com/jobs/job/102880-business-development-executive-mid-size-enterprise-gartner-for-finance-leaders/) · since 2026-12-06
 - 🆕 **Gartner** — [Sales Manager, Invest](https://jobs.gartner.com/jobs/job/116429-sales-manager-invest/) · since 2026-12-06
 - 🆕 **Gartner** — [Business Development Executive, MSE, GTS](https://jobs.gartner.com/jobs/job/115865-business-development-executive-mse-gts/) · since 2026-12-06
-- 🆕 **Diageo India** — [Assistant Manager – Data & Analytics, CARE](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Bangalore-India/Assistant-Manager---Data---Analytics--CARE_JR1130803-1) · Bangalore, India · since 2026-12-06
-- 🆕 **Diageo India** — [Logistics Operations Contract Manager (Weekend)](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Leven-Scotland/Logistics-Operations-Contract-Manager--Weekend-_JR1132573-1) · 2 Locations · since 2026-12-06
-- 🆕 **Diageo India** — [Junior Manager - Global Immigration Operations](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Bangalore-India/Junior-Manager---Global-Immigration-Operations_JR1132876) · Bangalore, India · since 2026-12-06
-- 🆕 **Cargill** — [Revenue Growth Manager Wayzata, Minnesota](https://careers.cargill.com/en/job/wayzata/revenue-growth-manager/23251/103215746096) · since 2026-12-06
-- 🆕 **Cargill** — [ServiceNow Strategic Portfolio Management (SPM) Demand Manager Wayzata, Minnesota / Atlanta, Georgia](https://careers.cargill.com/en/job/wayzata/servicenow-strategic-portfolio-management-spm-demand-manager/23251/103266332400) · since 2026-12-06
 - 🆕 **Atlassian** — [Sales Development Representative, Strategic/Enterprise](https://www.atlassian.com/company/careers/details/25560) · since 2026-12-06
 - 🆕 **Atlassian** — [Sales Development Representative, Enterprise France](https://www.atlassian.com/company/careers/details/29220) · since 2026-12-06
 - 🆕 🎓 **Atlassian** — [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) · since 2026-12-06
 - 🆕 **Apple** — [Business Operations Team Specialist, WTE](https://jobs.apple.com/en-in/details/200695635-0321/business-operations-team-specialist-wte?team=OPMFG) · since 2026-12-06
 - 🆕 **Apple** — [Business Analyst - Sales](https://jobs.apple.com/en-in/details/200696735-0321/business-analyst-sales?team=OPMFG) · since 2026-12-06
-- 🆕 **Aditya Birla Group** — [Assistant Manager - Brand - Galeries Lafayette](https://careers.adityabirla.com/job-search/job-details/ABG113946) · since 2026-12-06
-- 🆕 **Aditya Birla Group** — [SH Mines Operations - Drilling & Blasting](https://careers.adityabirla.com/job-search/job-details/ABG107901) · since 2026-12-06
-- 🆕 **Aditya Birla Group** — [FLO Engg Procurement](https://careers.adityabirla.com/job-search/job-details/ABG117133) · since 2026-12-06
-- 🆕 **Visa** — [Product Manager, AI/ML Reconciliation Platforms](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Manager_REF091174W) · 2 Locations · since 2026-12-05
-- 🆕 **S&P Global** — [Associate, Operations](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Associate--Operations_333040-1) · Gurugram, Haryana · since 2026-12-05
-- 🆕 **Procter & Gamble** — [Brand Manager](https://pg.wd5.myworkdayjobs.com/1000/job/STOCKHOLM-GENERAL-OFFICE/Brand-Manager_R000164137) · 2 Locations · since 2026-12-05
-- 🆕 **Marriott International** — [Sales Coordinator](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158997) · India · since 2026-12-05
-- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159004) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
-- 🆕 **Marriott International** — [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159008) · Mumbai, Maharashtra, India · since 2026-12-05
-- 🆕 **Marriott International** — [Mgr-Marketing Communications I](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159012) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
-- 🆕 **Levi Strauss** — [Seasonal Store Sales Associate, Levi's®, Tsawwassen Mills, Tsawwassen, BC](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tsawwassen-Mills-Mall-Tsawwassen-BC-CAN/Seasonal-Store-Sales-Associate--Levi-s---Tsawwassen-Mills--Tsawwassen--BC_R-0155486) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Sales Stylist- contratto a chiamata -Levi's Vicolungo Outlet](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-VICOLUNGO-THE-STYLE-OUTLET-Vicolungo-Italy/Sales-Stylist--contratto-a-chiamata--Levi-s-Vicolungo-Outlet_R-0160949) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Verkäufer / Sales Stylist (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Chiemsee-Bavaria-Germany-Bernau-Outlet/Verkufer---Sales-Stylist--m-w-d-_R-0160950) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Part-time Sales Associate, Levi's Outlet Store Lake BUenavista, Orlando -Florida](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lake-Buena-Vista-Outlet-Orlando-FL-USA/Part-time-Sales-Associate--Levi-s-Outlet-Store-Lake-BUenavista--Orlando--Florida_R-0160963) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Sales Stylist, Levi’s® Retail, Outlet Marketplace, Orlando, FL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Orlando-FL-USA/Sales-Stylist--Levi-s--Retail--Outlet-Marketplace--Orlando--FL_R-0160972) · since 2026-12-05
-- 🆕 **Levi Strauss** — [VACANTE SALES STILYST 30H ( LS ECI CASTELLANA)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-CASTELLANA-Madrid-Spain/VACANTE-SALES-STILYST-30H---LS-ECI-CASTELLANA-_R-0160973) · since 2026-12-05
-- 🆕 **Levi Strauss** — [Seasonal Sales Assistant](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-CARDIFF-GRAND-ARCADE-Cardiff-United-Kingdom/Seasonal-Sales-Assistant_R-0160981) · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272962) · Pune, Maharashtra, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_8553_1027319](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/273403) · Tamil Nadu, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA-Retail Sales_Latur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278771) · Latur, Maharashtra, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Territory Business Manager-SBE_Small Business Enterprise-Sales_Panipat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278773) · Panipat, Haryana, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [State Relationship Manager _Digital Banking Kotak 811-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278774) · Mumbai, Maharashtra, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Operations Team Member_OPS-Operations Solution Group_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278777) · Karnataka, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Portfolio Relationship Manager - WC_Working Capital-Sales_Tiruppur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278778) · Tiruppur, Tamil Nadu, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Relationship Officer-811_Digital Banking Kotak 811-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278782) · Ahmedabad, Gujarat, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Indore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278783) · Indore, Madhya Pradesh, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278786) · Delhi, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [State Relationship Manager _Digital Banking Kotak 811-Sales_Panvel](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278788) · Maharashtra, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Relationship Manager_SME-Sales_Vadodara](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278790) · Vadodara, Gujarat, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Sales Manager-Business Banking_Sales-Sales_Ghaziabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278791) · Ghaziabad, Uttar Pradesh, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Agri Business Group (ABG)-Marketing Branches Operations_Vapi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278792) · Vapi, Gujarat, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278796) · Kolkata, West Bengal, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278800) · Chennai, Tamil Nadu, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Amravati](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278803) · Amravati, Maharashtra, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Area Business Manager - SBE_Small Business Enterprise-Sales_Bhilwara](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278804) · Bhilwara, Rajasthan, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278806) · Hyderabad, Telangana, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_3072_1037701](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278816) · Kalol, Gujarat, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_3072_1037701](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278817) · Kalol, Gujarat, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Sales Manager_Personal Loan_0412_0491_1020818](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278835) · Coimbatore, Tamil Nadu, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_8798_1036650](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278839) · Tamil Nadu, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_8798_1012709](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278845) · Tamil Nadu, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_5391_1108849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278846) · Uttar Pradesh, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager - CASA_Sales_0412_5391_1108847](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278848) · Uttar Pradesh, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412_5238_1089370](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278852) · Moradabad, Uttar Pradesh, India · since 2026-12-05
-- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager-Business Banking_Sales_0126_6573_1087968](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278853) · Kolkata, West Bengal, India · since 2026-12-05
-- 🆕 **Hyatt** — [Assistant Operations Manager - Front Office](https://careers.hyatt.com/en-US/careers/jobdetails/10780/HON006985?searchable=%5B%5D) · since 2026-12-05
-- 🆕 **Gartner** — [Business Development Executive, MSE, GTS](https://jobs.gartner.com/jobs/job/111072-business-development-executive-mse-gts/) · since 2026-12-05
-- 🆕 **GE HealthCare** — [Manager - Strategic Advisory Services](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Manager---Strategic-Advisory-Services_R4049933-1) · Remote · since 2026-12-05
-- 🆕 **GE HealthCare** — [Imaging Solutions Marketing Specialist](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Imaging-Solutions-Marketing-Specialist_R4049947-1) · Remote · since 2026-12-05
-- 🆕 **GE HealthCare** — [Sales Support Manager](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Sales-Support-Manager_R4050285) · Remote · since 2026-12-05
-- 🆕 **GE HealthCare** — [Product Sales Specialist - Peri-Op Anaesthesia (London)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist---Peri-Op-Anaesthesia--London-_R4050315-1) · Remote · since 2026-12-05
-- 🆕 **GE HealthCare** — [Product Sales Specialist Diagnostic Cardiology - South London and South East](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist-Diagnostic-Cardiology---South-London-and-South-East_R4050569-1) · Remote · since 2026-12-05
-- 🆕 **GE HealthCare** — [Product Sales Specialist, Diagnostic Cardiology - IN, OH, KY](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist--Diagnostic-Cardiology---IN--OH--KY_R4050593-1) · 3 Locations · since 2026-12-05
-- 🆕 **GE Aerospace** — [Military Sales Representative](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Rivalta-di-Torino/Military-Sales-Representative_R5041312-1) · 3 Locations · since 2026-12-05
-- 🆕 **GE Aerospace** — [Military Officer Leadership Program (MOLP) – Supply Chain](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Evendale/Military-Officer-Leadership-Program--MOLP----Supply-Chain_R5044160-1) · 3 Locations · since 2026-12-05
-- 🆕 **Expedia Group** — [Data Scientist III - Product Analytics: Payments, Orders & Reservations](https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1) · India - Gurgaon · since 2026-12-05
-- 🆕 **Deloitte (USI, India offices)** — [Specialist - Internal Communication - Brand, Marketing and Communication - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-BM-C-Specialist-Communications-CMT-Internal-Communication-Hyderabad/377205) · since 2026-12-05
-- 🆕 **Bosch India** — [Asst Manager- Supply chain Eelctronics](https://jobs.smartrecruiters.com/BoschGroup/744000165377908) · bangalore, , India · since 2026-12-05
-- 🆕 **Abbott** — [Clinical Sales Specialist, Electrophysiology – LAAO (Tallahassee/Panama City, FL)](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Florida---Tallahassee/Clinical-Sales-Specialist--Electrophysiology---LAAO--Tallahassee-Panama-City--FL-_31168867-1) · 2 Locations · since 2026-12-05
 
-## 🎓 Fresher-friendly (26)
+## 🎓 Fresher-friendly (24)
 
 - 🆕 🎓 **Kotak Mahindra Bank** — [Management Trainee-Customer Assistance Manager_CREDIT CARD-Hardship Assistance Unit_Chandigarh](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279133) · Chandigarh, India · since 2026-12-08
 - 🆕 🎓 **Boeing** — [Entry Level or Associate Procurement Agent](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Entry-Level-or-Associate-Procurement-Agent_JR2026530934-1) · 3 Locations · since 2026-12-08
 - 🆕 🎓 **Kotak Mahindra Bank** — [Management Trainee-SDE1_Digital Banking Kotak 811-Regional Sales_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278900) · Karnataka, India · since 2026-12-06
-- 🆕 🎓 **IBM** — [Consulting Associate Designer-User Experience Design-(Fresh Graduates) Entry Level BANGKOK, TH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140004&source=WEB_Search_NA) · since 2026-12-06
 - 🆕 🎓 **Atlassian** — [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) · since 2026-12-06
 - 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🎓 **Amazon** — [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620850/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
@@ -454,9 +446,8 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🎓 **Paytm** — [Business Manager - F&O - Paytm Money](https://jobs.lever.co/paytm/8ea991c7-69ba-4e18-9d8f-10165b7586e6) · Mumbai, Maharashtra · since 2026-11-29
 - 🎓 **Paytm** — [Relationship Manager - Field Sales (PIBL)](https://jobs.lever.co/paytm/dbe8bea9-f0bd-4ab3-a403-97828bcff9a3) · Noida, Uttar Pradesh · since 2026-11-29
 - 🎓 **L'Oréal** — [L'Oréal SeedZ Management Trainee Programme](https://careers.loreal.com/en/loreal-seedz-management-trainee-programme) · since 2026-11-29
-- 🎓 **Deutsche Bank** — [Graduate Programme](https://careers.db.com/students-graduates/graduate-programme) · since 2026-11-29
 
-## 🔎 Check these yourself (59)
+## 🔎 Check these yourself (57)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
@@ -470,9 +461,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Barclays** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://search.jobs.barclays/) · [Google](https://www.google.com/search?q=Barclays+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Barclays&location=India)
 - **Bharti Airtel** (Auto, Manufacturing, Energy & Conglomerates) — _couldn't open the site_ — [Careers page](https://www.airtel.in/careers/) · [Google](https://www.google.com/search?q=Bharti+Airtel+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Bharti+Airtel&location=India)
 - **BNP Paribas** (Banking, Financial Services & Insurance) — _blocks automated visitors_ — [Careers page](https://group.bnpparibas/en/careers/all-job-offers) · [Google](https://www.google.com/search?q=BNP+Paribas+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=BNP+Paribas&location=India)
-- **Citi** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://jobs.citi.com/) · [Google](https://www.google.com/search?q=Citi+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Citi&location=India)
 - **Cleartrip** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.cleartrip.com/careers) · [Google](https://www.google.com/search?q=Cleartrip+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cleartrip&location=India)
-- **Coca-Cola** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.coca-colacompany.com/) · [Google](https://www.google.com/search?q=Coca-Cola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Coca-Cola&location=India)
 - **Cummins** (Auto, Manufacturing, Energy & Conglomerates) — _blocks automated visitors_ — [Careers page](https://careers.cummins.com/) · [Google](https://www.google.com/search?q=Cummins+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cummins&location=India)
 - **Deloitte India** — [Google](https://www.google.com/search?q=Deloitte+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Deloitte+India&location=India)
 - **Dentsu** (Media & Advertising) — _too many requests_ — [Careers page](https://www.dentsu.com/careers) · [Google](https://www.google.com/search?q=Dentsu+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dentsu&location=India)
@@ -499,13 +488,12 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Nestlé India** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nestle.in/jobs) · [Google](https://www.google.com/search?q=Nestl%C3%A9+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nestl%C3%A9+India&location=India)
 - **Nykaa** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nykaa.com/careers) · [Google](https://www.google.com/search?q=Nykaa+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nykaa&location=India)
 - **Ola** (Technology & Internet) — _blocks automated visitors_ — [Careers page](https://www.olacabs.com/careers) · [Google](https://www.google.com/search?q=Ola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Ola&location=India)
-- **Oliver Wyman** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://www.oliverwyman.com/careers.html) · [Google](https://www.google.com/search?q=Oliver+Wyman+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Oliver+Wyman&location=India)
 - **Pernod Ricard** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pernod-ricard.com/en/careers) · [Google](https://www.google.com/search?q=Pernod+Ricard+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pernod+Ricard&location=India)
 - **Pfizer** (Pharma & Healthcare) — _blocks automated visitors_ — [Careers page](https://www.pfizer.com/about/careers) · [Google](https://www.google.com/search?q=Pfizer+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pfizer&location=India)
 - **Philips** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.careers.philips.com/) · [Google](https://www.google.com/search?q=Philips+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Philips&location=India)
+- **Procter & Gamble** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pgcareers.com/global/en/search-results) · [Google](https://www.google.com/search?q=Procter+%26+Gamble+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Procter+%26+Gamble&location=India)
 - **Radisson Hotel Group** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://careers.radissonhotels.com/) · [Google](https://www.google.com/search?q=Radisson+Hotel+Group+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Radisson+Hotel+Group&location=India)
 - **Royal Enfield** (Auto, Manufacturing, Energy & Conglomerates) — _couldn't open the site_ — [Careers page](https://www.royalenfield.com/in/en/our-world/careers/) · [Google](https://www.google.com/search?q=Royal+Enfield+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Royal+Enfield&location=India)
-- **S&P Global** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://careers.spglobal.com/) · [Google](https://www.google.com/search?q=S%26P+Global+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=S%26P+Global&location=India)
 - **Safran** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://www.safran-group.com/jobs) · [Google](https://www.google.com/search?q=Safran+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Safran&location=India)
 - **Samsung India** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.samsung.com/in/aboutsamsung/careers/) · [Google](https://www.google.com/search?q=Samsung+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Samsung+India&location=India)
 - **Shell** (Auto, Manufacturing, Energy & Conglomerates) — _too many requests_ — [Careers page](https://www.shell.com/careers) · [Google](https://www.google.com/search?q=Shell+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Shell&location=India)
@@ -517,18 +505,11 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **The Oberoi Group** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.oberoihotels.com/careers/) · [Google](https://www.google.com/search?q=The+Oberoi+Group+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=The+Oberoi+Group&location=India)
 - **TVS Motor** (Auto, Manufacturing, Energy & Conglomerates) — _careers page not found_ — [Careers page](https://www.tvsmotor.com/careers) · [Google](https://www.google.com/search?q=TVS+Motor+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=TVS+Motor&location=India)
 - **Vedanta** (Auto, Manufacturing, Energy & Conglomerates) — _careers page not found_ — [Careers page](https://www.vedantalimited.com/eng/careers.php) · [Google](https://www.google.com/search?q=Vedanta+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Vedanta&location=India)
+- **Visa** (Banking, Financial Services & Insurance) — _too many requests_ — [Careers page](https://corporate.visa.com/en/jobs/) · [Google](https://www.google.com/search?q=Visa+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Visa&location=India)
 - **Westlife Foodworld (McDonald's)** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.westlife.co.in/careers.html) · [Google](https://www.google.com/search?q=Westlife+Foodworld+%28McDonald%27s%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Westlife+Foodworld+%28McDonald%27s%29&location=India)
 - **Zoho** (Technology & Internet) — _job list not found_ — [Careers page](https://www.zoho.com/careers.html) · [Google](https://www.google.com/search?q=Zoho+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Zoho&location=India)
 
-## Auto, Manufacturing, Energy & Conglomerates (48)
-
-### Aditya Birla Group (5)
-
-- 🆕 [Assistant Manager - Brand - Galeries Lafayette](https://careers.adityabirla.com/job-search/job-details/ABG113946) · since 2026-12-06
-- 🆕 [SH Mines Operations - Drilling & Blasting](https://careers.adityabirla.com/job-search/job-details/ABG107901) · since 2026-12-06
-- 🆕 [FLO Engg Procurement](https://careers.adityabirla.com/job-search/job-details/ABG117133) · since 2026-12-06
-- [Aditya Birla Group Leadership Program](https://www.abglp.adityabirla.com/) · since 2026-11-29
-- [Global Manufacturing Leadership Program](https://www.abgmlp.adityabirla.com/) · since 2026-11-29
+## Auto, Manufacturing, Energy & Conglomerates (23)
 
 ### Bosch India (23)
 
@@ -539,7 +520,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Area Manager - Sales Workshop Concept & Service- Bosch Car Service](https://jobs.smartrecruiters.com/BoschGroup/744000165689489) · Chhatrapati Sambhajinagar, MH, India · since 2026-12-07
 - 🆕 [IN_RBAI_Deputy Manger/Manager_Outbound Logistics_IN](https://jobs.smartrecruiters.com/BoschGroup/744000165692899) · Bengaluru, KA, India · since 2026-12-07
 - 🆕 [LOG - Physical Logistics ( Warehousing / Transportations/Logistic Quality /Logistic Cost)](https://jobs.smartrecruiters.com/BoschGroup/744000165742136) · Bengaluru, KA, India · since 2026-12-07
-- 🆕 [Asst Manager- Supply chain Eelctronics](https://jobs.smartrecruiters.com/BoschGroup/744000165377908) · bangalore, , India · since 2026-12-05
+- [Asst Manager- Supply chain Eelctronics](https://jobs.smartrecruiters.com/BoschGroup/744000165377908) · bangalore, , India · since 2026-12-05
 - [Sales Development Manager - New York City](https://jobs.smartrecruiters.com/BoschGroup/744000165120627) · New York, NY, United States (Remote) · since 2026-12-04
 - [SAP SD and TM Functional consultant](https://jobs.smartrecruiters.com/BoschGroup/744000165217319) · telangana, , India · since 2026-12-04
 - [Area Sales Manager](https://jobs.smartrecruiters.com/BoschGroup/744000165241354) · Columbus, OH, United States (Remote) · since 2026-12-04
@@ -555,50 +536,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [IN_RBIN_Deputy Manager - Production planning and Control](https://jobs.smartrecruiters.com/BoschGroup/744000164531899) · Jaipur, Rajasthan, India · since 2026-12-01
 - [D365 F&O Technical Consultant](https://jobs.smartrecruiters.com/BoschGroup/744000164235969) · telengana, , India · since 2026-11-30
 - [IN_RBIN_Deputy Manager_Sales Quality Warranty](https://jobs.smartrecruiters.com/BoschGroup/744000164268719) · Chennai, TAMILNADU, India (Remote) · since 2026-11-30
-
-### Cargill (2)
-
-- 🆕 [Revenue Growth Manager Wayzata, Minnesota](https://careers.cargill.com/en/job/wayzata/revenue-growth-manager/23251/103215746096) · since 2026-12-06
-- 🆕 [ServiceNow Strategic Portfolio Management (SPM) Demand Manager Wayzata, Minnesota / Atlanta, Georgia](https://careers.cargill.com/en/job/wayzata/servicenow-strategic-portfolio-management-spm-demand-manager/23251/103266332400) · since 2026-12-06
-
-### Godrej Enterprises (2)
-
-- [Manager-Marketing](https://careeropportunities.godrejenterprises.com/CareerWEB/vacancy-details?SRNO=31854) · since 2026-11-29
-- [Manager - Rental Sales](https://careeropportunities.godrejenterprises.com/CareerWEB/vacancy-details?SRNO=32440) · since 2026-11-29
-
-### Hero MotoCorp (2)
-
-- 🆕 [Territory Manager- Customer Experience](https://jobs.heromotocorp.com/job/Varanasi-Territory-Manager-Customer-Experience-UP-221010/1371284966/) · since 2026-12-06
-- [Territory Manager- Customer Experience](https://jobs.heromotocorp.com/job/Kolkata-Territory-Manager-Customer-Experience-WB-700091/1371140066/) · since 2026-12-03
-
-### JSW Group (4)
-
-- [Procurement 1 open roles](https://jswgroup.turbohire.co/dashboardv2?orgId=9b510aa7-a9f2-46a7-aeb7-8853d81bcf10&dep=5d4a5807-f565-4ed4-ab76-2efbdbaad05a&type=0) · since 2026-11-29
-- [Sales & Marketing 1 open roles](https://jswgroup.turbohire.co/dashboardv2?orgId=9b510aa7-a9f2-46a7-aeb7-8853d81bcf10&dep=4ca3581a-13b9-4a73-b24b-5003eb21d8cb&type=0) · since 2026-11-29
-- [Sales & Marketing 4 open roles](https://jswgroup.turbohire.co/dashboardv2?orgId=9b510aa7-a9f2-46a7-aeb7-8853d81bcf10&dep=8e857fe7-6014-411e-a409-6c9cc3dbe236&type=0) · since 2026-11-29
-- [Commercial 1 open roles](https://jswgroup.turbohire.co/dashboardv2?orgId=9b510aa7-a9f2-46a7-aeb7-8853d81bcf10&dep=9c6dcf45-0790-41a3-9710-98f9c85ea1f9&type=0) · since 2026-11-29
-
-### Mahindra Group (2)
-
-- [Marketing](https://jobs.mahindracareers.com/go/Marketing/7138700/) · since 2026-11-29
-- [Sales](https://jobs.mahindracareers.com/go/Sales/7138600/) · since 2026-11-29
-
-### Schneider Electric (1)
-
-- [Consulting](https://www.se.com/ww/en/work/services/sustainability-business/sustainability-consulting/) · since 2026-11-29
-
-### Tata Group (2)
-
-- [Manager, Planning Tata Projects, Hyderabad](https://www.tata.com/careers/jobs/jobdetails?jobId=57680744&company=Tata%20Projects&jobTitle=Manager%20-%20Planning&location=Hyderabad%2C%20India) · since 2026-11-29
-- [Marketing Manager, Digital & Content (B2B) Titan, Bengaluru](https://www.tata.com/careers/jobs/jobdetails?jobId=P-106618&company=Titan&jobTitle=Marketing%20Manager-%20Digital%20%26%20Content%20(B2B)&location=Bengaluru%2C%20India) · since 2026-11-29
-
-### Tata Steel (5)
-
-- [Tata Steel Industrial Consulting](https://www.tatasteel.com/products-solutions/india/tata-steel-industrial-consulting/) · since 2026-11-29
-- [Information Memorandum – Commercial Papers](https://www.tatasteel.com/investors/investor-information/information-memorandum-commercial-papers/) · since 2026-11-29
-- [Responsible Supply Chain](https://www.tatasteel.com/sustainability/governance/responsible-supply-chain/) · since 2026-11-29
-- [Procurement](https://www.tatasteel.com/corporate/our-organisation/procurement/) · since 2026-11-29
-- [Business Model & Strategy](https://www.tatasteel.com/corporate/our-value-chain/business-model-strategy/) · since 2026-11-29
 
 ## Aviation & Aerospace (17)
 
@@ -627,8 +564,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### GE Aerospace (3)
 
-- 🆕 [Military Sales Representative](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Rivalta-di-Torino/Military-Sales-Representative_R5041312-1) · 3 Locations · since 2026-12-05
-- 🆕 [Military Officer Leadership Program (MOLP) – Supply Chain](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Evendale/Military-Officer-Leadership-Program--MOLP----Supply-Chain_R5044160-1) · 3 Locations · since 2026-12-05
+- [Military Sales Representative](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Rivalta-di-Torino/Military-Sales-Representative_R5041312-1) · 3 Locations · since 2026-12-05
+- [Military Officer Leadership Program (MOLP) – Supply Chain](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Evendale/Military-Officer-Leadership-Program--MOLP----Supply-Chain_R5044160-1) · 3 Locations · since 2026-12-05
 - [HR Case Management Product Manager](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Remote/HR-Case-Management-Product-Manager_R5044093-1) · Remote · since 2026-12-03
 
 ### Lufthansa Group (1)
@@ -646,40 +583,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [ESSM Licensed Production Program Manager](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-AZ-TUCSON-801--1151-E-Hermans-Rd--BLDG-801-External-Site/ESSM-Licensed-Production-Program-Manager_01887026) · 2 Locations · since 2026-12-08
 - 🆕 [Principle Procurement Specialist](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-ID-REMOTE/Principle-Procurement-Specialist_01892225) · US-ID-REMOTE · since 2026-12-08
 
-## Banking, Financial Services & Insurance (380)
-
-### Aditya Birla Capital (9)
-
-- [Tax Planning](https://www.adityabirlacapital.com/abcd/tax-planning) · since 2026-11-29
-- [What does growth look like at Aditya Birla Capital?](https://www.adityabirlacapital.com/careers#collapse-0-3) · since 2026-11-29
-- [Promoter Funding Empower your business growth with financial solutions to support expansion & ownership](https://www.adityabirlacapital.com/loans/loan-against-securities/promoter-funding) · since 2026-11-29
-- [Supply Chain Financing Solutions - Invoice Discounting](https://www.adityabirlacapital.com/careers) · since 2026-11-29
-- [Term Loan Achieve your business goals with flexible repayment options & competitive rates for long-term growth](https://www.adityabirlacapital.com/loans/corporate-finance/term-loans) · since 2026-11-29
-- [Equity Trading Invest or trade in equity for attractive returns and long-term capital growth](https://www.adityabirlacapital.com/abcd/share-market/equity) · since 2026-11-29
-- [Commercial Property Purchase](https://www.adityabirlacapital.com/loans/loan-against-property/commercial-property-purchase) · since 2026-11-29
-- [Supply chain financing Solution - Invoice Discounting](https://www.adityabirlacapital.com/sme-and-business-finance/supply-chain-financing) · since 2026-11-29
-- [Working Capital Demand Loan Keep your business running smoothly with quick access to funds for day-to-day operations](https://www.adityabirlacapital.com/loans/corporate-finance/working-capital-demand-loan) · since 2026-11-29
-
-### BlackRock (2)
-
-- [Career Growth, Opportunities and New Challenges at BlackRock Read more](https://careers.blackrock.com/blog-career-growth-opportunities-and-new-challenges-at-blackrock) · since 2026-11-29
-- [How BlackRock Prioritizes Career Growth Read more](https://careers.blackrock.com/blog-how-blackrock-prioritizes-career-growth) · since 2026-11-29
-
-### Deutsche Bank (1)
-
-- 🎓 [Graduate Programme](https://careers.db.com/students-graduates/graduate-programme) · since 2026-11-29
-
-### Goldman Sachs (5)
-
-- 🆕 [HCM–Dallas-Associate, Data Analytics & Reporting-10327376 Dallas · United States · Associate](https://higher.gs.com/roles/189471) · since 2026-12-06
-- 🆕 [Global Market& Banking Operations -Security Lending Ops -Associate -Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188575) · since 2026-12-06
-- 🆕 [Internal Audit - New York - Associate, Data Analytics & Reporting - 10122198 New York · United States · Associate](https://higher.gs.com/roles/190571) · since 2026-12-06
-- 🆕 [Asset Management Operations - Portfolio Control Custody Reconciliations - Dallas-Associate Dallas · United States · Associate](https://higher.gs.com/roles/190415) · since 2026-12-06
-- [Global Banking & Markets Operations - Liquidity Trade Management - Associate- Hyderabad Hyderabad · India · Associate](https://higher.gs.com/roles/188834) · since 2026-11-29
-
-### HDFC Bank (1)
-
-- 🆕 [ABCP-Mgr-Bus Analytics & Data Mgmt](https://hdfcbank.ripplehire.com/candidate/?token=pvB5iAMcmu4ydUh2IW2O&source=CAREERSITE#detail/job/100748) · since 2026-12-06
+## Banking, Financial Services & Insurance (407)
 
 ### JPMorgan Chase (9)
 
@@ -693,11 +597,63 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Analytics Solutions Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813250) · Mumbai, Maharashtra, India · since 2026-12-03
 - [Trading Services - Project Management Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813878) · Mumbai, Maharashtra, India · since 2026-12-03
 
-### Kotak Mahindra Bank (337)
+### Kotak Mahindra Bank (386)
 
 - 🆕 🎓 [Management Trainee-Customer Assistance Manager_CREDIT CARD-Hardship Assistance Unit_Chandigarh](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279133) · Chandigarh, India · since 2026-12-08
 - 🆕 🎓 [Management Trainee-SDE1_Digital Banking Kotak 811-Regional Sales_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278900) · Karnataka, India · since 2026-12-06
+- 🆕 [Business Relationship Manager - Business Loans_Business Loans-Sales_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279392) · Kolkata, West Bengal, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279394) · Kolkata, West Bengal, India · since 2026-12-09
+- 🆕 [Acquisition Manager-Business Banking_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279390) · Delhi, India · since 2026-12-09
+- 🆕 [Operations Team Member_WBG Operations (Ops)-Commercial Operations_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279393) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 [Portfolio Relationship Manager_SME-Sales_Raipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279395) · Raipur, Chhattisgarh, India · since 2026-12-09
+- 🆕 [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA-Marketing Branches Ops_Tiruchirappalli](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279402) · Tamil Nadu, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager_Sales-Sales_Ambala Cantonment](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279404) · Haryana, India · since 2026-12-09
+- 🆕 [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Dalan](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279403) · Bihar, India · since 2026-12-09
+- 🆕 [Premier Relationship Manager_Digital Banking Kotak 811-Sales_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279405) · Chennai, Tamil Nadu, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager_Sales-Sales_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279409) · Bangalore, Karnataka, India · since 2026-12-09
+- 🆕 [Relationship Manager_Agri Business Group (ABG)-Marketing Branches Operations_Kanpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279412) · Kanpur, Uttar Pradesh, India · since 2026-12-09
+- 🆕 [Relationship Manager_Agri-Fin-Dealer Funding(DF)-Sales_Akluj](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279416) · Maharashtra, India · since 2026-12-09
+- 🆕 [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Chhatrapati Sambhajinagar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279423) · Maharashtra, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279428) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 [Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279415) · Bangalore, Karnataka, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager_Sales-Sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279424) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA-Marketing Branches Ops_Vengikkal](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279431) · Vengikkal, Tamil Nadu, India · since 2026-12-09
+- 🆕 [Sales Manager-Business Banking_Sales-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279432) · Ahmedabad, Gujarat, India · since 2026-12-09
+- 🆕 [Premier Relationship Manager_Digital Banking Kotak 811-Sales_Surat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279433) · Surat, Gujarat, India · since 2026-12-09
+- 🆕 [Operations Team Member - DVU_AFD Services-RA Operations_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279434) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager-Product GRA_Sales-Regional sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279436) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA-Retail Sales_Chandigarh](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279440) · Chandigarh, India · since 2026-12-09
+- 🆕 [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279441) · Kolkata, West Bengal, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager_Sales-Sales_Lucknow](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279442) · Lucknow, Uttar Pradesh, India · since 2026-12-09
+- 🆕 [Operations Team Member_Liability Operations-RPC Operations_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279444) · Karnataka, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279449) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 [Territory Business Manager - Healthcare Finance_Health Care Finance-Sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279453) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 [Relationship Manager_Tractors and Farm Equipments (TFE)-Retail Sales_Osmanabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279459) · Osmanabad, Maharashtra, India · since 2026-12-09
+- 🆕 [Acquisition Manager_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279460) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 [Acquisition Manager_Sales-Sales_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279462) · Pune, Maharashtra, India · since 2026-12-09
+- 🆕 [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA-Marketing Branches Ops_Palakkad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279464) · Palakkad, Kerala, India · since 2026-12-09
+- 🆕 [Relationship Manager_Vishwas-Sales_Haveri](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279466) · Haveri, Karnataka, India · since 2026-12-09
+- 🆕 [Relationship Manager_Vishwas-Sales_Chhatrapati Sambhajinagar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279467) · Maharashtra, India · since 2026-12-09
+- 🆕 [Relationship Manager - LAP_Loan Against Property-Sales_Ludhiana](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279468) · Ludhiana, Punjab, India · since 2026-12-09
+- 🆕 [Portfolio Relationship Manager - SBE_Small Business Enterprise-Sales_Bareilly](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279469) · Uttar Pradesh, India · since 2026-12-09
+- 🆕 [Sales Manager_Personal Loan-Sales_Bharuch](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279470) · Bharuch, Gujarat, India · since 2026-12-09
+- 🆕 [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Tembhurni](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279471) · Tembhurni, Maharashtra, India · since 2026-12-09
+- 🆕 [Operations Team Member_WBG Operations (Ops)-Customer Service Desk_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279472) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager_Sales-Sales_Manesar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279477) · Manesar, Haryana, India · since 2026-12-09
+- 🆕 [Sales Manager-Business Banking_Sales-Sales_Ludhiana](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279483) · Ludhiana, Punjab, India · since 2026-12-09
+- 🆕 [Acquisition Manager_Sales-Sales_Rajkot](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279487) · Rajkot, Gujarat, India · since 2026-12-09
+- 🆕 [Sales Manager_Personal Loan-Sales_Chandigarh](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279489) · Chandigarh, India · since 2026-12-09
+- 🆕 [HO Area Sales Manager-Digital Sales_Digital Banking Kotak 811-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279491) · Ahmedabad, Gujarat, India · since 2026-12-09
+- 🆕 [Relationship Manager_Agri Business Group (ABG)-Marketing Branches Operations_Kanpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279494) · Kanpur, Uttar Pradesh, India · since 2026-12-09
+- 🆕 [Acquisition Manager_Sales-Sales_Jabalpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279495) · Jabalpur, Madhya Pradesh, India · since 2026-12-09
+- 🆕 [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Retail Sales_Nashik](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279496) · Nashik, Maharashtra, India · since 2026-12-09
+- 🆕 [Business Relationship Manager - WC_Working Capital-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279502) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager-Product GRA_Sales-Regional sales_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279503) · Bangalore, Karnataka, India · since 2026-12-09
+- 🆕 [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279504) · Chennai, Tamil Nadu, India · since 2026-12-09
+- 🆕 [Operations Team Member_Support Services-Quality Control-Operations 360_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279505) · Chennai, Tamil Nadu, India · since 2026-12-09
+- 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_Jaipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/263788) · Jaipur, Rajasthan, India · since 2026-12-08
 - 🆕 [Premier Acquisition Manager-Business Banking_Sales_0412_7451_1089211](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/270762) · Hyderabad, Telangana, India · since 2026-12-08
+- 🆕 [Acquisition Manager_Sales_0412_5006_1086402](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275208) · Agra, Uttar Pradesh, India · since 2026-12-08
 - 🆕 [Product Sales Manager-NR_RETAIL NR-NRI Acquisition Centre_Kochi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279072) · Kochi, Kerala, India · since 2026-12-08
 - 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279074) · Mumbai, Maharashtra, India · since 2026-12-08
 - 🆕 [Acquisition Manager_Sales-Sales_Veraval](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279076) · Veraval, Gujarat, India · since 2026-12-08
@@ -807,8 +763,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Sales Manager-Business Banking_Sales_0412_1353_1013979](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279357) · Maharashtra, India · since 2026-12-08
 - 🆕 [Acquisition Manager-Business Banking_Sales_0412_2892_1096394](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279358) · Gujarat, India · since 2026-12-08
 - 🆕 [Relationship Manager_Commercial Vehicle (CV)-Retail_0405_7875_1089454_HRR](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279359) · Andhra Pradesh, India · since 2026-12-08
-- 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_Jaipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/263788) · Jaipur, Rajasthan, India · since 2026-12-08
-- 🆕 [Acquisition Manager_Sales_0412_5006_1086402](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/275208) · Agra, Uttar Pradesh, India · since 2026-12-08
 - 🆕 [Relationship Manager_Commercial Vehicle (CV)-Saral Auto-SA_0405_3718_1063735_HRR](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279369) · Ganganagar, Rajasthan, India · since 2026-12-08
 - 🆕 [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA_0436_1984_1040376](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279370) · Tembhurni, Maharashtra, India · since 2026-12-08
 - 🆕 [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA_0436_1984_1040376](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/279371) · Tembhurni, Maharashtra, India · since 2026-12-08
@@ -894,34 +848,34 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Operations Team Member_Liability Operations-RPC Operations_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278913) · Ahmedabad, Gujarat, India · since 2026-12-06
 - 🆕 [Premier Acquisition Manager - CASA_Sales-Sales_Jaipur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278915) · Jaipur, Rajasthan, India · since 2026-12-06
 - 🆕 [Business Relationship Manager - WC_Working Capital-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278921) · Hyderabad, Telangana, India · since 2026-12-06
-- 🆕 [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272962) · Pune, Maharashtra, India · since 2026-12-05
-- 🆕 [Premier Acquisition Manager_Sales_0412_8553_1027319](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/273403) · Tamil Nadu, India · since 2026-12-05
-- 🆕 [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA-Retail Sales_Latur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278771) · Latur, Maharashtra, India · since 2026-12-05
-- 🆕 [Territory Business Manager-SBE_Small Business Enterprise-Sales_Panipat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278773) · Panipat, Haryana, India · since 2026-12-05
-- 🆕 [State Relationship Manager _Digital Banking Kotak 811-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278774) · Mumbai, Maharashtra, India · since 2026-12-05
-- 🆕 [Operations Team Member_OPS-Operations Solution Group_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278777) · Karnataka, India · since 2026-12-05
-- 🆕 [Portfolio Relationship Manager - WC_Working Capital-Sales_Tiruppur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278778) · Tiruppur, Tamil Nadu, India · since 2026-12-05
-- 🆕 [Relationship Officer-811_Digital Banking Kotak 811-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278782) · Ahmedabad, Gujarat, India · since 2026-12-05
-- 🆕 [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Indore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278783) · Indore, Madhya Pradesh, India · since 2026-12-05
-- 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278786) · Delhi, India · since 2026-12-05
-- 🆕 [State Relationship Manager _Digital Banking Kotak 811-Sales_Panvel](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278788) · Maharashtra, India · since 2026-12-05
-- 🆕 [Acquisition Relationship Manager_SME-Sales_Vadodara](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278790) · Vadodara, Gujarat, India · since 2026-12-05
-- 🆕 [Sales Manager-Business Banking_Sales-Sales_Ghaziabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278791) · Ghaziabad, Uttar Pradesh, India · since 2026-12-05
-- 🆕 [Relationship Manager_Agri Business Group (ABG)-Marketing Branches Operations_Vapi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278792) · Vapi, Gujarat, India · since 2026-12-05
-- 🆕 [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278796) · Kolkata, West Bengal, India · since 2026-12-05
-- 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278800) · Chennai, Tamil Nadu, India · since 2026-12-05
-- 🆕 [Premier Acquisition Manager_Sales-Sales_Amravati](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278803) · Amravati, Maharashtra, India · since 2026-12-05
-- 🆕 [Area Business Manager - SBE_Small Business Enterprise-Sales_Bhilwara](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278804) · Bhilwara, Rajasthan, India · since 2026-12-05
-- 🆕 [Premier Acquisition Manager_Sales-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278806) · Hyderabad, Telangana, India · since 2026-12-05
-- 🆕 [Acquisition Manager_Sales_0412_3072_1037701](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278816) · Kalol, Gujarat, India · since 2026-12-05
-- 🆕 [Acquisition Manager_Sales_0412_3072_1037701](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278817) · Kalol, Gujarat, India · since 2026-12-05
-- 🆕 [Sales Manager_Personal Loan_0412_0491_1020818](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278835) · Coimbatore, Tamil Nadu, India · since 2026-12-05
-- 🆕 [Acquisition Manager_Sales_0412_8798_1036650](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278839) · Tamil Nadu, India · since 2026-12-05
-- 🆕 [Premier Acquisition Manager_Sales_0412_8798_1012709](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278845) · Tamil Nadu, India · since 2026-12-05
-- 🆕 [Acquisition Manager_Sales_0412_5391_1108849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278846) · Uttar Pradesh, India · since 2026-12-05
-- 🆕 [Premier Acquisition Manager - CASA_Sales_0412_5391_1108847](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278848) · Uttar Pradesh, India · since 2026-12-05
-- 🆕 [Acquisition Manager_Sales_0412_5238_1089370](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278852) · Moradabad, Uttar Pradesh, India · since 2026-12-05
-- 🆕 [Acquisition Manager-Business Banking_Sales_0126_6573_1087968](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278853) · Kolkata, West Bengal, India · since 2026-12-05
+- [Assistant Product Sales Manager_BRANCH BANKING-Enterprise Business Solutions - EBS_Pune](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/272962) · Pune, Maharashtra, India · since 2026-12-05
+- [Premier Acquisition Manager_Sales_0412_8553_1027319](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/273403) · Tamil Nadu, India · since 2026-12-05
+- [Relationship Manager - Commercial Vehicles_Small Commercial Vehicle (SCV)-Rural Auto-RA-Retail Sales_Latur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278771) · Latur, Maharashtra, India · since 2026-12-05
+- [Territory Business Manager-SBE_Small Business Enterprise-Sales_Panipat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278773) · Panipat, Haryana, India · since 2026-12-05
+- [State Relationship Manager _Digital Banking Kotak 811-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278774) · Mumbai, Maharashtra, India · since 2026-12-05
+- [Operations Team Member_OPS-Operations Solution Group_Bengaluru](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278777) · Karnataka, India · since 2026-12-05
+- [Portfolio Relationship Manager - WC_Working Capital-Sales_Tiruppur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278778) · Tiruppur, Tamil Nadu, India · since 2026-12-05
+- [Relationship Officer-811_Digital Banking Kotak 811-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278782) · Ahmedabad, Gujarat, India · since 2026-12-05
+- [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Indore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278783) · Indore, Madhya Pradesh, India · since 2026-12-05
+- [Premier Acquisition Manager-Business Banking_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278786) · Delhi, India · since 2026-12-05
+- [State Relationship Manager _Digital Banking Kotak 811-Sales_Panvel](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278788) · Maharashtra, India · since 2026-12-05
+- [Acquisition Relationship Manager_SME-Sales_Vadodara](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278790) · Vadodara, Gujarat, India · since 2026-12-05
+- [Sales Manager-Business Banking_Sales-Sales_Ghaziabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278791) · Ghaziabad, Uttar Pradesh, India · since 2026-12-05
+- [Relationship Manager_Agri Business Group (ABG)-Marketing Branches Operations_Vapi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278792) · Vapi, Gujarat, India · since 2026-12-05
+- [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Kolkata](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278796) · Kolkata, West Bengal, India · since 2026-12-05
+- [Premier Acquisition Manager-Business Banking_Sales-Sales_Chennai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278800) · Chennai, Tamil Nadu, India · since 2026-12-05
+- [Premier Acquisition Manager_Sales-Sales_Amravati](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278803) · Amravati, Maharashtra, India · since 2026-12-05
+- [Area Business Manager - SBE_Small Business Enterprise-Sales_Bhilwara](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278804) · Bhilwara, Rajasthan, India · since 2026-12-05
+- [Premier Acquisition Manager_Sales-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278806) · Hyderabad, Telangana, India · since 2026-12-05
+- [Acquisition Manager_Sales_0412_3072_1037701](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278816) · Kalol, Gujarat, India · since 2026-12-05
+- [Acquisition Manager_Sales_0412_3072_1037701](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278817) · Kalol, Gujarat, India · since 2026-12-05
+- [Sales Manager_Personal Loan_0412_0491_1020818](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278835) · Coimbatore, Tamil Nadu, India · since 2026-12-05
+- [Acquisition Manager_Sales_0412_8798_1036650](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278839) · Tamil Nadu, India · since 2026-12-05
+- [Premier Acquisition Manager_Sales_0412_8798_1012709](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278845) · Tamil Nadu, India · since 2026-12-05
+- [Acquisition Manager_Sales_0412_5391_1108849](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278846) · Uttar Pradesh, India · since 2026-12-05
+- [Premier Acquisition Manager - CASA_Sales_0412_5391_1108847](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278848) · Uttar Pradesh, India · since 2026-12-05
+- [Acquisition Manager_Sales_0412_5238_1089370](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278852) · Moradabad, Uttar Pradesh, India · since 2026-12-05
+- [Acquisition Manager-Business Banking_Sales_0126_6573_1087968](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278853) · Kolkata, West Bengal, India · since 2026-12-05
 - [Relationship Manager-COMMERCIAL VEHICLE-Marketing Branches Operations](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/257327) · Patiala, Punjab, India · since 2026-12-04
 - [Strategy Analyst-WBG_WBG HO / IPO / CIP_0158_1314_1013739](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/268549) · Mumbai, Maharashtra, India · since 2026-12-04
 - [Sky Command Center Tech-Associate_Sky Channel-Product Manager_Thane](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278576) · Thane, Maharashtra, India · since 2026-12-04
@@ -1031,54 +985,45 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Relationship Officer-811_Digital Banking Kotak 811-Sales_Hyderabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278365) · Hyderabad, Telangana, India · since 2026-12-03
 - [Premier Acquisition Manager-Business Banking_Sales_0412_2892_1032402](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278450) · Surat, Gujarat, India · since 2026-12-03
 - [Premier Acquisition Manager_Sales_0412_7505_1013733](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278487) · Telangana, India · since 2026-12-03
-- [Premier Acquisition Manager - CASA_Sales_0412_9442_1104093](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/278540) · Telangana, India · since 2026-12-03
 
-### Mastercard (4)
+### Mastercard (5)
 
-- 🆕 [Associate Managing Consultant, Client Advisory](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Associate-Managing-Consultant--Client-Advisory_R-296404) · 2 Locations · since 2026-12-08
+- 🆕 [Manager, Franchise Growth & Enablement team](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Manager--Franchise-Growth---Enablement-team_R-292886-1) · 2 Locations · since 2026-12-09
 - 🆕 [Sales Manager– Issuer Processors](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Purchase-New-York/Sales-Manager--Issuer-Processors_R-296234) · 5 Locations · since 2026-12-08
+- 🆕 [Associate Managing Consultant, Client Advisory](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Toronto-Canada/Associate-Managing-Consultant--Client-Advisory_R-296404) · 2 Locations · since 2026-12-08
 - [Consultant, Advisors & Consulting Services, Business Experimentation](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Arlington-Virginia/Consultant--Advisors---Consulting-Services--Business-Experimentation_R-296258) · 5 Locations · since 2026-12-03
 - [Sales Manager - High Growth Vertical, Gaming](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/Boston-Massachusetts/Sales-Managing-Consultant--Services-Business-Development--High-Growth-Vertical_R-296300-1) · 4 Locations · since 2026-12-03
 
-### Morgan Stanley (4)
+### S&P Global (5)
 
-- [Sales and Trading](https://www.morganstanley.com/what-we-do/sales-and-trading) · since 2026-11-29
-- [Investment Banking What’s Driving Healthcare Growth?](https://www.morganstanley.com/insights/articles/healthcare-leaders-discuss-reshaping-industry-global-healthcare-conference-2026) · since 2026-11-29
-- [Inclusive Growth](https://www.morganstanley.com/insights/topics/inclusive-growth) · since 2026-11-29
-- [Institutional Consulting](https://www.morganstanley.com/what-we-do/wealth-management/institutional-consulting-solutions) · since 2026-11-29
-
-### S&P Global (3)
-
+- 🆕 [Fixed Income Pricing Analyst](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Noida-Uttarpradesh/Fixed-Income-Pricing-Analyst_332599-1) · Noida, Uttarpradesh · since 2026-12-09
+- 🆕 [Event Marketing Manager](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Singapore-SG/Event-Marketing-Manager_332398-1) · 4 Locations · since 2026-12-09
 - 🆕 [Community Growth & Enablement Manager](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Dubai-AE/Community-Growth---Enablement-Manager_333098-1) · 2 Locations · since 2026-12-07
 - 🆕 [Associate, Operations](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Associate--Operations_333238-1) · Gurugram, Haryana · since 2026-12-07
-- 🆕 [Associate, Operations](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Associate--Operations_333040-1) · Gurugram, Haryana · since 2026-12-05
-
-### Tata Capital (2)
-
-- [Commercial Vehicle Finance](https://www.tatacapital.com/corporate/construction-finance/commercial-vehicle-loan.html) · since 2026-11-29
-- [Tata Capital Growth Fund](https://www.tatacapitalgrowthfund.com/) · since 2026-11-29
-
-### UBS (1)
-
-- [Curiosity powers. AI enables. Your turn to shake things up. UBS AI strategy](https://www.ubs.com/global/en/our-firm/what-we-do/technology/innovation-and-ai.html) · since 2026-11-29
+- [Associate, Operations](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Associate--Operations_333040-1) · Gurugram, Haryana · since 2026-12-05
 
 ### Visa (2)
 
-- 🆕 [Product Manager, AI/ML Reconciliation Platforms](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Manager_REF091174W) · 2 Locations · since 2026-12-05
+- [Product Manager, AI/ML Reconciliation Platforms](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Manager_REF091174W) · 2 Locations · since 2026-12-05
 - [Manager - Card Portfolio Optimization Consulting, VCA X](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090510W-1) · IN - Bengaluru, India · since 2026-12-03
 
-## Consulting & Professional Services (261)
+## Consulting & Professional Services (274)
 
 ### Bain & Company (2)
 
 - [Consultant Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 60 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10409) · since 2026-11-29
 - [Associate Consultant Management Consulting Permanent Full-Time Abu Dhabi Amsterdam Athens Atlanta Austin + 59 offices APPLY](https://www.bain.com/careers/find-a-role/position/?jobid=10397) · since 2026-11-29
 
-### Deloitte (USI, India offices) (5)
+### Deloitte (USI, India offices) (10)
 
-- 🆕 [Service Associate - Canada Background Checks - Risk and Brand Protection - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-R-BP-L25-Service-Associate-Canada-Background-Checks-Hyderabad/377501) · since 2026-12-08
+- 🆕 [Specialist Manager - Talent Business Advisors (Consulting) - Mumbai](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Talent-Business-Advisors-CS-Specialist-Manager-Mumbai/377637) · Mumbai, Maharashtra, India · since 2026-12-09
+- 🆕 [Consultant, Cyber Engineering- Cyber Data Protection- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Cyber-Security-USI-Cyber-Engineering-Consultant-Data-Protection/377592) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 [Specialist Assistant Manager - Deployment-Resource Management - Consulting - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Deployment-Resource-Management-Consulting-Specialist-Assistant-Manager/377580) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 [Specialist Assistant Manager - Deployment-Resource Management - Consulting - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Deployment-Resource-Management-Consulting-Specialist-Assistant-Manager/377579) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 [CS&G – USI Digital – Assistant Manager, Data Strategy and Governance- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-USI-Digital-L40-Assistant-Manager-Data-Strategy-Governance-Hyderabad/377476) · Hyderabad, Telangana, India · since 2026-12-09
+- 🆕 [Service Associate - Canada Background Checks - Risk and Brand Protection - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-R-BP-L25-Service-Associate-Canada-Background-Checks-Hyderabad/377501) · Hyderabad, Telangana, India · since 2026-12-08
 - 🆕 [Deloitte USI - Go-To-Market – Specialist – Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-GCS-Go-To-Markets-Specialist/377464) · since 2026-12-08
-- 🆕 [Specialist - Internal Communication - Brand, Marketing and Communication - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-BM-C-Specialist-Communications-CMT-Internal-Communication-Hyderabad/377205) · since 2026-12-05
+- [Specialist - Internal Communication - Brand, Marketing and Communication - Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-CS-G-BM-C-Specialist-Communications-CMT-Internal-Communication-Hyderabad/377205) · since 2026-12-05
 - [Specialist Assistant Manager - Growth and Development - Hyderabad/Bengaluru](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Growth-and-Development-G-D-Advisors-Specialist-Assistant-Manager/377180) · since 2026-12-03
 - [Assistant Manager, Global Strategy, Innovation and Public Policy (SIPP)-Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-L40-Assistant-Manager-Global-Strategy-Innovation-and-Public-Policy-SIPP-Hyderabad/377204) · since 2026-12-03
 
@@ -1102,8 +1047,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Strategic Sourcing Manager](https://fractal.wd1.myworkdayjobs.com/Careers/job/Bengaluru/Procurement-Manager_SR-43139) · Bengaluru · since 2026-11-29
 - [Account Growth Manager, Telecom](https://fractal.wd1.myworkdayjobs.com/Careers/job/Texas/Account-Growth-Manager--Telecom_SR-47771) · 2 Locations · since 2026-11-29
 
-### Gartner (17)
+### Gartner (20)
 
+- 🆕 [Sales Development Associate](https://jobs.gartner.com/jobs/job/116631-sales-development-associate/) · since 2026-12-09
+- 🆕 [Program Manager- HR Employee Experience](https://jobs.gartner.com/jobs/job/114015-program-manager-hr-employee-experience/) · since 2026-12-09
 - 🆕 [Enterprise Sales Executive, C-level Communities Conferences](https://jobs.gartner.com/jobs/job/115065-enterprise-sales-executive-c-level-communities-conferences/) · since 2026-12-08
 - 🆕 [Sales Development Associate](https://jobs.gartner.com/jobs/job/106307-sales-development-associate/) · since 2026-12-08
 - 🆕 [Enterprise Exhibitor Sales Executive, Destination Conferences](https://jobs.gartner.com/jobs/job/115066-enterprise-exhibitor-sales-executive-destination-conferences/) · since 2026-12-08
@@ -1114,24 +1061,25 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Sales Manager, LE, GBS](https://jobs.gartner.com/jobs/job/112754-sales-manager-le-gbs/) · since 2026-12-06
 - 🆕 [Manager, Exhibit Operations, Global Conferences](https://jobs.gartner.com/jobs/job/115946-manager-exhibit-operations-global-conferences/) · since 2026-12-06
 - 🆕 [Business Development Executive (Large Enterprise), Gartner for Legal, Risk and Compliance Leaders - French Speaker](https://jobs.gartner.com/jobs/job/112603-business-development-executive-large-enterprise-gartner-for-legal-risk-and-compliance-leaders-french-speaker/) · since 2026-12-06
-- 🆕 [Business Development Executive (Mid-Size Enterprise), Gartner for Finance Leaders](https://jobs.gartner.com/jobs/job/102880-business-development-executive-mid-size-enterprise-gartner-for-finance-leaders/) · since 2026-12-06
 - 🆕 [Sales Manager, Invest](https://jobs.gartner.com/jobs/job/116429-sales-manager-invest/) · since 2026-12-06
 - 🆕 [Business Development Executive, MSE, GTS](https://jobs.gartner.com/jobs/job/115865-business-development-executive-mse-gts/) · since 2026-12-06
-- 🆕 [Business Development Executive, MSE, GTS](https://jobs.gartner.com/jobs/job/111072-business-development-executive-mse-gts/) · since 2026-12-05
+- [Business Development Executive, MSE, GTS](https://jobs.gartner.com/jobs/job/111072-business-development-executive-mse-gts/) · since 2026-12-05
+- [Business Development Executive, LE - Gartner for Public Sector Leaders](https://jobs.gartner.com/jobs/job/99569-business-development-executive-le-gartner-for-public-sector-leaders/) · since 2026-12-02
+- [Conference Planner, GCC Logistics](https://jobs.gartner.com/jobs/job/116150-conference-planner-gcc-logistics/) · since 2026-12-02
 - [Business Development Executive (Large Enterprise), Gartner for Legal, Risk & Compliance](https://jobs.gartner.com/jobs/job/99729-business-development-executive-large-enterprise-gartner-for-legal-risk-compliance/) · since 2026-11-29
 - [Business Development Executive (Mid-Size Enterprise), Gartner for Legal, Risk and Compliance Leaders](https://jobs.gartner.com/jobs/job/115916-business-development-executive-mid-size-enterprise-gartner-for-legal-risk-and-compliance-leaders/) · since 2026-11-29
 - [Business Development Executive (Mid-Size Enterprise), Gartner for CFOs and Finance Leaders](https://jobs.gartner.com/jobs/job/115253-business-development-executive-mid-size-enterprise-gartner-for-cfos-and-finance-leaders/) · since 2026-11-29
 
 ### Genpact (15)
 
+- 🆕 [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-GERCTower-A-Peninsula-Business-Park-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10024478) · 1415-GERC:Tower A, Peninsula Business Park, Mumbai · since 2026-12-08
+- 🆕 [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10030432) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
+- 🆕 [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10034037) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
 - 🆕 [Specialist - S&P - Procurement Ops 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Specialist---S-P---Procurement-Ops-4A_JR10039665-1) · 1401-G-India: 14-45, Uppal, STPI, Hyderabad · since 2026-12-08
 - 🆕 [Analyst, Domain Analytics, Actuarial 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-301-Silver-Metropolis-3Fl-Mumbai/Analyst--Domain-Analytics--Actuarial-4A_JR10039869) · 1401-GIPL: 301, Silver Metropolis, 3Fl, Mumbai · since 2026-12-08
-- 🆕 [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10030432) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
-- 🆕 [Specialist - S&P - Procurement Ops 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---S-P---Procurement-Ops-4A_JR10039978) · 1401-G-India: Stellar, STPI, Noida · since 2026-12-08
-- 🆕 [Solution Architect - Data and Analytics 3](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Solution-Architect---Data-and-Analytics-3_JR10039953) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
 - 🆕 [Solution Architect - Data and Analytics 3](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Solution-Architect---Data-and-Analytics-3_JR10039952) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
-- 🆕 [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Consultant---Enterprise-Risk-Advisory-4B_JR10034037) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
-- 🆕 [Consultant - Enterprise Risk Advisory 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-GERCTower-A-Peninsula-Business-Park-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10024478) · 1415-GERC:Tower A, Peninsula Business Park, Mumbai · since 2026-12-08
+- 🆕 [Solution Architect - Data and Analytics 3](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Solution-Architect---Data-and-Analytics-3_JR10039953) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-08
+- 🆕 [Specialist - S&P - Procurement Ops 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Stellar-STPI-Noida/Specialist---S-P---Procurement-Ops-4A_JR10039978) · 1401-G-India: Stellar, STPI, Noida · since 2026-12-08
 - 🆕 [Consultant - Data and Analytics Advisory 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Consultant---Data-and-Analytics-Advisory-4A_JR10031544) · 1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore · since 2026-12-07
 - 🆕 [Analyst, Domain Analytics, F&A 5B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Analyst--Domain-Analytics--F-A-5B_JR10039636-1) · 1401-G-India: GF, 2-4 , 22B, STPI, Gurgaon · since 2026-12-07
 - 🆕 [Service Delivery Manager - HRO - Recruitment Operations 4D](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-Floor-1-to-12-Hafeezpet-Phoenix-Hyderabad/Service-Delivery-Manager---HRO---Recruitment-Operations-4D_JR10039645) · 1401-G-India: Floor 1 to 12, Hafeezpet Phoenix, Hyderabad · since 2026-12-07
@@ -1140,9 +1088,13 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Consultant, Enterprise Data Advisory 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Consultant--Enterprise-Data-Advisory-4A_JR10037877-1) · 1401-G-India: 14-45, Uppal, STPI, Hyderabad · since 2026-12-03
 - [Consultant, Enterprise Data Advisory 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-RMZ-One-Paramount-Porur-Chennai/Consultant--Enterprise-Data-Advisory-4A_JR10039119) · 1401-G-India: RMZ One Paramount, Porur, Chennai · since 2026-12-02
 
-### IBM (27)
+### IBM (33)
 
-- 🆕 🎓 [Consulting Associate Designer-User Experience Design-(Fresh Graduates) Entry Level BANGKOK, TH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140004&source=WEB_Search_NA) · since 2026-12-06
+- 🆕 [Consulting Package Consultant-SAP HANA EPM Professional AHMEDABAD, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141169&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 [Data & Analytics Data Scientist-Artificial Intelligence Professional Hyderabad, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141094&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 [Consulting Security Consultant-AI-Driven Threat Management Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141427&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 [Enterprise Operations PROCESS INNOVATION PROFESSIONAL-PROCURE TO PAY Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141443&source=WEB_Search_NA) · since 2026-12-09
+- 🆕 [Consulting Technical Consultant-Threat Detection Response & Intelligence Professional MUMBAI, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=141363&source=WEB_Search_NA) · since 2026-12-09
 - 🆕 [Consulting Package Consultant-SAP HANA SCM GTS Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=145757&source=WEB_Search_NA) · since 2026-12-08
 - 🆕 [Consulting Package Consultant-SAP HANA SCM IBP Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138536&source=WEB_Search_NA) · since 2026-12-08
 - 🆕 [Data & Analytics Data Engineer-Data Platforms Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=144307&source=WEB_Search_NA) · since 2026-12-08
@@ -1151,24 +1103,26 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Enterprise Operations PROCESS DELIVERY SPECIALIST-RISK & COMPLIANCE Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137452&source=WEB_Search_NA) · since 2026-12-06
 - 🆕 [Consulting Technical Consultant-Threat Detection Response & Intelligence Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138670&source=WEB_Search_NA) · since 2026-12-06
 - [Consulting Package Consultant-SAP HANA SCM GTS Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136167&source=WEB_Search_NA) · since 2026-12-03
-- [Consulting Technical Consultant-AI Integration Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=120066&source=WEB_Search_NA) · since 2026-12-03
+- [Consulting Package Consultant-SAP HANA SCM EWM Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136134&source=WEB_Search_NA) · since 2026-12-03
+- [Consulting Package Consultant-SAP HANA SCM PP Professional PUNE, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140832&source=WEB_Search_NA) · since 2026-12-02
 - [Enterprise Operations PROCESS INNOVATION PROFESSIONAL-PROCURE TO PAY Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=135713&source=WEB_Search_NA) · since 2026-12-01
 - [Consulting Package Consultant-SAP IS Utilities Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136239&source=WEB_Search_NA) · since 2026-12-01
 - [Consulting Package Consultant-SAP HANA Billing Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134753&source=WEB_Search_NA) · since 2026-12-01
 - [Enterprise Operations PROCESS DELIVERY SPECIALIST-PROCURE TO PAY Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=135724&source=WEB_Search_NA) · since 2026-12-01
+- [Consulting Technical Consultant-AI Integration Professional PUNE, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131462&source=WEB_Search_NA) · since 2026-11-30
 - [Consulting Package Consultant-Workday Benefits & Compensation Professional Multiple Cities](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136383&source=WEB_Search_NA) · since 2026-11-30
-- [Enterprise Operations PROCESS DELIVERY SPECIALIST-RECORD TO REPORT Professional GURGAON, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137364&source=WEB_Search_NA) · since 2026-11-30
+- [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130557&source=WEB_Search_NA) · since 2026-11-30
+- [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=134322&source=WEB_Search_NA) · since 2026-11-30
+- [Consulting Industry Consultant-Chemicals & Petroleum Ind Products Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130547&source=WEB_Search_NA) · since 2026-11-30
 - [Consulting Package Consultant-SAP BTP Professional Hyderabad, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131486&source=WEB_Search_NA) · since 2026-11-30
+- [Consulting Business Transformation Consultant-Finance Transformation Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130526&source=WEB_Search_NA) · since 2026-11-30
 - [Data & Analytics Data Scientist-Artificial Intelligence Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130290&source=WEB_Search_NA) · since 2026-11-30
-- [Data & Analytics Data Engineer-Data Platforms-SnowFlake Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138148&source=WEB_Search_NA) · since 2026-11-30
-- [Consulting Package Consultant-SAP BTP Professional Hyderabad, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133295&source=WEB_Search_NA) · since 2026-11-29
 - [Consulting Industry Consultant-Consulting Services Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133291&source=WEB_Search_NA) · since 2026-11-29
+- [Enterprise Operations PROCESS DELIVERY SPECIALIST-RECORD TO REPORT Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137467&source=WEB_Search_NA) · since 2026-11-29
 - [Data & Analytics Data Engineer-Data Platforms-Databricks Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=138117&source=WEB_Search_NA) · since 2026-11-29
-- [Data & Analytics Data Engineer-Data Modeling Professional Hyderabad, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133208&source=WEB_Search_NA) · since 2026-11-29
 - [Consulting Package Consultant-SAP HANA SCM EWM Professional Kolkata, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=136337&source=WEB_Search_NA) · since 2026-11-29
 - [Data & Analytics Data Engineer-Data Platforms-SnowFlake Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=140470&source=WEB_Search_NA) · since 2026-11-29
-- [Consulting Industry Consultant-Consulting Services Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133298&source=WEB_Search_NA) · since 2026-11-29
-- [Consulting Technical Consultant-AI Integration Professional Bangalore, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132337&source=WEB_Search_NA) · since 2026-11-29
+- [Data & Analytics Data Warehouse Engineer Professional QUEZON CITY, PH](https://careers.ibm.com/en_US/careers/JobDetail?jobId=133581&source=WEB_Search_NA) · since 2026-11-29
 
 ### Kantar (1)
 
@@ -1182,7 +1136,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Consulting/Non-Consulting](https://kearney.recsolu.com/job_boards/1#collapse-513) · since 2026-11-29
 - [Kearney Manager, Digital Operations, Supply Chain Design & Optimization](https://kearney.recsolu.com/jobs/A76oF2GWzNWY5IpNh7pDZw?job_board_id=EPd41qlA4_03IncZMnWyRQ) · since 2026-11-29
 
-### KPMG India (134)
+### KPMG India (133)
 
 - 🆕 [Consultant - Pricing US](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30047456) · Gurgaon, Haryana, India · since 2026-12-08
 - 🆕 [SAP ABAP Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30048466) · Bangalore, Karnataka, India · since 2026-12-08
@@ -1262,7 +1216,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050356) · Bangalore, Karnataka, India · since 2026-11-29
 - [Red Team Consultant_MAST](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050362) · Bangalore, Karnataka, India · since 2026-11-29
 - [Vulnerability Management Consultant-Assistant Manager-MFT-KGS CH](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050381) · Bangalore, Karnataka, India · since 2026-11-29
-- [Consultant-DLP](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050715) · Bangalore, Karnataka, India · since 2026-11-29
 - [Consultant-DLP](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050716) · Bangalore, Karnataka, India · since 2026-11-29
 - [Associate Consultant-DLP](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050717) · Bangalore, Karnataka, India · since 2026-11-29
 - [Associate Consultant-DLP](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30050742) · Bangalore, Karnataka, India · since 2026-11-29
@@ -1319,24 +1272,24 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Servicenow Consultant](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052323) · Bangalore, Karnataka, India · since 2026-11-29
 - [Associate Consultant _ QA](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052324) · Bangalore, Karnataka, India · since 2026-11-29
 
-### NielsenIQ (13)
+### NielsenIQ (12)
 
 - 🆕 [Retail Business Development Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000165837196) · Chicago, IL, United States (Remote) · since 2026-12-08
 - 🆕 [Data Operations Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000165906979) · Chennai, TN, India · since 2026-12-08
-- 🆕 [Product Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000166020146) · Pune, MH, India · since 2026-12-08
 - 🆕 [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000165993617) · Boston, MA, United States (Remote) · since 2026-12-08
+- 🆕 [Product Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000166020146) · Pune, MH, India · since 2026-12-08
 - [Data Operations Analyst (Process Hub)](https://jobs.smartrecruiters.com/NielsenIQ/744000165300940) · Ciudad de México, DIF, Mexico (Remote) · since 2026-12-04
 - [Image Procurement Specialist](https://jobs.smartrecruiters.com/NielsenIQ/744000164558199) · Gurgaon, HR, India · since 2026-12-01
 - [Sales Manager – Media Data & Measurement Solutions (m/w/d) - remote](https://jobs.smartrecruiters.com/NielsenIQ/744000145954701) · Nuremberg, BY, Germany (Remote) · since 2026-11-29
 - [Sales Business Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000155738970) · Pune, MH, India · since 2026-11-29
 - [Business Development Manager – Media Data & AdTech (m/w/d) - remote](https://jobs.smartrecruiters.com/NielsenIQ/744000157416286) · Hamburg, HH, Germany (Remote) · since 2026-11-29
 - [Product Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000158799544) · Bogota, DC, Colombia (Remote) · since 2026-11-29
-- [EEMEA Ecommerce Product Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000161734344) · Mumbai, MH, India · since 2026-11-29
 - [Sales & Commission Data Governance Analyst](https://jobs.smartrecruiters.com/NielsenIQ/744000163148569) · Pune, MH, India · since 2026-11-29
 - [Global Marketing Science Leader](https://jobs.smartrecruiters.com/NielsenIQ/744000163437269) · Gurgaon, HR, India · since 2026-11-29
 
-### Oliver Wyman (7)
+### Oliver Wyman (8)
 
+- 🆕 [Specialist - Data Analytics & Insight](https://mmc.wd1.myworkdayjobs.com/MMC/job/Gurugram---DLF-Building/Specialist---Data-Analytics---Insight_R_372942-1) · 2 Locations · since 2026-12-09
 - 🆕 [Mercer Wise 401(k) Compliance and Operations Analyst](https://mmc.wd1.myworkdayjobs.com/MMC/job/Boston---High-St/Mercer-Wise-401-k--Operations_R_367577) · 3 Locations · since 2026-12-07
 - 🆕 [Specialist - Account Management (Reinsurance Operations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Mumbai---Hiranandani/Specialist---Account-Management--Reinsurance-Operations-_R_369272-1) · Mumbai - Hiranandani · since 2026-12-07
 - 🆕 [Administrator - Insurance Operations](https://mmc.wd1.myworkdayjobs.com/MMC/job/Mumbai---Hiranandani/Administrator---Insurance-Operations_R_373643) · Mumbai - Hiranandani · since 2026-12-07
@@ -1375,14 +1328,15 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Financial Modeling Consultant](https://jobs.zs.com/all/jobs/70203?lang=en-us) · since 2026-12-01
 - [Market Research Associate Consultant](https://jobs.zs.com/all/jobs/72083?lang=en-us) · since 2026-12-01
 
-## FMCG & Consumer Goods (39)
+## FMCG & Consumer Goods (36)
 
 ### boAt (1)
 
 - [Sales & Marketing](https://www.boat-lifestyle.com/pages/boat-careers) · since 2026-12-01
 
-### Coca-Cola (1)
+### Coca-Cola (2)
 
+- 🆕 [Warehouse Distributor Sales Manager, North](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US--REMOTE/Warehouse-Distributor-Sales-Manager--North_R-149988) · 6 Locations · since 2026-12-09
 - 🆕 [Manager, Customer Engagement Operations](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US---GA---Atlanta/Manager--Customer-Engagement-Operations_R-149797) · 2 Locations · since 2026-12-07
 
 ### Colgate-Palmolive (4)
@@ -1391,12 +1345,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Analytics](https://jobs.colgate.com/go/Analytics/8501700/) · since 2026-11-29
 - [Customer Service & Logistics](https://jobs.colgate.com/go/Customer-Service-&-Logistics/8505700/) · since 2026-11-29
 - [Sales & Marketing](https://jobs.colgate.com/go/Sales-&-Marketing/8517100/) · since 2026-11-29
-
-### Diageo India (3)
-
-- 🆕 [Assistant Manager – Data & Analytics, CARE](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Bangalore-India/Assistant-Manager---Data---Analytics--CARE_JR1130803-1) · Bangalore, India · since 2026-12-06
-- 🆕 [Logistics Operations Contract Manager (Weekend)](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Leven-Scotland/Logistics-Operations-Contract-Manager--Weekend-_JR1132573-1) · 2 Locations · since 2026-12-06
-- 🆕 [Junior Manager - Global Immigration Operations](https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Bangalore-India/Junior-Manager---Global-Immigration-Operations_JR1132876) · Bangalore, India · since 2026-12-06
 
 ### ITC Limited (1)
 
@@ -1438,18 +1386,14 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 ### Procter & Gamble (2)
 
 - 🆕 [Sales Manager (Chef de Secteur)](https://pg.wd5.myworkdayjobs.com/1000/job/PARIS-GO-ASNIERES-SUR-SEINE/Sales-Manager--Chef-de-Secteur-_R000162240) · 3 Locations · since 2026-12-08
-- 🆕 [Brand Manager](https://pg.wd5.myworkdayjobs.com/1000/job/STOCKHOLM-GENERAL-OFFICE/Brand-Manager_R000164137) · 2 Locations · since 2026-12-05
-
-### Samsung India (1)
-
-- 🆕 [Chief Manager, Branch Marketing](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/Gummidelli-Towers-Hyderabad-India/Chief-Manager--Branch-Marketing_R122517) · Gummidelli Towers, Hyderabad, India · since 2026-12-06
+- [Brand Manager](https://pg.wd5.myworkdayjobs.com/1000/job/STOCKHOLM-GENERAL-OFFICE/Brand-Manager_R000164137) · 2 Locations · since 2026-12-05
 
 ### Titan Company (2)
 
 - [Apply Now TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/apply?jobSeqNo=TVPTITINP101162ENIN) · since 2026-11-29
 - [TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/job/P-101162/TEAL-Business-Analyst-IT) · since 2026-11-29
 
-## Hospitality, Food Service & Travel (56)
+## Hospitality, Food Service & Travel (51)
 
 ### Accor (5)
 
@@ -1471,7 +1415,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Expedia Group (7)
 
-- 🆕 [Data Scientist III - Product Analytics: Payments, Orders & Reservations](https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1) · India - Gurgaon · since 2026-12-05
+- [Data Scientist III - Product Analytics: Payments, Orders & Reservations](https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Data-Scientist-III---Product-Analytics--Payments--Orders---Reservations_R-111402-1) · India - Gurgaon · since 2026-12-05
 - [Business Operations Specialist](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Operations-Specialist--InsurTech_R-109470-1) · 2 Locations · since 2026-12-02
 - [Consumer Insights Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Consumer-Insights-Manager_R-110580) · 2 Locations · since 2026-12-02
 - [Data Scientist III – Loyalty Analytics](https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-III---Loyalty-Analytics_R-111579-1) · India - Bangalore · since 2026-12-02
@@ -1479,28 +1423,26 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Strategic Initiative Manager](https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167) · 3 Locations · since 2026-11-29
 - [Marketing Operations Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Marketing-Operations-Manager_R-111549-1) · 3 Locations · since 2026-11-29
 
-### Hilton (2)
+### Hilton (3)
 
+- 🆕 [Property Operations Supervisor - Conrad Indianapolis](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234569) · Indianapolis, IN, United States · since 2026-12-09
 - [F&B Sales Manager](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/219158) · Mumbai, Maharashtra, India · since 2026-12-04
 - [Assistant Manager Food & Beverage Sales / Conrad Bengaluru](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/229221) · Bengaluru, Karnataka, India · since 2026-12-03
 
-### Hyatt (6)
+### Hyatt (3)
 
 - 🆕 [Sales Manager - Northstar](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4385560) · since 2026-12-07
 - 🆕 [F&B Marketing Manager - Grand Hyatt Jakarta](https://careers.hyatt.com/en-US/careers/jobdetails/10880/JAK001509?searchable=%5B%5D) · since 2026-12-07
 - 🆕 [Sales Executive- Coconut Cove](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4385554) · since 2026-12-07
-- 🆕 [Outside Sales Manager](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4380686) · since 2026-12-06
-- 🆕 [Sales Executive - Coconut Cove](https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4367264) · since 2026-12-06
-- 🆕 [Assistant Operations Manager - Front Office](https://careers.hyatt.com/en-US/careers/jobdetails/10780/HON006985?searchable=%5B%5D) · since 2026-12-05
 
-### Marriott International (27)
+### Marriott International (24)
 
+- 🆕 [Assistant Manager- Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26148677) · Bangalore, Karnataka, India · since 2026-12-08
+- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158209) · Sriperumbudur, Tamil Nadu, India · since 2026-12-08
 - 🆕 [Sales Manager - Delhi Based](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159844) · Rajasthan, India · since 2026-12-08
 - 🆕 [Assistant Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159877) · Mumbai, Maharashtra, India · since 2026-12-08
 - 🆕 [Regional Manager Sales Proactive (Mumbai Market )](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159910) · India · since 2026-12-08
 - 🆕 [Regional Assist. Manager Sales - Proactive (Mumbai Market)](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159914) · India · since 2026-12-08
-- 🆕 [Assistant Manager- Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26148677) · Bangalore, Karnataka, India · since 2026-12-08
-- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158209) · Sriperumbudur, Tamil Nadu, India · since 2026-12-08
 - 🆕 [Sales Manager - Proactive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159962) · Pune, Maharashtra, India · since 2026-12-08
 - 🆕 [AsstDir-Sales I](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160063) · Bhopal, Madhya Pradesh, India · since 2026-12-08
 - 🆕 [Sales Manager - Delhi Based](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159297) · Agra, Uttar Pradesh, India · since 2026-12-07
@@ -1512,16 +1454,13 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Food & Beverage Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159436) · New Delhi, Delhi, India · since 2026-12-07
 - 🆕 [Sales Coordinator](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159458) · Surat, Gujarat, India · since 2026-12-07
 - 🆕 [Catering Sales Executive - Courtyard by Marriott Vitthalapur](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159164) · Ahmedabad, Gujarat, India · since 2026-12-06
-- 🆕 [Sales Coordinator](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158997) · India · since 2026-12-05
-- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159004) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
-- 🆕 [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159008) · Mumbai, Maharashtra, India · since 2026-12-05
-- 🆕 [Mgr-Marketing Communications I](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159012) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
+- [Sales Coordinator](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158997) · India · since 2026-12-05
+- [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159004) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
+- [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159008) · Mumbai, Maharashtra, India · since 2026-12-05
+- [Mgr-Marketing Communications I](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159012) · Mahabaleshwar, Maharashtra, India · since 2026-12-05
 - [Sales Executive - Proactive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26139389) · Dehradun, Uttarakhand, India · since 2026-12-04
 - [F&B Sales Executive -Food & Beverage](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26144586) · Hyderabad, Telangana, India · since 2026-12-04
 - [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26146613) · India · since 2026-12-04
-- [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158582) · India · since 2026-12-04
-- [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158606) · Mumbai, Maharashtra, India · since 2026-12-04
-- [Assistant Manager - Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158683) · Agra, Uttar Pradesh, India · since 2026-12-04
 
 ### OYO (4)
 
@@ -1534,33 +1473,21 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - [Responsible Supply Chain](https://www.theleela.com/responsible-sourcing) · since 2026-11-29
 
-## Pharma & Healthcare (15)
+## Pharma & Healthcare (6)
 
-### Abbott (5)
+### Abbott (4)
 
 - 🆕 [Regulatory Affairs Operations Specialist – Vascular (on-site)](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Temecula/Regulatory-Affairs-Operations-Specialist---Vascular--on-site-_31164576-1) · 2 Locations · since 2026-12-08
 - 🆕 [Sales & Therapy Specialist Structural Interventions (m/w/d) - Raum Thüringen/Sachsen/Sachsen-Anhalt](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Germany--Erfurt/Sales---Therapy-Specialist-Structural-Interventions--m-w-d----Raum-Thringen-Sachsen-Sachsen-Anhalt_31169316) · 4 Locations · since 2026-12-08
 - 🆕 [Key Account Specialist](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Egypt---Remote/Key-Account-Specialist_31166887) · Egypt - Remote · since 2026-12-07
 - 🆕 [Key Account Manager - Lifecare - Trivandrum](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/INDIA---KERALA---THIRUVANANTHAPURAM/Key-Account-Manager---Lifecare---Trivandrum_31169154) · INDIA - KERALA - THIRUVANANTHAPURAM · since 2026-12-07
-- 🆕 [Clinical Sales Specialist, Electrophysiology – LAAO (Tallahassee/Panama City, FL)](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Florida---Tallahassee/Clinical-Sales-Specialist--Electrophysiology---LAAO--Tallahassee-Panama-City--FL-_31168867-1) · 2 Locations · since 2026-12-05
-
-### GE HealthCare (8)
-
-- 🆕 [Manager - Strategic Advisory Services](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Manager---Strategic-Advisory-Services_R4049933-1) · Remote · since 2026-12-05
-- 🆕 [Imaging Solutions Marketing Specialist](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Imaging-Solutions-Marketing-Specialist_R4049947-1) · Remote · since 2026-12-05
-- 🆕 [Sales Support Manager](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Sales-Support-Manager_R4050285) · Remote · since 2026-12-05
-- 🆕 [Product Sales Specialist - Peri-Op Anaesthesia (London)](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist---Peri-Op-Anaesthesia--London-_R4050315-1) · Remote · since 2026-12-05
-- 🆕 [Product Sales Specialist Diagnostic Cardiology - South London and South East](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist-Diagnostic-Cardiology---South-London-and-South-East_R4050569-1) · Remote · since 2026-12-05
-- 🆕 [Product Sales Specialist, Diagnostic Cardiology - IN, OH, KY](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Product-Sales-Specialist--Diagnostic-Cardiology---IN--OH--KY_R4050593-1) · 3 Locations · since 2026-12-05
-- [Global Markets Services FP&A - Digital Transformation Analyst](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Sao-Paulo/Global-Markets-Services-FP-A---Digital-Transformation-Analyst_R4050283) · 2 Locations · since 2026-12-03
-- [Ultrasound Sales Specialist - Women’s Health and General Imaging Ultrasound – North East Territory](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Ultrasound-Sales-Specialist---Women-s-Health-and-General-Imaging-Ultrasound---North-East-Territory_R4050324-1) · Remote · since 2026-12-03
 
 ### GSK (2)
 
 - 🆕 [Procurement Associate](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Procurement-Associate_450850) · Bengaluru Luxor North Tower · since 2026-12-07
 - 🆕 [Category Manager, Glass](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Warsaw/Category-Manager--Glass_451874-1) · 2 Locations · since 2026-12-07
 
-## Retail, Fashion & E-commerce (139)
+## Retail, Fashion & E-commerce (138)
 
 ### Adidas (5)
 
@@ -1592,8 +1519,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Digital Marketing Associate, Optimus](https://www.amazon.jobs/en/jobs/10622554/digital-marketing-associate-optimus) · Chennai, Tamil Nadu, IND · since 2026-12-08
 - 🆕 [Digital Marketing Associate, Optimus](https://www.amazon.jobs/en/jobs/10622556/digital-marketing-associate-optimus) · Chennai, Tamil Nadu, IND · since 2026-12-08
 - 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10622931/associate-ml-data-operations-go-ai-operations) · Mumbai, Maharashtra, IND · since 2026-12-08
-- 🆕 [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10623095/transportation-representative-av) · Telangana, IND · since 2026-12-08
 - 🆕 [SalesOps Program Manager, Center of Excellence, MEATR 3P](https://www.amazon.jobs/en/jobs/10622983/salesops-program-manager-center-of-excellence-meatr-3p) · Bengaluru, Karnataka, IND · since 2026-12-08
+- 🆕 [Transportation Representative, AV](https://www.amazon.jobs/en/jobs/10623095/transportation-representative-av) · Telangana, IND · since 2026-12-08
 - 🆕 [Transportation Representative, ORSA](https://www.amazon.jobs/en/jobs/10604073/transportation-representative-orsa) · Bengaluru, Karnataka, IND · since 2026-12-07
 - 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10616229/associate-ml-data-operations-go-ai-operations) · Visakhapatnam, Andhra Pradesh, IND · since 2026-12-07
 - 🆕 [Associate, ML Data Operations, GO-AI Operations](https://www.amazon.jobs/en/jobs/10616230/associate-ml-data-operations-go-ai-operations) · Hyderabad, Telangana, IND · since 2026-12-07
@@ -1689,21 +1616,22 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Search for eCommerce jobs](https://jobs.ikea.com/EN/59677) · since 2026-11-29
 - [Search for Marketing & Communication jobs](https://jobs.ikea.com/EN/59689) · since 2026-11-29
 
-### Levi Strauss (15)
+### Levi Strauss (16)
 
-- 🆕 [Sales Stylist 15h Portal de l'Angel](https://levistraussandco.wd5.myworkdayjobs.com/External/job/BARCELONA-ESP-LS-BARCELONA-PORTAL-DE-LANGEL/Sales-Stylist-15h-Portal-de-l-Angel_R-0161047) · since 2026-12-08
-- 🆕 [Sales Stylist (m/w/d) auf geringfügiger Basis](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Mittelstrasse-Duesseldorf-40213-Germany/Sales-Stylist--m-w-d--auf-geringfgiger-Basis_R-0161029) · since 2026-12-08
+- 🆕 [Seasonal Store Sales Associate, Levi's®, Tsawwassen Mills, Tsawwassen, BC](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tsawwassen-Mills-Mall-Tsawwassen-BC-CAN/Seasonal-Store-Sales-Associate--Levi-s---Tsawwassen-Mills--Tsawwassen--BC_R-0161044) · since 2026-12-09
+- 🆕 [Seasonal Store Sales Associate](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Sherway-Gardens-Toronto-ON-CAN/Seasonal-Store-Sales-Associate_R-0161048) · since 2026-12-09
 - 🆕 [Sales Associate, Levis® Outlet Store Tilton, NH](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tanger-Outlets-Tilton-Tilton-NH-USA/Sales-Associate--Levis--Outlet-Store-Tilton--NH_R-0133619) · since 2026-12-08
+- 🆕 [Sales Stylist (m/w/d) auf geringfügiger Basis](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Mittelstrasse-Duesseldorf-40213-Germany/Sales-Stylist--m-w-d--auf-geringfgiger-Basis_R-0161029) · since 2026-12-08
+- 🆕 [Sales Stylist 15h Portal de l'Angel](https://levistraussandco.wd5.myworkdayjobs.com/External/job/BARCELONA-ESP-LS-BARCELONA-PORTAL-DE-LANGEL/Sales-Stylist-15h-Portal-de-l-Angel_R-0161047) · since 2026-12-08
 - 🆕 [Visual Merchandiser/Sales Stylist 40H](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-Budapest-Mammut-Budapest-Hungary/Visual-Merchandiser-Sales-Stylist-40H_R-0161002) · since 2026-12-07
 - 🆕 [Sales stylist Levis 30H](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-STERBOHOLY-PRAHA-FASHION-ARENA-Praha-Sterboholy-Czechia/Sales-stylist-Levis-30H_R-0161006) · since 2026-12-07
-- 🆕 [Seasonal Store Sales Associate, Levi's®, Tsawwassen Mills, Tsawwassen, BC](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tsawwassen-Mills-Mall-Tsawwassen-BC-CAN/Seasonal-Store-Sales-Associate--Levi-s---Tsawwassen-Mills--Tsawwassen--BC_R-0155486) · since 2026-12-05
-- 🆕 [Sales Stylist- contratto a chiamata -Levi's Vicolungo Outlet](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-VICOLUNGO-THE-STYLE-OUTLET-Vicolungo-Italy/Sales-Stylist--contratto-a-chiamata--Levi-s-Vicolungo-Outlet_R-0160949) · since 2026-12-05
-- 🆕 [Verkäufer / Sales Stylist (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Chiemsee-Bavaria-Germany-Bernau-Outlet/Verkufer---Sales-Stylist--m-w-d-_R-0160950) · since 2026-12-05
-- 🆕 [Part-time Sales Associate, Levi's Outlet Store Lake BUenavista, Orlando -Florida](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lake-Buena-Vista-Outlet-Orlando-FL-USA/Part-time-Sales-Associate--Levi-s-Outlet-Store-Lake-BUenavista--Orlando--Florida_R-0160963) · since 2026-12-05
-- 🆕 [Sales Stylist, Levi’s® Retail, Outlet Marketplace, Orlando, FL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Orlando-FL-USA/Sales-Stylist--Levi-s--Retail--Outlet-Marketplace--Orlando--FL_R-0160972) · since 2026-12-05
-- 🆕 [VACANTE SALES STILYST 30H ( LS ECI CASTELLANA)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-CASTELLANA-Madrid-Spain/VACANTE-SALES-STILYST-30H---LS-ECI-CASTELLANA-_R-0160973) · since 2026-12-05
-- 🆕 [Seasonal Sales Assistant](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-CARDIFF-GRAND-ARCADE-Cardiff-United-Kingdom/Seasonal-Sales-Assistant_R-0160981) · since 2026-12-05
-- [PT Sales Supervisor, Clarksburg, MD](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Clarksburg-Premium-Outlets-Clarksburg-MD-USA/PT-Sales-Supervisor--Clarksburg--MD_R-0160852) · since 2026-12-03
+- [Seasonal Store Sales Associate, Levi's®, Tsawwassen Mills, Tsawwassen, BC](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tsawwassen-Mills-Mall-Tsawwassen-BC-CAN/Seasonal-Store-Sales-Associate--Levi-s---Tsawwassen-Mills--Tsawwassen--BC_R-0155486) · since 2026-12-05
+- [Sales Stylist- contratto a chiamata -Levi's Vicolungo Outlet](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-VICOLUNGO-THE-STYLE-OUTLET-Vicolungo-Italy/Sales-Stylist--contratto-a-chiamata--Levi-s-Vicolungo-Outlet_R-0160949) · since 2026-12-05
+- [Verkäufer / Sales Stylist (m/w/d)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Chiemsee-Bavaria-Germany-Bernau-Outlet/Verkufer---Sales-Stylist--m-w-d-_R-0160950) · since 2026-12-05
+- [Part-time Sales Associate, Levi's Outlet Store Lake BUenavista, Orlando -Florida](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Lake-Buena-Vista-Outlet-Orlando-FL-USA/Part-time-Sales-Associate--Levi-s-Outlet-Store-Lake-BUenavista--Orlando--Florida_R-0160963) · since 2026-12-05
+- [Sales Stylist, Levi’s® Retail, Outlet Marketplace, Orlando, FL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Orlando-FL-USA/Sales-Stylist--Levi-s--Retail--Outlet-Marketplace--Orlando--FL_R-0160972) · since 2026-12-05
+- [VACANTE SALES STILYST 30H ( LS ECI CASTELLANA)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-CASTELLANA-Madrid-Spain/VACANTE-SALES-STILYST-30H---LS-ECI-CASTELLANA-_R-0160973) · since 2026-12-05
+- [Seasonal Sales Assistant](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-CARDIFF-GRAND-ARCADE-Cardiff-United-Kingdom/Seasonal-Sales-Assistant_R-0160981) · since 2026-12-05
 - [Beyond Yoga Part Time Sales Stylist](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Los-Angeles-CA-USA-BY-L704/Beyond-Yoga-Part-Time-Sales-Stylist_R-0155834) · since 2026-11-29
 - [Sales Associate, Levi's®, St. Louis Premium Outlets, Chesterfield, MO](https://levistraussandco.wd5.myworkdayjobs.com/External/job/St-Louis-Premium-Outlets-Chesterfield-MO-USA/Sales-Associate--Levi-s---St-Louis-Premium-Outlets--Chesterfield--MO_R-0160359-1) · since 2026-11-29
 
@@ -1722,16 +1650,11 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [AM/M - Risk Analytics - User Lending Financial Services Bangalore, Karnataka](https://www.meesho.io/jobs/amm---risk-analytics---user-lending?id=1969c4c1-fbcc-455a-850b-092d1d83eb2b) · since 2026-11-29
 - [Assistant Program Manager - Growth (Kirana Club) Kirana Club Bangalore, Karnataka](https://www.meesho.io/jobs/assistant-program-manager---growth-kirana-club?id=081a3505-e60b-46ed-bbf8-a6a0be5a933e) · since 2026-11-29
 
-### Puma (2)
-
-- 🆕 [Somerville, United States of America Apprentice Marketing Production Marketing](https://about.puma.com/en/jobs/apprentice-marketing-production-r44735) · since 2026-12-06
-- 🆕 [Cremorne VIC, Australia Golf - Junior Planner Sales / Wholesale](https://about.puma.com/en/jobs/golf-junior-planner-r44648) · since 2026-12-06
-
 ### Walmart (1)
 
 - [Supply Chain & Transportation](https://careers.walmart.com/content/careers/us/en/home/careers-areas/supply-chain-and-transportation) · since 2026-11-29
 
-## Technology & Internet (161)
+## Technology & Internet (145)
 
 ### Adobe (5)
 
@@ -1748,7 +1671,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Business Analyst - Sales](https://jobs.apple.com/en-in/details/200696735-0321/business-analyst-sales?team=OPMFG) · since 2026-12-06
 - [Security Operations (SecOps) Engineer](https://jobs.apple.com/en-in/details/200696589-0321/security-operations-secops-engineer?team=SFTWR) · since 2026-12-02
 
-### Atlassian (48)
+### Atlassian (47)
 
 - 🆕 🎓 [AI Product Marketing Manager- MBA, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/26004) · since 2026-12-06
 - 🆕 [Sales Development Representative, Strategic/Enterprise](https://www.atlassian.com/company/careers/details/25560) · since 2026-12-06
@@ -1756,7 +1679,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Regional Sales Development Manager, EMEA](https://www.atlassian.com/company/careers/details/29716) · since 2026-12-01
 - [Sales Development Manager - West & Central](https://www.atlassian.com/company/careers/details/30145) · since 2026-12-01
 - [Regional Sales Development Leader - West & Central](https://www.atlassian.com/company/careers/details/30111) · since 2026-12-01
-- [Manager, Deal Operations (EMEA)](https://www.atlassian.com/company/careers/details/27693) · since 2026-12-01
 - [Regional Sales Development Manager, UKI](https://www.atlassian.com/company/careers/details/29717) · since 2026-12-01
 - [Sales Development Manager - Canada & LATAM](https://www.atlassian.com/company/careers/details/30144) · since 2026-12-01
 - [Sales Development Representative, Public Sector](https://www.atlassian.com/company/careers/details/25673) · since 2026-12-01
@@ -1809,26 +1731,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Account Executive - Strategic](https://jobs.smartrecruiters.com/Freshworks/744000162310390) · Chicago, IL, United States (Remote) · since 2026-11-29
 - [Account Executive - Strategic](https://jobs.smartrecruiters.com/Freshworks/744000162312179) · Boston, MA, United States (Remote) · since 2026-11-29
 
-### InMobi (9)
-
-- [Product Manager](https://www.inmobi.com/company/openings/full-time-employee/jobid/8349134) · since 2026-12-02
-- [Product Manager - Platform Engineering](https://www.inmobi.com/company/openings/full-time-employee/jobid/8420110) · since 2026-12-01
-- [Sales Manager - Johannesburg, South Africa](https://www.inmobi.com/company/openings/direct-consultant/jobid/8138590) · since 2026-11-29
-- [Sales Manager - Client Partnership - Johannesburg, South Africa](https://www.inmobi.com/company/openings/direct-consultant/jobid/7956375) · since 2026-11-29
-- [Assistant Sales Manager - Digital Ads](https://www.inmobi.com/company/openings/full-time-employee/jobid/8023176) · since 2026-11-29
-- [Account Manager - Performance Marketing - Search Ads](https://www.inmobi.com/company/openings/full-time-employee/jobid/8169105) · since 2026-11-29
-- [Consultant- Global Business Operations](https://www.inmobi.com/company/openings/full-time-employee/jobid/8377592) · since 2026-11-29
-- [Marketing Events & Operations Coordinator](https://www.inmobi.com/company/openings/full-time-employee/jobid/8168898) · since 2026-11-29
-- [Manager, Ad Operations](https://www.inmobi.com/company/openings/full-time-employee/jobid/8222901) · since 2026-11-29
-
 ### Meta (2)
 
 - 🆕 [Supply Chain Capacity Engineer Menlo Park, CA ⋅ Fremont, CA ⋅ Remote, US AI Infrastructure Data Center Operations](https://www.metacareers.com/profile/job_details/2412478939225801) · since 2026-12-06
 - [Critical Facility Engineer Henrico, VA ⋅ Mesa, AZ ⋅ Kansas City, MO ⋅ Temple, TX ⋅ Rayville, LA ⋅ +22 more Data Center Data Center Operations](https://www.metacareers.com/profile/job_details/1690022942358388) · since 2026-11-29
-
-### Ola Electric (1)
-
-- [Ola Electric opens sales, service network to dealers across India](https://timesofindia.indiatimes.com/city/bengaluru/ola-electric-opens-sales-service-network-to-dealers-across-india/articleshow/133010859.cms) · since 2026-11-29
 
 ### Paytm (11)
 
@@ -1903,12 +1809,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Manager, Category Management - Health Insurance](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006924) · Bengaluru, Karnataka, India · since 2026-11-29
 - [Technical Consultant](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000006974) · Bengaluru, Karnataka, India · since 2026-11-29
 
-### PhysicsWallah (3)
-
-- [Data Science & Analytics](https://www.pw.live/pwskills/data-science-and-analytics/batches) · since 2026-12-01
-- [Digital Marketing With AI](https://www.pw.live/pwskills/digital-marketing-with-ai/batches) · since 2026-12-01
-- [MBA](https://www.pw.live/mba/exams) · since 2026-12-01
-
 ### Razorpay (1)
 
 - 🆕 [Associate, Performance Marketing](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005) · Bengaluru · since 2026-12-07
@@ -1918,11 +1818,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Marketing](https://careers.servicenow.com/teams/marketing/) · since 2026-11-29
 - [Sales](https://careers.servicenow.com/teams/sales/) · since 2026-11-29
 
-### Sprinklr (3)
+### Sprinklr (2)
 
 - [Managed Services Consultant - CCaaS](https://sprinklr.wd1.myworkdayjobs.com/careers/job/United-Kingdom---London/Managed-Services-Consultant---CCaaS_113276-JOB) · 2 Locations · since 2026-12-03
 - [Strategic Account Executive](https://sprinklr.wd1.myworkdayjobs.com/careers/job/United-States---Pennsylvania---Remote/Strategic-Account-Executive_113622-JOB) · 3 Locations · since 2026-12-03
-- [Managed Services Consultant - Specialist](https://sprinklr.wd1.myworkdayjobs.com/careers/job/India---Haryana---Gurgaon/Managed-Services-Consultant---Specialist_113579-JOB) · 2 Locations · since 2026-11-29
 
 ### Uber (7)
 
@@ -1933,10 +1832,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Program Leader, Tech Transformation (Mobility & Delivery + New Bets) - Field Operations](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/302398) · Hyderabad, Telangana, India · since 2026-11-29
 - [Operations & Logistics Manager](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/304329) · Bengaluru, Karnataka, India · since 2026-11-29
 - [Sales Manager, U4B Enterprise (Sales Plan)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/304381) · Bengaluru, Karnataka, India · since 2026-11-29
-
-### upGrad (1)
-
-- [Microsoft inks strategic partnerships to make India’s core sectors AI-first Jan 8, 2025](https://news.microsoft.com/en-in/microsoft-inks-strategic-partnerships-to-make-indias-core-sectors-ai-first/) · since 2026-11-29
 
 ### Urban Company (6)
 
