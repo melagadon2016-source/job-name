@@ -1,18 +1,20 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-12-12 · **1194 jobs** at 98 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
+Updated 2026-12-12 · **1199 jobs** at 99 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
-## 🆕 New in the last 3 days (618)
+## 🆕 New in the last 3 days (622)
 
-- 🆕 **Visa** — [Implementation Consultant](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Miami-FL/Implementation-Consultant_REF091470W) · 2 Locations · since 2026-12-12
 - 🆕 **Visa** — [Product Manager, Digital & AI Experiences](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Product-Manager-Issuer-Digital-Products_REF088764W) · 2 Locations · since 2026-12-12
+- 🆕 **Visa** — [Implementation Consultant](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Miami-FL/Implementation-Consultant_REF091470W) · 2 Locations · since 2026-12-12
 - 🆕 **PwC India** — [The relationship dividend: Rewiring India’s insurance growth engine](https://www.pwc.in/research-and-insights-hub/the-relationship-dividend-rewiring-indias-insurance-growth-engine.html) · since 2026-12-12
 - 🆕 **Moody's** — [Sales Development Rep](https://careers.moodys.com/en/job/new-york/sales-development-rep/49841/104132356368) · since 2026-12-12
 - 🆕 **Moody's** — [Assc Dir-Content Marketing: Banking & Private Markets](https://careers.moodys.com/en/job/new-york/assc-dir-content-marketing-banking-and-private-markets/49841/104479656896) · since 2026-12-12
 - 🆕 **Moody's** — [Asst Dir-Marketing: Campaign Strategy](https://careers.moodys.com/en/job/new-york/asst-dir-marketing-campaign-strategy/49841/104479656864) · since 2026-12-12
 - 🆕 **Marriott International** — [Dir-Sales & Marketing](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161870) · India · since 2026-12-12
+- 🆕 **Marriott International** — [Marketing Communications Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161931) · Chennai, Tamil Nadu, India · since 2026-12-12
+- 🆕 **Marriott International** — [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161934) · Chennai, Tamil Nadu, India · since 2026-12-12
 - 🆕 **Kotak Mahindra Bank** — [Operations - Client Servicing](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/277096) · Mumbai, Maharashtra, India · since 2026-12-12
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Surat](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280122) · Surat, Gujarat, India · since 2026-12-12
 - 🆕 **Kotak Mahindra Bank** — [Relationship Officer-811_Digital Banking Kotak 811-Sales_Nagpur](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280123) · Nagpur, Maharashtra, India · since 2026-12-12
@@ -66,9 +68,9 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **IBM** — [Consulting Application Consultant-EAI Professional Chicago, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=143669&source=WEB_Search_NA) · since 2026-12-12
 - 🆕 **IBM** — [Software Engineering Infrastructure Specialist-Cloud Application Operations Professional CHENNAI, IN](https://careers.ibm.com/en_US/careers/JobDetail?jobId=143085&source=WEB_Search_NA) · since 2026-12-12
 - 🆕 **IBM** — [Software Engineering Package Specialist-Salesforce Functional Operations Professional No City, US](https://careers.ibm.com/en_US/careers/JobDetail?jobId=143635&source=WEB_Search_NA) · since 2026-12-12
+- 🆕 **Hyatt** — [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006462?searchable=%5B%5D) · since 2026-12-12
 - 🆕 **Hyatt** — [Sales Coordinator](https://careers.hyatt.com/en-US/careers/jobdetails/10780/STL002683?searchable=%5B%5D) · since 2026-12-12
 - 🆕 **Hyatt** — [Marketing Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10880/GUR002805?searchable=%5B%5D) · since 2026-12-12
-- 🆕 **Hyatt** — [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006462?searchable=%5B%5D) · since 2026-12-12
 - 🆕 **Hero MotoCorp** — [Category Engineer-CRVT Lab](https://jobs.heromotocorp.com/job/Gurgaon-Category-Engineer-CRVT-Lab-HR-122001/1371540566/) · since 2026-12-12
 - 🆕 **Hero MotoCorp** — [Category Engineer- Mechanical Proprietary](https://jobs.heromotocorp.com/job/Gurgaon-Category-Engineer-Mechanical-Proprietary-HR-122001/1371540766/) · since 2026-12-12
 - 🆕 **Hero MotoCorp** — [Category Engineer - Lab (SCQ - P)](https://jobs.heromotocorp.com/job/Dharuhera-Category-Engineer-Lab-%28SCQ-P%29-HR-122100/1371544766/) · since 2026-12-12
@@ -97,6 +99,8 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Gartner** — [Business Development Executive, GBS/HR LE](https://jobs.gartner.com/jobs/job/112740-business-development-executive-gbs-hr-le/) · since 2026-12-12
 - 🆕 **Gartner** — [Enterprise Sales Executive, C-Level Communities Conferences](https://jobs.gartner.com/jobs/job/116702-enterprise-sales-executive-c-level-communities-conferences/) · since 2026-12-12
 - 🆕 **Gartner** — [HT Business Development Barcelona & London](https://jobs.gartner.com/jobs/job/108221-ht-business-development-barcelona-london/) · since 2026-12-12
+- 🆕 **Dentsu** — [Product, Business Analyst](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/USA-Remote-Arkansas/Product--Business-Analyst_R1111300) · USA-Remote-Arkansas · since 2026-12-12
+- 🆕 **Dentsu** — [Commercial Finance Analyst](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Bangalore/Commercial-Finance-Analyst_R1138698) · Bangalore · since 2026-12-12
 - 🆕 **Cargill** — [Area Sales Manager - Bakery Gurgaon, India / Kolkata, India](https://careers.cargill.com/en/job/gurgaon/area-sales-manager-bakery/23251/104481287504) · since 2026-12-12
 - 🆕 **Agoda** — [Manager, Commercial Strategy and Operations (Bangkok-based) Strategic Partnerships Bangkok, Thailand](https://careersatagoda.com/job/8472754-manager-commercial-strategy-and-operations-bangkok-based/) · since 2026-12-12
 - 🆕 **Agoda** — [Strategic Account Manager Supply Market Operations Seoul, South Korea](https://careersatagoda.com/job/7981356-strategic-account-manager/) · since 2026-12-12
@@ -291,7 +295,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **ZS Associates** — [Market Research Associate Consultant](https://jobs.zs.com/all/jobs/63318?lang=en-us) · since 2026-12-10
 - 🆕 **ZS Associates** — [Decision Analytics Associate Consultant](https://jobs.zs.com/all/jobs/92205?lang=en-us) · since 2026-12-10
 - 🆕 **Visa** — [Featurespace Implementation Consulting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Featurespace-Implementation-Consulting_REF091218W) · 2 Locations · since 2026-12-10
-- 🆕 **Shell** — [Supply Planning Optimization Mgr](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Bangalore---Retail-Office/Supply-Planning-Optimization-Mgr_R212276-1) · 2 Locations · since 2026-12-10
+- 🆕 **Shell** — [Supply Planning Optimization Mgr](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Bangalore---Retail-Office/Supply-Planning-Optimization-Mgr_R212276-1) · Bangalore - Retail Office · since 2026-12-10
 - 🆕 **S&P Global** — [Product Operations Specialist](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Product-Operations-Specialist_329874-2) · Gurugram, Haryana · since 2026-12-10
 - 🆕 **PhonePe** — [Telecalling Site Manager - Sales - Pune](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008419) · Pune, Maharashtra, India · since 2026-12-10
 - 🆕 **PhonePe** — [Business Analyst (1 to 3 Years) - Merchant](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008442) · Bengaluru, Karnataka, India · since 2026-12-10
@@ -655,7 +659,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🎓 **L'Oréal** — [L'Oréal SeedZ Management Trainee Programme](https://careers.loreal.com/en/loreal-seedz-management-trainee-programme) · since 2026-11-29
 - 🎓 **Deutsche Bank** — [Graduate Programme](https://careers.db.com/students-graduates/graduate-programme) · since 2026-11-29
 
-## 🔎 Check these yourself (61)
+## 🔎 Check these yourself (59)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
@@ -675,7 +679,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Cleartrip** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.cleartrip.com/careers) · [Google](https://www.google.com/search?q=Cleartrip+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cleartrip&location=India)
 - **Cummins** (Auto, Manufacturing, Energy & Conglomerates) — _blocks automated visitors_ — [Careers page](https://careers.cummins.com/) · [Google](https://www.google.com/search?q=Cummins+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cummins&location=India)
 - **Deloitte India** — [Google](https://www.google.com/search?q=Deloitte+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Deloitte+India&location=India)
-- **Dentsu** (Media & Advertising) — _too many requests_ — [Careers page](https://www.dentsu.com/careers) · [Google](https://www.google.com/search?q=Dentsu+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dentsu&location=India)
 - **Devyani International (KFC, Pizza Hut)** (Hospitality, Food Service & Travel) — _careers page not found_ — [Careers page](https://www.dil-rjcorp.com/careers) · [Google](https://www.google.com/search?q=Devyani+International+%28KFC%2C+Pizza+Hut%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Devyani+International+%28KFC%2C+Pizza+Hut%29&location=India)
 - **Diageo India** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.diageo.com/en/careers) · [Google](https://www.google.com/search?q=Diageo+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Diageo+India&location=India)
 - **Dream Sports (Dream11)** (Technology & Internet) — _careers page not found_ — [Careers page](https://www.dreamsports.group/careers/) · [Google](https://www.google.com/search?q=Dream+Sports+%28Dream11%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dream+Sports+%28Dream11%29&location=India)
@@ -710,7 +713,6 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **RTX (Collins, Pratt & Whitney)** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://careers.rtx.com/global/en/search-results) · [Google](https://www.google.com/search?q=RTX+%28Collins%2C+Pratt+%26+Whitney%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=RTX+%28Collins%2C+Pratt+%26+Whitney%29&location=India)
 - **Safran** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://www.safran-group.com/jobs) · [Google](https://www.google.com/search?q=Safran+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Safran&location=India)
 - **Samsung India** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.samsung.com/in/aboutsamsung/careers/) · [Google](https://www.google.com/search?q=Samsung+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Samsung+India&location=India)
-- **Shell** (Auto, Manufacturing, Energy & Conglomerates) — _too many requests_ — [Careers page](https://www.shell.com/careers) · [Google](https://www.google.com/search?q=Shell+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Shell&location=India)
 - **Sodexo** — [Google](https://www.google.com/search?q=Sodexo+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Sodexo&location=India)
 - **SpiceJet** (Aviation & Aerospace) — _couldn't open the site_ — [Careers page](https://www.spicejet.com/careers) · [Google](https://www.google.com/search?q=SpiceJet+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=SpiceJet&location=India)
 - **Tata Consumer Products** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.tataconsumer.com/careers) · [Google](https://www.google.com/search?q=Tata+Consumer+Products+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Tata+Consumer+Products&location=India)
@@ -721,7 +723,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Vedanta** (Auto, Manufacturing, Energy & Conglomerates) — _careers page not found_ — [Careers page](https://www.vedantalimited.com/eng/careers.php) · [Google](https://www.google.com/search?q=Vedanta+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Vedanta&location=India)
 - **Zoho** (Technology & Internet) — _job list not found_ — [Careers page](https://www.zoho.com/careers.html) · [Google](https://www.google.com/search?q=Zoho+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Zoho&location=India)
 
-## Auto, Manufacturing, Energy & Conglomerates (56)
+## Auto, Manufacturing, Energy & Conglomerates (57)
 
 ### Aditya Birla Group (5)
 
@@ -795,9 +797,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - [Consulting](https://www.se.com/ww/en/work/services/sustainability-business/sustainability-consulting/) · since 2026-11-29
 
-### Shell (1)
+### Shell (2)
 
-- 🆕 [Supply Planning Optimization Mgr](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Bangalore---Retail-Office/Supply-Planning-Optimization-Mgr_R212276-1) · 2 Locations · since 2026-12-10
+- 🆕 [Supply Planning Optimization Mgr](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Bangalore---Retail-Office/Supply-Planning-Optimization-Mgr_R212276-1) · Bangalore - Retail Office · since 2026-12-10
+- [Supply Chain Strategy and Optimization](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Bangalore---Retail-Office/Supply-Chain-Strategy-and-Optimization_R213234) · Bangalore - Retail Office · since 2026-11-30
 
 ### Tata Group (2)
 
@@ -1334,8 +1337,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Visa (3)
 
-- 🆕 [Implementation Consultant](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Miami-FL/Implementation-Consultant_REF091470W) · 2 Locations · since 2026-12-12
 - 🆕 [Product Manager, Digital & AI Experiences](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Product-Manager-Issuer-Digital-Products_REF088764W) · 2 Locations · since 2026-12-12
+- 🆕 [Implementation Consultant](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Miami-FL/Implementation-Consultant_REF091470W) · 2 Locations · since 2026-12-12
 - 🆕 [Featurespace Implementation Consulting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Atlanta-GA/Featurespace-Implementation-Consulting_REF091218W) · 2 Locations · since 2026-12-10
 
 ## Consulting & Professional Services (246)
@@ -1695,7 +1698,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Apply Now TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/apply?jobSeqNo=TVPTITINP101162ENIN) · since 2026-11-29
 - [TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/job/P-101162/TEAL-Business-Analyst-IT) · Hosur, Tamil Nadu, India · since 2026-11-29
 
-## Hospitality, Food Service & Travel (61)
+## Hospitality, Food Service & Travel (63)
 
 ### Accor (5)
 
@@ -1742,17 +1745,19 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 ### Hyatt (8)
 
 - 🆕 🎓 [Operations Trainee - Finance](https://careers.hyatt.com/en-US/careers/jobdetails/10880/DUB007019?searchable=%5B%5D) · since 2026-12-11
+- 🆕 [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006462?searchable=%5B%5D) · since 2026-12-12
 - 🆕 [Sales Coordinator](https://careers.hyatt.com/en-US/careers/jobdetails/10780/STL002683?searchable=%5B%5D) · since 2026-12-12
 - 🆕 [Marketing Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10880/GUR002805?searchable=%5B%5D) · since 2026-12-12
-- 🆕 [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006462?searchable=%5B%5D) · since 2026-12-12
 - 🆕 [Assistant Manager - Events (Sales)](https://careers.hyatt.com/en-US/careers/jobdetails/10880/DUB006799?searchable=%5B%5D) · since 2026-12-11
 - 🆕 [Sales & Marketing Coordinator](https://careers.hyatt.com/en-US/careers/jobdetails/10880/AMS002015?searchable=%5B%5D) · since 2026-12-11
 - 🆕 [Sales Manager - Pro Active](https://careers.hyatt.com/en-US/careers/jobdetails/10880/JAI001049?searchable=%5B%5D) · since 2026-12-11
 - 🆕 [Sales Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10880/HYD002196?searchable=%5B%5D) · since 2026-12-10
 
-### Marriott International (21)
+### Marriott International (23)
 
 - 🆕 [Dir-Sales & Marketing](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161870) · India · since 2026-12-12
+- 🆕 [Marketing Communications Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161931) · Chennai, Tamil Nadu, India · since 2026-12-12
+- 🆕 [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161934) · Chennai, Tamil Nadu, India · since 2026-12-12
 - 🆕 [B&F Operations Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26149140) · India · since 2026-12-11
 - 🆕 [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161426) · Karnataka, India · since 2026-12-11
 - 🆕 [Executive-Sales](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161433) · Coimbatore, Tamil Nadu, India · since 2026-12-11
@@ -1784,6 +1789,13 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 ### The Leela Palaces (1)
 
 - [Responsible Supply Chain](https://www.theleela.com/responsible-sourcing) · since 2026-11-29
+
+## Media & Advertising (2)
+
+### Dentsu (2)
+
+- 🆕 [Product, Business Analyst](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/USA-Remote-Arkansas/Product--Business-Analyst_R1111300) · USA-Remote-Arkansas · since 2026-12-12
+- 🆕 [Commercial Finance Analyst](https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/Bangalore/Commercial-Finance-Analyst_R1138698) · Bangalore · since 2026-12-12
 
 ## Pharma & Healthcare (20)
 
