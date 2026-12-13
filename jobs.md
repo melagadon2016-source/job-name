@@ -1,13 +1,13 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-12-13 · **1079 jobs** at 98 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
+Updated 2026-12-13 · **1080 jobs** at 98 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
-## 🆕 New in the last 3 days (473)
+## 🆕 New in the last 3 days (474)
 
-- 🆕 **Philips** — [Product Owner Philips.com eCommerce](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Product-Owner-Philipscom-eCommerce_594661-2) · 2 Locations · since 2026-12-13
 - 🆕 **Philips** — [Category Marketing Manager- Sleep & Respiratory Care](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Gurgaon/Category-Marketing-Manager--Sleep---Respiratory-Care_584129-1) · Gurgaon · since 2026-12-13
+- 🆕 **Philips** — [Product Owner Philips.com eCommerce](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Product-Owner-Philipscom-eCommerce_594661-2) · 2 Locations · since 2026-12-13
 - 🆕 **Kotak Mahindra Bank** — [Relationship Officer-811_Digital Banking Kotak 811-Sales_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280221) · Bangalore, Karnataka, India · since 2026-12-13
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Relationship Manager_SME-Sales_Coimbatore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280222) · Coimbatore, Tamil Nadu, India · since 2026-12-13
 - 🆕 **Kotak Mahindra Bank** — [Location Sales Manager - Commercial Vehicles_Commercial Vehicle (CV)-Saral Auto-SA-Marketing Branches Ops_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280223) · Ahmedabad, Gujarat, India · since 2026-12-13
@@ -36,9 +36,10 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **GE HealthCare** — [Service Program Manager](https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Remote/Service-Program-Manager_R4050661-1) · 3 Locations · since 2026-12-13
 - 🆕 **Amazon** — [Business Analyst Support, IES Titan](https://www.amazon.jobs/en/jobs/10626666/business-analyst-support-ies-titan) · Bengaluru, Karnataka, IND · since 2026-12-13
 - 🆕 **Amazon** — [ICQA Research Analyst, ICQA](https://www.amazon.jobs/en/jobs/10627519/icqa-research-analyst-icqa) · Bengaluru, Karnataka, IND · since 2026-12-13
+- 🆕 **Adobe** — [Technical Product Consultant II](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Technical-Product-Consultant-II_R174009) · Noida · since 2026-12-13
 - 🆕 **Abbott** — [Screening Sales Representative - Northern, CA](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Ukiah/Screening-Sales-Representative---Ukiah--CA_31167779-1) · 2 Locations · since 2026-12-13
-- 🆕 **Abbott** — [STRATEGIC ACCESS MANAGER](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Colombia--Barranquilla-Remote/STRATEGIC-ACCESS-MANAGER_31169697) · Colombia > Barranquilla: Remote · since 2026-12-13
 - 🆕 **Abbott** — [Sales & Clinical Consultant Vessel Closure (m/w/d) Region Schweiz, Großraum Zürich, Aarau, Luzern oder Bern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Switzerland---Zrich---Zrich/Sales---Clinical-Consultant-Vessel-Closure--m-w-d-_31169175) · 2 Locations · since 2026-12-13
+- 🆕 **Abbott** — [STRATEGIC ACCESS MANAGER](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Colombia--Barranquilla-Remote/STRATEGIC-ACCESS-MANAGER_31169697) · Colombia > Barranquilla: Remote · since 2026-12-13
 - 🆕 **Visa** — [Product Manager, Digital & AI Experiences](https://visa.wd5.myworkdayjobs.com/Visa/job/US---San-Francisco-CA/Product-Manager-Issuer-Digital-Products_REF088764W) · 2 Locations · since 2026-12-12
 - 🆕 **Visa** — [Implementation Consultant](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Miami-FL/Implementation-Consultant_REF091470W) · 2 Locations · since 2026-12-12
 - 🆕 **SAP** — [Chief Domain Advisor - AI Advisory EC&O: Engineering, Construction, and Operations](https://jobs.sap.com/en/jobs/744000166736419/chief-domain-advisor-ai-advisory-eco-engineering-construction-and-operations/) · since 2026-12-12
@@ -510,7 +511,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🎓 **L'Oréal** — [L'Oréal SeedZ Management Trainee Programme](https://careers.loreal.com/en/loreal-seedz-management-trainee-programme) · since 2026-11-29
 - 🎓 **Deutsche Bank** — [Graduate Programme](https://careers.db.com/students-graduates/graduate-programme) · since 2026-11-29
 
-## 🔎 Check these yourself (55)
+## 🔎 Check these yourself (53)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
@@ -552,14 +553,12 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Nestlé India** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nestle.in/jobs) · [Google](https://www.google.com/search?q=Nestl%C3%A9+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nestl%C3%A9+India&location=India)
 - **Nykaa** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nykaa.com/careers) · [Google](https://www.google.com/search?q=Nykaa+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nykaa&location=India)
 - **Ola** (Technology & Internet) — _blocks automated visitors_ — [Careers page](https://www.olacabs.com/careers) · [Google](https://www.google.com/search?q=Ola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Ola&location=India)
-- **Oliver Wyman** (Consulting & Professional Services) — _blocks automated visitors_ — [Careers page](https://www.oliverwyman.com/careers.html) · [Google](https://www.google.com/search?q=Oliver+Wyman+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Oliver+Wyman&location=India)
-- **Pernod Ricard** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pernod-ricard.com/en/careers) · [Google](https://www.google.com/search?q=Pernod+Ricard+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pernod+Ricard&location=India)
+- **Oliver Wyman** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://www.oliverwyman.com/careers.html) · [Google](https://www.google.com/search?q=Oliver+Wyman+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Oliver+Wyman&location=India)
 - **Pfizer** (Pharma & Healthcare) — _blocks automated visitors_ — [Careers page](https://www.pfizer.com/about/careers) · [Google](https://www.google.com/search?q=Pfizer+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pfizer&location=India)
 - **Radisson Hotel Group** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://careers.radissonhotels.com/) · [Google](https://www.google.com/search?q=Radisson+Hotel+Group+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Radisson+Hotel+Group&location=India)
 - **Royal Enfield** (Auto, Manufacturing, Energy & Conglomerates) — _couldn't open the site_ — [Careers page](https://www.royalenfield.com/in/en/our-world/careers/) · [Google](https://www.google.com/search?q=Royal+Enfield+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Royal+Enfield&location=India)
 - **RTX (Collins, Pratt & Whitney)** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://careers.rtx.com/global/en/search-results) · [Google](https://www.google.com/search?q=RTX+%28Collins%2C+Pratt+%26+Whitney%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=RTX+%28Collins%2C+Pratt+%26+Whitney%29&location=India)
 - **Safran** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://www.safran-group.com/jobs) · [Google](https://www.google.com/search?q=Safran+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Safran&location=India)
-- **Samsung India** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.samsung.com/in/aboutsamsung/careers/) · [Google](https://www.google.com/search?q=Samsung+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Samsung+India&location=India)
 - **Sodexo** — [Google](https://www.google.com/search?q=Sodexo+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Sodexo&location=India)
 - **SpiceJet** (Aviation & Aerospace) — _couldn't open the site_ — [Careers page](https://www.spicejet.com/careers) · [Google](https://www.google.com/search?q=SpiceJet+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=SpiceJet&location=India)
 - **Tata Consumer Products** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.tataconsumer.com/careers) · [Google](https://www.google.com/search?q=Tata+Consumer+Products+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Tata+Consumer+Products&location=India)
@@ -1439,8 +1438,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Philips (2)
 
-- 🆕 [Product Owner Philips.com eCommerce](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Product-Owner-Philipscom-eCommerce_594661-2) · 2 Locations · since 2026-12-13
 - 🆕 [Category Marketing Manager- Sleep & Respiratory Care](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Gurgaon/Category-Marketing-Manager--Sleep---Respiratory-Care_584129-1) · Gurgaon · since 2026-12-13
+- 🆕 [Product Owner Philips.com eCommerce](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Amsterdam/Product-Owner-Philipscom-eCommerce_594661-2) · 2 Locations · since 2026-12-13
 
 ### Procter & Gamble (3)
 
@@ -1547,8 +1546,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 ### Abbott (5)
 
 - 🆕 [Screening Sales Representative - Northern, CA](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Ukiah/Screening-Sales-Representative---Ukiah--CA_31167779-1) · 2 Locations · since 2026-12-13
-- 🆕 [STRATEGIC ACCESS MANAGER](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Colombia--Barranquilla-Remote/STRATEGIC-ACCESS-MANAGER_31169697) · Colombia > Barranquilla: Remote · since 2026-12-13
 - 🆕 [Sales & Clinical Consultant Vessel Closure (m/w/d) Region Schweiz, Großraum Zürich, Aarau, Luzern oder Bern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Switzerland---Zrich---Zrich/Sales---Clinical-Consultant-Vessel-Closure--m-w-d-_31169175) · 2 Locations · since 2026-12-13
+- 🆕 [STRATEGIC ACCESS MANAGER](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Colombia--Barranquilla-Remote/STRATEGIC-ACCESS-MANAGER_31169697) · Colombia > Barranquilla: Remote · since 2026-12-13
 - 🆕 [GenNext – Professional Sales Manager - Pune](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/INDIA---MAHARASHTRA---PUNE/GenNext---Professional-Sales-Manager---Pune_31165119-1) · INDIA - MAHARASHTRA - PUNE · since 2026-12-11
 - 🆕 [Screening Sales Representative - Tulsa, OK](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Oklahoma---Tulsa/Screening-Sales-Representative---Tulsa--OK_31169444-1) · 2 Locations · since 2026-12-11
 
@@ -1735,10 +1734,11 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - [Supply Chain & Transportation](https://careers.walmart.com/content/careers/us/en/home/careers-areas/supply-chain-and-transportation) · since 2026-11-29
 
-## Technology & Internet (169)
+## Technology & Internet (170)
 
-### Adobe (6)
+### Adobe (7)
 
+- 🆕 [Technical Product Consultant II](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Technical-Product-Consultant-II_R174009) · Noida · since 2026-12-13
 - 🆕 [Sales & Solutions Specialist](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-India/Sales---Solutions-Specialist_R173917) · Remote India · since 2026-12-11
 - 🆕 [Technical Product Consultant II](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Technical-Product-Consultant-II_R174011) · Noida · since 2026-12-11
 - [Procurement - Technology - Cloud Category Manager](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Lehi/Procurement---Technology---Cloud-Category-Manager_R166065) · 2 Locations · since 2026-11-30
