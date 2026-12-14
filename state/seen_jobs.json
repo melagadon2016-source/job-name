@@ -574,7 +574,7 @@
    "025b501e8990d80a": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Hospitality, Food Service & Travel",
     "title": "Pricing & Revenue Management Jobs",
@@ -583,7 +583,7 @@
    "21e665a4dcab5e55": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Hospitality, Food Service & Travel",
     "title": "Sales Jobs",
@@ -592,7 +592,7 @@
    "3f7a17d463cfb260": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Hospitality, Food Service & Travel",
     "title": "Marketing & Communications Jobs",
@@ -601,7 +601,7 @@
    "d11a2ea9453ac437": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Hospitality, Food Service & Travel",
     "title": "Procurement Jobs",
@@ -610,7 +610,7 @@
    "f75f6b0905666bbb": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-12",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Hospitality, Food Service & Travel",
     "title": "Business Development Jobs",
@@ -4594,6 +4594,33 @@
     "sector": "Retail, Fashion & E-commerce",
     "title": "System Development Engineer, Amazon Global Logistics",
     "url": "https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics"
+   },
+   "10627825": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Hyderabad, Telangana, IND",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10627825/system-development-engineer-amazon-global-logistics"
+   },
+   "10627850": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Bengaluru, Karnataka, IND",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "ACES Analyst I, ATS ACES",
+    "url": "https://www.amazon.jobs/en/jobs/10627850/aces-analyst-i-ats-aces"
+   },
+   "10627853": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Hyderabad, Telangana, IND",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp",
+    "url": "https://www.amazon.jobs/en/jobs/10627853/oracle-applications-functional-analyst-fintech-fintech-ofa-cashapp"
    }
   },
   "American Express": {},
@@ -6815,6 +6842,15 @@
     "title": "Associate - Business Analyst",
     "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20016"
    },
+   "20130": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Gurugram, Haryana, India",
+    "sector": "Consulting & Professional Services",
+    "title": "Consultant",
+    "url": "https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/20130"
+   },
    "20322": {
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-30",
@@ -8546,6 +8582,15 @@
     "title": "Associate Consultant - Enterprise Risk Advisory 4A",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-G-ENTERPRISE-RISK-CONSULTING-FF-22B-Gurgaon/Associate-Consultant---Enterprise-Risk-Advisory-4A_JR10011960"
    },
+   "JR10020236": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "1415-GERC:Tower A, Peninsula Business Park, Mumbai",
+    "sector": "Consulting & Professional Services",
+    "title": "Associate Consultant - Enterprise Risk Advisory 4A",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-GERCTower-A-Peninsula-Business-Park-Mumbai/Associate-Consultant---Enterprise-Risk-Advisory-4A_JR10020236"
+   },
    "JR10021061": {
     "entry": false,
     "first_seen": "2026-12-03",
@@ -8596,6 +8641,15 @@
     "sector": "Consulting & Professional Services",
     "title": "Service Delivery Manager - S&P - Procurement Ops 4D",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-STPI-Hyderabad/Service-Delivery-Manager---S-P---Procurement-Ops-4D_JR10028152"
+   },
+   "JR10029806": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "1415-GERC:Tower A, Peninsula Business Park, Mumbai",
+    "sector": "Consulting & Professional Services",
+    "title": "Consultant - Enterprise Risk Advisory 4B",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1415-GERCTower-A-Peninsula-Business-Park-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10029806"
    },
    "JR10029850": {
     "first_seen": "2026-11-29",
@@ -8760,6 +8814,15 @@
     "sector": "Consulting & Professional Services",
     "title": "Analyst, Domain Analytics, Claims & Underwriting 5B",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Analyst--Domain-Analytics--Claims---Underwriting-5B_JR10037681"
+   },
+   "JR10037804": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "1401-GIPL: Prestige Technology Park IV, Bangalore",
+    "sector": "Consulting & Professional Services",
+    "title": "Service Delivery Leader - Supply Chain Management 4D",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Service-Delivery-Leader---Supply-Chain-Management-4D_JR10037804"
    },
    "JR10037809": {
     "entry": false,
@@ -9066,6 +9129,24 @@
     "sector": "Consulting & Professional Services",
     "title": "Specialist, Domain Analytics, Supply Chain, Procurement 4B",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Specialist--Domain-Analytics--Supply-Chain--Procurement-4B_JR10040808-1"
+   },
+   "JR10040818": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore",
+    "sector": "Consulting & Professional Services",
+    "title": "Analyst, Domain Analytics, Supply Chain, Procurement 5B",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Analyst--Domain-Analytics--Supply-Chain--Procurement-5B_JR10040818"
+   },
+   "JR10040859": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "1401-G-India: 7th fl, Raiaskaran Tech Park, Sakinaka, Mumbai",
+    "sector": "Consulting & Professional Services",
+    "title": "Consultant - Enterprise Risk Advisory 4B",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-7th-fl-Raiaskaran-Tech-Park-Sakinaka-Mumbai/Consultant---Enterprise-Risk-Advisory-4B_JR10040859"
    },
    "MAN024718": {
     "first_seen": "2026-11-30",
@@ -11926,6 +12007,15 @@
     "title": "Associate Consultant - FDD",
     "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30048661"
    },
+   "30048809": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Consulting & Professional Services",
+    "title": "Consultant - Business Valuation",
+    "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30048809"
+   },
    "30048973": {
     "entry": false,
     "first_seen": "2026-11-29",
@@ -12611,6 +12701,15 @@
     "sector": "Consulting & Professional Services",
     "title": "Strategic Corp_Associate 2_Kochi",
     "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051702"
+   },
+   "30051709": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Bangalore, Karnataka, India",
+    "sector": "Consulting & Professional Services",
+    "title": "Consultant_GTC_Oracle GTM",
+    "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30051709"
    },
    "30051728": {
     "first_seen": "2026-11-29",
@@ -23259,6 +23358,78 @@
     "sector": "Banking, Financial Services & Insurance",
     "title": "Strategy Manager_CREDIT CARD_0233_1288_1083510_HRR",
     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280329"
+   },
+   "280337": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager-Business Banking_Sales_0412_1354_1002224",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280337"
+   },
+   "280339": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager-Business Banking_Sales_0412_1354_1003550",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280339"
+   },
+   "280341": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager-Business Banking_Sales_0412_1354_1017262",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280341"
+   },
+   "280342": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Surendra Nagar, Gujarat, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Team Sales Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)_0405_0834_1080350",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280342"
+   },
+   "280357": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Allahabad, Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager_Sales_0412_5078_1026479",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280357"
+   },
+   "280358": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Karnataka, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_OPS_0195_8093_1002542",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280358"
+   },
+   "280359": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Telangana, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager - CASA_Sales_0412_9442_1104093",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280359"
+   },
+   "280363": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Telangana, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Acquisition Manager_Sales_0412_7469_1109047",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280363"
    }
   },
   "Kuehne+Nagel": {
@@ -23338,6 +23509,15 @@
     "title": "Sales Associate, Levis\u00ae Outlet Store Tilton, NH",
     "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tanger-Outlets-Tilton-Tilton-NH-USA/Sales-Associate--Levis--Outlet-Store-Tilton--NH_R-0133619"
    },
+   "R-0148547": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Product Manager \u2013 Shopify Markets, E-Commerce",
+    "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Product-Manager---Shopify-Markets--E-Commerce_R-0148547-1"
+   },
    "R-0148656": {
     "entry": false,
     "first_seen": "2026-12-11",
@@ -23395,7 +23575,7 @@
    "R-0155834": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Beyond Yoga Part Time Sales Stylist",
@@ -23413,7 +23593,7 @@
    "R-0159347": {
     "entry": false,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Seasonal Store Sales Associate, Levi's\u00ae, Grand Prairie Premium Outlets, Grand Prairie, TX",
@@ -23448,7 +23628,7 @@
    "R-0160359": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Sales Associate, Levi's\u00ae, St. Louis Premium Outlets, Chesterfield, MO",
@@ -23457,7 +23637,7 @@
    "R-0160392": {
     "entry": false,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Digital Key Account Manager",
@@ -23666,7 +23846,7 @@
    "R-0160844": {
     "entry": false,
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Manager - Ecommerce Marketing, Content & Loyalty",
@@ -23855,7 +24035,7 @@
    "R-0161087": {
     "entry": false,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Sales Stylist/Verk\u00e4ufer (m/w/d) auf geringf\u00fcgiger Basis",
@@ -23891,7 +24071,7 @@
    "R-0161155": {
     "entry": false,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Planner, E-commerce",
@@ -23900,7 +24080,7 @@
    "R-0161168": {
     "entry": false,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Sales Stylist/ Verk\u00e4ufer (m/w/d) auf geringf\u00fcgiger Basis",
@@ -23909,11 +24089,38 @@
    "R-0161190": {
     "entry": false,
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "SALES STYLIST 30H LS CALLAO TEMPORAL",
     "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-Preciados-Calle-Preciados-Madrid-Spain/SALES-STYLIST-30H-LS-CALLAO-TEMPORAL_R-0161190"
+   },
+   "R-0161206": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Seasonal Store Sales Associate, Levi's\u00ae, North Georgia Premium Outlets, Dawsonville, GA",
+    "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Dawsonville-Georgia-North-Georgia-Premium-Outlets/Seasonal-Store-Sales-Associate--Levi-s---North-Georgia-Premium-Outlets--Dawsonville--GA_R-0161206"
+   },
+   "R-0161211": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Sales Stylist (12-30 hrs/weekly)",
+    "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-RINGSTED-OUTLET--Ringstead-Denmark/Sales-Stylist--12-30-hrs-weekly-_R-0161211"
+   },
+   "R-0161221": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Sales Stylist 30H/W",
+    "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-BUDAPEST-ARENA-Budapest-Hungary/Sales-Stylist-30H-W_R-0161221"
    }
   },
   "Lowe's India": {
@@ -24850,6 +25057,24 @@
     "sector": "Hospitality, Food Service & Travel",
     "title": "Assistant Manager Sales (Delhi Based)",
     "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162280"
+   },
+   "26162341": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Kochi, Kerala, India",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Marketing Executive",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162341"
+   },
+   "26162342": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Kochi, Kerala, India",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Assistant Manager - Marketing",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162342"
    }
   },
   "Mars": {
@@ -25641,6 +25866,15 @@
     "sector": "Consulting & Professional Services",
     "title": "Sales & Commission Data Governance Analyst",
     "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166671434"
+   },
+   "744000166965750": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Chicago, IL, United States (Remote)",
+    "sector": "Consulting & Professional Services",
+    "title": "Solutions Consultant, Retail Analytics",
+    "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166965750"
    }
   },
   "Nike": {
@@ -29003,7 +29237,7 @@
   "3M": "blocks automated visitors",
   "Abbott": "too many requests",
   "Accenture": "too many requests",
-  "Accor": "job list not found",
+  "Adobe": "too many requests",
   "Air Works": "couldn't open the site",
   "Airbus": "too many requests",
   "Alvarez & Marsal": "blocks automated visitors",
@@ -29013,6 +29247,8 @@
   "BP": "too many requests",
   "Barclays": "too many requests",
   "Bharti Airtel": "couldn't open the site",
+  "Boeing": "too many requests",
+  "Citi": "too many requests",
   "Cleartrip": "blocks automated visitors",
   "Coca-Cola": "too many requests",
   "Cummins": "blocks automated visitors",
@@ -29022,7 +29258,9 @@
   "Dream Sports (Dream11)": "careers page not found",
   "Four Seasons": "too many requests",
   "Fractal Analytics": "too many requests",
+  "GE Aerospace": "too many requests",
   "GE HealthCare": "too many requests",
+  "GSK": "too many requests",
   "H&M": "blocks automated visitors",
   "HDFC Life": "careers page not found",
   "HSBC": "couldn't open the site",
@@ -29037,7 +29275,6 @@
   "Kimberly-Clark": "blocks automated visitors",
   "Larsen & Toubro": "careers page not found",
   "Lenskart": "careers page not found",
-  "Levi Strauss": "too many requests",
   "Mars": "too many requests",
   "McKinsey & Company": "couldn't open the site",
   "Nestl\u00e9 India": "blocks automated visitors",
@@ -29066,82 +29303,87 @@
   "Tech Mahindra": "job list not found",
   "The Oberoi Group": "blocks automated visitors",
   "Vedanta": "careers page not found",
+  "Visa": "too many requests",
   "Zoho": "job list not found",
   "boAt": "job list not found"
  },
  "failures": {
   "3M": 7,
-  "Abbott": 5,
-  "Accenture": 54,
-  "Accor": 1,
-  "Air Works": 63,
-  "Airbus": 3,
-  "Alvarez & Marsal": 62,
+  "Abbott": 6,
+  "Accenture": 55,
+  "Adobe": 1,
+  "Air Works": 64,
+  "Airbus": 4,
+  "Alvarez & Marsal": 63,
   "Asian Paints": 18,
   "Ather Energy": 12,
   "BNP Paribas": 10,
-  "BP": 8,
-  "Barclays": 65,
+  "BP": 9,
+  "Barclays": 66,
   "Bharti Airtel": 9,
+  "Boeing": 1,
+  "Citi": 1,
   "Cleartrip": 20,
-  "Coca-Cola": 1,
+  "Coca-Cola": 2,
   "Cummins": 7,
   "DP World": 2,
   "Deloitte India": 4,
-  "Dentsu": 9,
+  "Dentsu": 10,
   "Devyani International (KFC, Pizza Hut)": 20,
-  "Diageo India": 2,
-  "Dream Sports (Dream11)": 74,
-  "Four Seasons": 18,
-  "Fractal Analytics": 5,
-  "GE HealthCare": 3,
+  "Diageo India": 3,
+  "Dream Sports (Dream11)": 75,
+  "Four Seasons": 19,
+  "Fractal Analytics": 6,
+  "GE Aerospace": 1,
+  "GE HealthCare": 4,
+  "GSK": 1,
   "H&M": 14,
   "HDFC Life": 11,
   "HSBC": 6,
   "Havells": 18,
-  "Hindustan Unilever / Unilever": 24,
+  "Hindustan Unilever / Unilever": 25,
   "Honasa Consumer (Mamaearth)": 18,
   "Hyundai Motor India": 9,
   "IHG Hotels & Resorts": 36,
-  "Infosys": 61,
+  "Infosys": 62,
   "Jubilant FoodWorks (Domino's)": 20,
-  "Kenvue": 3,
+  "Kenvue": 4,
   "Kimberly-Clark": 18,
   "Larsen & Toubro": 10,
   "Lenskart": 16,
-  "Levi Strauss": 3,
-  "Mars": 65,
-  "McKinsey & Company": 74,
+  "Mars": 66,
+  "McKinsey & Company": 75,
   "Medtronic": 2,
   "Nestl\u00e9 India": 19,
-  "Nike": 3,
+  "Nike": 4,
   "Nykaa": 16,
   "OYO": 1,
   "Ola": 14,
-  "Oliver Wyman": 8,
-  "Pernod Ricard": 4,
-  "Pfizer": 51,
-  "Philips": 5,
-  "Procter & Gamble": 3,
-  "RTX (Collins, Pratt & Whitney)": 24,
+  "Oliver Wyman": 9,
+  "Pernod Ricard": 5,
+  "Pfizer": 52,
+  "Philips": 6,
+  "Procter & Gamble": 4,
+  "RTX (Collins, Pratt & Whitney)": 25,
   "Radisson Hotel Group": 36,
   "Royal Enfield": 7,
-  "S&P Global": 3,
-  "Safran": 59,
-  "Samsung India": 4,
-  "Shell": 5,
+  "S&P Global": 4,
+  "Safran": 60,
+  "Samsung India": 5,
+  "Shell": 6,
   "Sodexo": 4,
-  "SpiceJet": 34,
-  "Sprinklr": 3,
+  "SpiceJet": 35,
+  "Sprinklr": 4,
   "TCS": 4,
   "TVS Motor": 9,
-  "Target India": 2,
+  "Target India": 3,
   "Tata Consumer Products": 18,
   "Tata Starbucks": 20,
   "Tech Mahindra": 9,
   "The Oberoi Group": 31,
   "Times Internet": 2,
   "Vedanta": 6,
+  "Visa": 1,
   "Zoho": 7,
   "boAt": 2
  },
@@ -29149,7 +29391,7 @@
   "3M": "2026-11-29T06:51+00:00",
   "AB InBev": "2026-12-13T11:23+00:00",
   "ABB": "2026-12-13T11:27+00:00",
-  "Accor": "2026-12-13T11:14+00:00",
+  "Accor": "2026-12-14T15:56+00:00",
   "Adani Group": "2026-12-13T11:25+00:00",
   "Adidas": "2026-12-13T18:56+00:00",
   "Aditya Birla Capital": "2026-12-13T11:25+00:00",
@@ -31218,7 +31460,7 @@
    "via": "page"
   },
   "Target India": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Target India",
    "source_url": "https://corporate.target.com/careers",
    "type": "workday",
