@@ -860,7 +860,7 @@
    "R166065": {
     "entry": false,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "2 Locations",
     "sector": "Technology & Internet",
     "title": "Procurement - Technology - Cloud Category Manager",
@@ -878,7 +878,7 @@
    "R171692": {
     "entry": false,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "2 Locations",
     "sector": "Technology & Internet",
     "title": "Group Manager, Global Customer Operations & Growth",
@@ -887,7 +887,7 @@
    "R171707": {
     "entry": false,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "5 Locations",
     "sector": "Technology & Internet",
     "title": "Group Manager, Product Marketing - Creative Cloud Portfolio and Monetization",
@@ -905,7 +905,7 @@
    "R173687": {
     "entry": false,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "3 Locations",
     "sector": "Technology & Internet",
     "title": "Solutions Consulting Manager",
@@ -1031,7 +1031,7 @@
    "R173917": {
     "entry": false,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "Remote India",
     "sector": "Technology & Internet",
     "title": "Sales & Solutions Specialist",
@@ -4567,6 +4567,33 @@
     "sector": "Retail, Fashion & E-commerce",
     "title": "Manager I, Support Engineering, CORS - Rapid Solutions",
     "url": "https://www.amazon.jobs/en/jobs/10627651/manager-i-support-engineering-cors-rapid-solutions"
+   },
+   "10627756": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Bengaluru, Karnataka, IND",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Vendor Manager , AWIPL, AWIPL",
+    "url": "https://www.amazon.jobs/en/jobs/10627756/vendor-manager-awipl-awipl"
+   },
+   "10627764": {
+    "entry": true,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Bengaluru, Karnataka, IND",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Procurement Executive, 3P QC Procurement",
+    "url": "https://www.amazon.jobs/en/jobs/10627764/procurement-executive-3p-qc-procurement"
+   },
+   "10627824": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Hyderabad, Telangana, IND",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "System Development Engineer, Amazon Global Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10627824/system-development-engineer-amazon-global-logistics"
    }
   },
   "American Express": {},
@@ -6126,7 +6153,7 @@
    "261011938": {
     "entry": false,
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-14",
     "location": "Pune Maharashtra India",
     "sector": "Banking, Financial Services & Insurance",
     "title": "Fraud Operations Specialist",
@@ -6166,6 +6193,15 @@
     "sector": "Banking, Financial Services & Insurance",
     "title": "KYC Operations Intermediate Analyst",
     "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/KYC-Operations-Intermediate-Analyst_261013902"
+   },
+   "261014573": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Mumbai Maharashtra India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "KYC Operations Analyst",
+    "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mumbai-Maharashtra-India/KYC-Operations-Analyst-1---C09---MUMBAI_261014573"
    },
    "26997049": {
     "entry": false,
@@ -7052,6 +7088,15 @@
     "title": "Senior Technical Lead, Marketing Technology & AI",
     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Senior-Technology-Lead--Engineering_R-109316"
    },
+   "R-109369": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "India - Bangalore",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Data Scientist II, Marketplace Analytics",
+    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II--Marketplace-Analytics_R-109369"
+   },
    "R-109470": {
     "entry": false,
     "first_seen": "2026-12-02",
@@ -7173,6 +7218,15 @@
     "sector": "Hospitality, Food Service & Travel",
     "title": "Search Marketing Manager, Google Ads and SEO \u2014 Layla AI",
     "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Search-Marketing-Manager--Google-Ads-and-SEO---Layla-AI_R-111611-2"
+   },
+   "R-111945": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "India - Bangalore",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Data Scientist II \u2013 Hotels.com Loyalty Analytics",
+    "url": "https://expedia.wd108.myworkdayjobs.com/search/job/India---Bangalore/Data-Scientist-II---Hotelscom-Loyalty-Analytics_R-111945-1"
    },
    "R-111975": {
     "entry": false,
@@ -7953,6 +8007,15 @@
     "sector": "Pharma & Healthcare",
     "title": "Associate Specialist \u2013 Commercial Learning Operations",
     "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/Associate-Specialist---Commercial-Learning-Operations_453019"
+   },
+   "453112": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "3 Locations",
+    "sector": "Pharma & Healthcare",
+    "title": "Supply Chain Manager, CMSC WSL",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/UK---Hertfordshire---Ware/Supply-Chain-Manager--CMSC-WSL_453112-1"
    }
   },
   "Gartner": {
@@ -8995,6 +9058,15 @@
     "title": "Analyst, Domain Analytics, SCM 5B",
     "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-GF-2-4--22B-STPI-Gurgaon/Analyst--Domain-Analytics--SCM-5B_JR10040650-1"
    },
+   "JR10040808": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "1401-G-India: 1-6 FL, Surya Park, STPI, Bangalore",
+    "sector": "Consulting & Professional Services",
+    "title": "Specialist, Domain Analytics, Supply Chain, Procurement 4B",
+    "url": "https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Specialist--Domain-Analytics--Supply-Chain--Procurement-4B_JR10040808-1"
+   },
    "MAN024718": {
     "first_seen": "2026-11-30",
     "last_seen": "2026-11-30",
@@ -9751,6 +9823,15 @@
   "Honasa Consumer (Mamaearth)": {},
   "Honeywell": {},
   "Hyatt": {
+   "097c84a61919d5f7": {
+    "entry": true,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Trainee - Event Sales",
+    "url": "https://careers.hyatt.com/en-US/careers/jobdetails/10880/DUB006974?searchable=%5B%5D"
+   },
    "09a1d2cf6939c037": {
     "entry": false,
     "first_seen": "2026-12-07",
@@ -9867,6 +9948,15 @@
     "title": "Sales Executive",
     "url": "https://careers.hyatt.com/en-US/careers/hospitality/jobdetails/4362185"
    },
+   "5fec338b6c134ba2": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Assistant Manager - Sales",
+    "url": "https://careers.hyatt.com/en-US/careers/jobdetails/10880/DOH003331?searchable=%5B%5D"
+   },
    "666ff08321c0af09": {
     "first_seen": "2026-11-29",
     "last_seen": "2026-11-29"
@@ -9888,6 +9978,15 @@
     "sector": "Hospitality, Food Service & Travel",
     "title": "Operations Trainee - Finance",
     "url": "https://careers.hyatt.com/en-US/careers/jobdetails/10880/DUB007019?searchable=%5B%5D"
+   },
+   "b011dd389ca8b591": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Sales Manager",
+    "url": "https://careers.hyatt.com/en-US/careers/jobdetails/10880/DOH003330?searchable=%5B%5D"
    },
    "b0f0e090e5c516ac": {
     "first_seen": "2026-11-29",
@@ -11639,6 +11738,15 @@
     "title": "KGS - Data Privacy- Consultant - Bangalore",
     "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30045041"
    },
+   "30045124": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Bangalore, Karnataka, India",
+    "sector": "Consulting & Professional Services",
+    "title": "Consultant- Cloud transformation",
+    "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30045124"
+   },
    "30045200": {
     "entry": false,
     "first_seen": "2026-11-29",
@@ -13257,6 +13365,15 @@
     "sector": "Consulting & Professional Services",
     "title": "Cyber Strategy & Risk - Associate Consultant",
     "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052685"
+   },
+   "30052720": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Gurgaon, Haryana, India",
+    "sector": "Consulting & Professional Services",
+    "title": "Consultant Core Accounting",
+    "url": "https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/30052720"
    },
    "30052819": {
     "entry": false,
@@ -23088,6 +23205,60 @@
     "sector": "Banking, Financial Services & Insurance",
     "title": "Sales Manager - CASA_Sales_0412_8549_1083273",
     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280305"
+   },
+   "280316": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Punjab, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Acquisition Manager_Sales_0412_4123_1017474",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280316"
+   },
+   "280317": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Haryana, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Sales Manager_Business Loans_0412_1459_1049776",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280317"
+   },
+   "280319": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations_SUPPORT SERVICES_0643_1288_1078231",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280319"
+   },
+   "280321": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations_SUPPORT SERVICES_0643_1288_1078231",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280321"
+   },
+   "280322": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations_SUPPORT SERVICES_0643_1288_1078231",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280322"
+   },
+   "280329": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Strategy Manager_CREDIT CARD_0233_1288_1083510_HRR",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280329"
    }
   },
   "Kuehne+Nagel": {
@@ -23873,6 +24044,15 @@
     "title": "Sales Executive",
     "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26146613"
    },
+   "26147803": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Bangalore, Karnataka, India",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Assistant Sales Manager",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26147803"
+   },
    "26148677": {
     "entry": false,
     "first_seen": "2026-12-08",
@@ -24634,6 +24814,42 @@
     "sector": "Hospitality, Food Service & Travel",
     "title": "F&B Sales Manager",
     "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162153"
+   },
+   "26162195": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Chennai, Tamil Nadu, India",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Assistant Manager Sales",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162195"
+   },
+   "26162234": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Indore, Madhya Pradesh, India",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "AsstMgr-Marketing",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162234"
+   },
+   "26162268": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Belgaum, Karnataka, India",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Marketing Coordinator",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162268"
+   },
+   "26162280": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Agra, Uttar Pradesh, India",
+    "sector": "Hospitality, Food Service & Travel",
+    "title": "Assistant Manager Sales (Delhi Based)",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26162280"
    }
   },
   "Mars": {
@@ -25729,6 +25945,15 @@
     "sector": "Technology & Internet",
     "title": "Service Operation - Associate",
     "url": "https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d"
+   },
+   "2252f8ff-16b1-426e-be9b-3cb8c395fb1c": {
+    "entry": false,
+    "first_seen": "2026-12-14",
+    "last_seen": "2026-12-14",
+    "location": "Noida, Uttar Pradesh",
+    "sector": "Technology & Internet",
+    "title": "Assistant Manager-Sales Operations-Ads Sales",
+    "url": "https://jobs.lever.co/paytm/2252f8ff-16b1-426e-be9b-3cb8c395fb1c"
    },
    "2a7f30b5-4a32-47a7-997c-27140eb06fb4": {
     "first_seen": "2026-11-29",
@@ -28416,7 +28641,7 @@
    "REF091470W": {
     "entry": false,
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-14",
     "location": "2 Locations",
     "sector": "Banking, Financial Services & Insurance",
     "title": "Implementation Consultant",
@@ -28779,7 +29004,6 @@
   "Abbott": "too many requests",
   "Accenture": "too many requests",
   "Accor": "job list not found",
-  "Adobe": "too many requests",
   "Air Works": "couldn't open the site",
   "Airbus": "too many requests",
   "Alvarez & Marsal": "blocks automated visitors",
@@ -28789,9 +29013,8 @@
   "BP": "too many requests",
   "Barclays": "too many requests",
   "Bharti Airtel": "couldn't open the site",
-  "Boeing": "too many requests",
-  "Citi": "too many requests",
   "Cleartrip": "blocks automated visitors",
+  "Coca-Cola": "too many requests",
   "Cummins": "blocks automated visitors",
   "Dentsu": "too many requests",
   "Devyani International (KFC, Pizza Hut)": "careers page not found",
@@ -28799,9 +29022,7 @@
   "Dream Sports (Dream11)": "careers page not found",
   "Four Seasons": "too many requests",
   "Fractal Analytics": "too many requests",
-  "GE Aerospace": "too many requests",
   "GE HealthCare": "too many requests",
-  "GSK": "too many requests",
   "H&M": "blocks automated visitors",
   "HDFC Life": "careers page not found",
   "HSBC": "couldn't open the site",
@@ -28818,7 +29039,6 @@
   "Lenskart": "careers page not found",
   "Levi Strauss": "too many requests",
   "Mars": "too many requests",
-  "Mastercard": "too many requests",
   "McKinsey & Company": "couldn't open the site",
   "Nestl\u00e9 India": "blocks automated visitors",
   "Nike": "too many requests",
@@ -28846,89 +29066,82 @@
   "Tech Mahindra": "job list not found",
   "The Oberoi Group": "blocks automated visitors",
   "Vedanta": "careers page not found",
-  "Visa": "too many requests",
   "Zoho": "job list not found",
   "boAt": "job list not found"
  },
  "failures": {
   "3M": 7,
-  "Abbott": 4,
-  "Accenture": 53,
+  "Abbott": 5,
+  "Accenture": 54,
   "Accor": 1,
-  "Adobe": 2,
-  "Air Works": 62,
-  "Airbus": 2,
-  "Alvarez & Marsal": 61,
+  "Air Works": 63,
+  "Airbus": 3,
+  "Alvarez & Marsal": 62,
   "Asian Paints": 18,
   "Ather Energy": 12,
   "BNP Paribas": 10,
-  "BP": 7,
-  "Barclays": 64,
+  "BP": 8,
+  "Barclays": 65,
   "Bharti Airtel": 9,
-  "Boeing": 2,
-  "Citi": 2,
   "Cleartrip": 20,
+  "Coca-Cola": 1,
   "Cummins": 7,
   "DP World": 2,
   "Deloitte India": 4,
-  "Dentsu": 8,
+  "Dentsu": 9,
   "Devyani International (KFC, Pizza Hut)": 20,
-  "Diageo India": 1,
-  "Dream Sports (Dream11)": 73,
-  "Four Seasons": 17,
-  "Fractal Analytics": 4,
-  "GE Aerospace": 2,
-  "GE HealthCare": 2,
-  "GSK": 2,
+  "Diageo India": 2,
+  "Dream Sports (Dream11)": 74,
+  "Four Seasons": 18,
+  "Fractal Analytics": 5,
+  "GE HealthCare": 3,
   "H&M": 14,
   "HDFC Life": 11,
   "HSBC": 6,
   "Havells": 18,
-  "Hindustan Unilever / Unilever": 23,
+  "Hindustan Unilever / Unilever": 24,
   "Honasa Consumer (Mamaearth)": 18,
   "Hyundai Motor India": 9,
   "IHG Hotels & Resorts": 36,
-  "Infosys": 60,
+  "Infosys": 61,
   "Jubilant FoodWorks (Domino's)": 20,
-  "Kenvue": 2,
+  "Kenvue": 3,
   "Kimberly-Clark": 18,
   "Larsen & Toubro": 10,
   "Lenskart": 16,
-  "Levi Strauss": 2,
-  "Mars": 64,
-  "Mastercard": 4,
-  "McKinsey & Company": 73,
+  "Levi Strauss": 3,
+  "Mars": 65,
+  "McKinsey & Company": 74,
   "Medtronic": 2,
   "Nestl\u00e9 India": 19,
-  "Nike": 2,
+  "Nike": 3,
   "Nykaa": 16,
   "OYO": 1,
   "Ola": 14,
-  "Oliver Wyman": 7,
-  "Pernod Ricard": 3,
-  "Pfizer": 50,
-  "Philips": 4,
-  "Procter & Gamble": 2,
-  "RTX (Collins, Pratt & Whitney)": 23,
+  "Oliver Wyman": 8,
+  "Pernod Ricard": 4,
+  "Pfizer": 51,
+  "Philips": 5,
+  "Procter & Gamble": 3,
+  "RTX (Collins, Pratt & Whitney)": 24,
   "Radisson Hotel Group": 36,
   "Royal Enfield": 7,
-  "S&P Global": 2,
-  "Safran": 58,
-  "Samsung India": 3,
-  "Shell": 4,
+  "S&P Global": 3,
+  "Safran": 59,
+  "Samsung India": 4,
+  "Shell": 5,
   "Sodexo": 4,
-  "SpiceJet": 33,
-  "Sprinklr": 2,
+  "SpiceJet": 34,
+  "Sprinklr": 3,
   "TCS": 4,
   "TVS Motor": 9,
-  "Target India": 1,
+  "Target India": 2,
   "Tata Consumer Products": 18,
   "Tata Starbucks": 20,
   "Tech Mahindra": 9,
   "The Oberoi Group": 31,
   "Times Internet": 2,
   "Vedanta": 6,
-  "Visa": 2,
   "Zoho": 7,
   "boAt": 2
  },
@@ -29013,12 +29226,12 @@
   "Hero MotoCorp": "2026-12-13T11:26+00:00",
   "Honasa Consumer (Mamaearth)": "2026-11-29T06:18+00:00",
   "Honeywell": "2026-12-14T03:44+00:00",
-  "Hyatt": "2026-12-13T11:13+00:00",
+  "Hyatt": "2026-12-14T11:56+00:00",
   "Hyundai Motor India": "2026-11-29T06:48+00:00",
   "IBM": "2026-12-14T03:43+00:00",
   "ICICI Bank": "2026-12-13T11:25+00:00",
   "IDFC FIRST Bank": "2026-12-13T11:25+00:00",
-  "IHCL (Taj Hotels)": "2026-12-13T11:12+00:00",
+  "IHCL (Taj Hotels)": "2026-12-14T11:55+00:00",
   "IHG Hotels & Resorts": "2026-11-29T02:55+00:00",
   "IKEA": "2026-12-13T18:56+00:00",
   "ITC Hotels": "2026-12-13T11:15+00:00",
@@ -29235,7 +29448,7 @@
    "via": "jobs link"
   },
   "Adobe": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Adobe",
    "source_url": "https://careers.adobe.com/us/en/search-results",
    "type": "workday",
@@ -29279,7 +29492,7 @@
    "via": "jobs link"
   },
   "Airbus": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Airbus",
    "source_url": "https://www.airbus.com/en/careers/search-and-apply",
    "type": "workday",
@@ -29483,7 +29696,7 @@
    "via": "page"
   },
   "Boeing": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Boeing",
    "source_url": "https://jobs.boeing.com/search-jobs/India",
    "type": "workday",
@@ -29580,7 +29793,7 @@
    "via": "jobs link"
   },
   "Citi": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "name": "Citi",
    "source_url": "https://jobs.citi.com/",
    "type": "workday",
@@ -29839,7 +30052,7 @@
    "via": "detected"
   },
   "GE Aerospace": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "GE Aerospace",
    "source_url": "https://careers.geaerospace.com/global/en/search-results",
    "type": "workday",
@@ -29847,7 +30060,7 @@
    "via": "detected"
   },
   "GE HealthCare": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "GE HealthCare",
    "source_url": "https://careers.gehealthcare.com/",
    "type": "workday",
@@ -29864,7 +30077,7 @@
    "via": "jobs link"
   },
   "GSK": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "GSK",
    "source_url": "https://jobs.gsk.com/",
    "type": "workday",
@@ -30226,7 +30439,7 @@
    "via": "detected via jobs link"
   },
   "Kenvue": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Kenvue",
    "source_url": "https://jobs.kenvue.com/",
    "type": "workday",
@@ -30313,7 +30526,7 @@
    "via": "page"
   },
   "Levi Strauss": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "name": "Levi Strauss",
    "source_url": "https://www.levistrauss.com/work-with-us/",
    "type": "workday",
@@ -30533,7 +30746,7 @@
    "via": "detected via jobs link"
   },
   "Nike": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Nike",
    "source_url": "https://careers.nike.com/",
    "type": "workday",
@@ -30688,7 +30901,7 @@
    "via": "jobs link"
   },
   "Procter & Gamble": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Procter & Gamble",
    "source_url": "https://www.pgcareers.com/global/en/search-results",
    "type": "workday",
@@ -30820,7 +31033,7 @@
    "via": "page"
   },
   "S&P Global": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "name": "S&P Global",
    "source_url": "https://careers.spglobal.com/",
    "type": "workday",
@@ -30961,7 +31174,7 @@
    "via": "page"
   },
   "Sprinklr": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "name": "Sprinklr",
    "source_url": "https://www.sprinklr.com/careers/",
    "type": "workday",
@@ -31201,7 +31414,7 @@
    "via": "page"
   },
   "Visa": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-14",
    "name": "Visa",
    "source_url": "https://corporate.visa.com/en/jobs/",
    "type": "workday",
