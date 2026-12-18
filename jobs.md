@@ -1,18 +1,22 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-12-18 · **1007 jobs** at 76 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
+Updated 2026-12-18 · **1020 jobs** at 76 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
-## 🆕 New in the last 3 days (471)
+## 🆕 New in the last 3 days (484)
 
-- 🆕 **Oliver Wyman** — [People and Investments Sales Enablement – Pursuit Leader](https://mmc.wd1.myworkdayjobs.com/MMC/job/Sydney---Barangaroo/People-and-Investments-Sales-Enablement---IMPACT-Bid-Leader_R_366999) · 2 Locations · since 2026-12-18
-- 🆕 **Oliver Wyman** — [Actuarial Consultant (m/f/d, 80% - 100%)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Actuarial-Consultant--m-f-d--80----100--_R_372232) · 2 Locations · since 2026-12-18
+- 🆕 **Uber** — [Program Manager, Product Rollouts](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/306028) · Bengaluru, Karnataka, India · since 2026-12-18
+- 🆕 **Uber** — [Group Product Operations Manager - Product](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/306245) · Bengaluru, Karnataka, India · since 2026-12-18
 - 🆕 **Oliver Wyman** — [Strategic Placement Leader Haftpflicht (m/w/d)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Stuttgart---Calwer/Strategic-Placement-Leader-Haftpflicht--m-w-d--_R_365738) · 10 Locations · since 2026-12-18
 - 🆕 **Oliver Wyman** — [Strategic Placement Leader Technische Versicherungen (m/w/d)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Dsseldorf---Carl-Theodor/Strategic-Placement-Leader-Technische-Versicherungen--m-w-d--_R_365740) · 9 Locations · since 2026-12-18
-- 🆕 **Levi Strauss** — [Part Time Sales Supervisor, Levis® West County Center, Saint Louis, MO.](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Des-Peres-MO-West-County-Center/Part-Time-Sales-Supervisor--Levis--West-County-Center--Saint-Louis--MO_R-0161328) · since 2026-12-18
+- 🆕 **Oliver Wyman** — [People and Investments Sales Enablement – Pursuit Leader](https://mmc.wd1.myworkdayjobs.com/MMC/job/Sydney---Barangaroo/People-and-Investments-Sales-Enablement---IMPACT-Bid-Leader_R_366999) · 2 Locations · since 2026-12-18
+- 🆕 **Oliver Wyman** — [Actuarial Consultant (m/f/d, 80% - 100%)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Actuarial-Consultant--m-f-d--80----100--_R_372232) · 2 Locations · since 2026-12-18
+- 🆕 **Marriott International** — [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164448) · Haryana, India · since 2026-12-18
+- 🆕 **Marriott International** — [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164449) · Haryana, India · since 2026-12-18
 - 🆕 **Levi Strauss** — [Seasonal Store Sales Associate, Levi's®, Fashion Outlets of Chicago, Rosemont, IL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Fashion-Outlets-of-Chicago-Rosemont-IL-USA/Seasonal-Store-Sales-Associate--Levi-s---Fashion-Outlets-of-Chicago--Rosemont--IL_R-0161295) · since 2026-12-18
 - 🆕 **Levi Strauss** — [Sales Stylist / Verkäufer (m/w/d) in Teilzeit (20 Stunden)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-MUENCHEN-SENDLINGER-STRASSE-Muenchen-Germany/Sales-Stylist---Verkufer--m-w-d--in-Teilzeit--20-Stunden-_R-0161321) · since 2026-12-18
+- 🆕 **Levi Strauss** — [Part Time Sales Supervisor, Levis® West County Center, Saint Louis, MO.](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Des-Peres-MO-West-County-Center/Part-Time-Sales-Supervisor--Levis--West-County-Center--Saint-Louis--MO_R-0161328) · since 2026-12-18
 - 🆕 **Kotak Mahindra Bank** — [Team Sales Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281206) · Ahmedabad, Gujarat, India · since 2026-12-18
 - 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager-Business Banking_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281208) · Delhi, India · since 2026-12-18
 - 🆕 **Kotak Mahindra Bank** — [Relationship Manager_Vishwas-Sales_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281209) · Ahmedabad, Gujarat, India · since 2026-12-18
@@ -45,13 +49,22 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281265) · Mumbai, Maharashtra, India · since 2026-12-18
 - 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales-Sales_Dantewada](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281270) · Chhattisgarh, India · since 2026-12-18
 - 🆕 **Kotak Mahindra Bank** — [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Alwar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281276) · Alwar, Rajasthan, India · since 2026-12-18
-- 🆕 **Hyatt** — [RVP Global Sales Americas, Global Enterprise & Transient (Remote)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/CHI015682?searchable=%5B%5D) · since 2026-12-18
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager-Sales-Sales](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/245674) · Maharashtra, India · since 2026-12-18
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412_2066_1094962](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/270201) · Maharashtra, India · since 2026-12-18
+- 🆕 **Kotak Mahindra Bank** — [Premier Acquisition Manager_Sales_0412__1012004](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281277) · Rajasthan, India · since 2026-12-18
+- 🆕 **Kotak Mahindra Bank** — [Operations Team Member_WBG OPERATIONS (OPS)_0180__1041108](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281292) · Ahmedabad, Gujarat, India · since 2026-12-18
 - 🆕 **Hyatt** — [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SAN036064?searchable=%5B%5D) · since 2026-12-18
-- 🆕 **Hyatt** — [Business Development - Corporate & Direct (Remote - Santo Domingo)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SAN036032?searchable=%5B%5D) · since 2026-12-18
-- 🆕 **Hyatt** — [Marketing Coordinator](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006532?searchable=%5B%5D) · since 2026-12-18
 - 🆕 **Hyatt** — [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/COL004807?searchable=%5B%5D) · since 2026-12-18
+- 🆕 **Hyatt** — [Business Development - Corporate & Direct (Remote - Santo Domingo)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SAN036032?searchable=%5B%5D) · since 2026-12-18
+- 🆕 **Hyatt** — [RVP Global Sales Americas, Global Enterprise & Transient (Remote)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/CHI015682?searchable=%5B%5D) · since 2026-12-18
+- 🆕 **Hyatt** — [Marketing Coordinator](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006532?searchable=%5B%5D) · since 2026-12-18
+- 🆕 **Hilton** — [Assistant Manager Sales](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235922) · Hyderabad, Telangana, India · since 2026-12-18
+- 🆕 **Hilton** — [Sales Manager](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235921) · Hyderabad, Telangana, India · since 2026-12-18
+- 🆕 **Genpact** — [Analyst, Domain Analytics, S&M 5A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-301-Silver-Metropolis-3Fl-Mumbai/Analyst--Domain-Analytics--S-M-5A_JR10041760) · 1401-GIPL: 301, Silver Metropolis, 3Fl, Mumbai · since 2026-12-18
 - 🆕 **GE Aerospace** — [Benefits Product Manager](https://geaerospace.wd5.myworkdayjobs.com/GE_ExternalSite/job/Remote/Benefits-Product-Manager_R5044711-1) · Remote · since 2026-12-18
 - 🆕 **Expedia Group** — [Account Segmentation & Resouce Planning Manager, Advertising](https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Account-Segmentation---Resouce-Planning-Manager--Advertising_R-111994) · 2 Locations · since 2026-12-18
+- 🆕 **Amazon** — [Area Manager](https://www.amazon.jobs/en/jobs/10632928/area-manager) · Gurugram, Haryana, IND · since 2026-12-18
+- 🆕 **Amazon** — [Data Center Technician (DCO), Data Center Operations](https://www.amazon.jobs/en/jobs/10626521/data-center-technician-dco-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-12-18
 - 🆕 **Agoda** — [HR Operations Specialist (Cairo-based, 12-month contract) People and Organization Development Cairo, Egypt](https://careersatagoda.com/job/8280949-hr-operations-specialist-cairo-based-12-month-contract/) · since 2026-12-18
 - 🆕 **Agoda** — [Partnership Manager, Strategic Partnerships (Shanghai Based) Rocket Travel - Partnerships Shanghai, China](https://careersatagoda.com/job/8404854-partnership-manager-strategic-partnerships-shanghai-based/) · since 2026-12-18
 - 🆕 **ZS Associates** — [AI Engineering Consultant](https://jobs.zs.com/all/jobs/93330?lang=en-us) · since 2026-12-17
@@ -506,7 +519,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🎓 **Paytm** — [Relationship Manager - Field Sales (PIBL)](https://jobs.lever.co/paytm/dbe8bea9-f0bd-4ab3-a403-97828bcff9a3) · Noida, Uttar Pradesh · since 2026-11-29
 - 🎓 **L'Oréal** — [L'Oréal SeedZ Management Trainee Programme](https://careers.loreal.com/en/loreal-seedz-management-trainee-programme) · since 2026-11-29
 
-## 🔎 Check these yourself (57)
+## 🔎 Check these yourself (60)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
@@ -524,6 +537,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **BNP Paribas** (Banking, Financial Services & Insurance) — _blocks automated visitors_ — [Careers page](https://group.bnpparibas/en/careers/all-job-offers) · [Google](https://www.google.com/search?q=BNP+Paribas+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=BNP+Paribas&location=India)
 - **BP** (Auto, Manufacturing, Energy & Conglomerates) — _too many requests_ — [Careers page](https://www.bp.com/en/global/corporate/careers.html) · [Google](https://www.google.com/search?q=BP+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=BP&location=India)
 - **Cleartrip** (Hospitality, Food Service & Travel) — _blocks automated visitors_ — [Careers page](https://www.cleartrip.com/careers) · [Google](https://www.google.com/search?q=Cleartrip+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cleartrip&location=India)
+- **Coca-Cola** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.coca-colacompany.com/) · [Google](https://www.google.com/search?q=Coca-Cola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Coca-Cola&location=India)
 - **Cummins** (Auto, Manufacturing, Energy & Conglomerates) — _blocks automated visitors_ — [Careers page](https://careers.cummins.com/) · [Google](https://www.google.com/search?q=Cummins+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Cummins&location=India)
 - **Deloitte India** — [Google](https://www.google.com/search?q=Deloitte+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Deloitte+India&location=India)
 - **Dentsu** (Media & Advertising) — _too many requests_ — [Careers page](https://www.dentsu.com/careers) · [Google](https://www.google.com/search?q=Dentsu+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dentsu&location=India)
@@ -531,6 +545,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Diageo India** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.diageo.com/en/careers) · [Google](https://www.google.com/search?q=Diageo+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Diageo+India&location=India)
 - **Dream Sports (Dream11)** (Technology & Internet) — _careers page not found_ — [Careers page](https://www.dreamsports.group/careers/) · [Google](https://www.google.com/search?q=Dream+Sports+%28Dream11%29+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Dream+Sports+%28Dream11%29&location=India)
 - **Four Seasons** (Hospitality, Food Service & Travel) — _too many requests_ — [Careers page](https://careers.fourseasons.com/us/en/search-results) · [Google](https://www.google.com/search?q=Four+Seasons+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Four+Seasons&location=India)
+- **GSK** (Pharma & Healthcare) — _too many requests_ — [Careers page](https://jobs.gsk.com/) · [Google](https://www.google.com/search?q=GSK+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=GSK&location=India)
 - **H&M** (Retail, Fashion & E-commerce) — _blocks automated visitors_ — [Careers page](https://career.hm.com/) · [Google](https://www.google.com/search?q=H%26M+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=H%26M&location=India)
 - **Havells** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.havells.com/en/discover-havells/careers.html) · [Google](https://www.google.com/search?q=Havells+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Havells&location=India)
 - **HDFC Life** (Banking, Financial Services & Insurance) — _careers page not found_ — [Careers page](https://www.hdfclife.com/careers) · [Google](https://www.google.com/search?q=HDFC+Life+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=HDFC+Life&location=India)
@@ -548,6 +563,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Mars** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://careers.mars.com/) · [Google](https://www.google.com/search?q=Mars+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Mars&location=India)
 - **McKinsey & Company** (Consulting & Professional Services) — _couldn't open the site_ — [Careers page](https://www.mckinsey.com/careers/search-jobs) · [Google](https://www.google.com/search?q=McKinsey+%26+Company+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=McKinsey+%26+Company&location=India)
 - **Nestlé India** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nestle.in/jobs) · [Google](https://www.google.com/search?q=Nestl%C3%A9+India+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nestl%C3%A9+India&location=India)
+- **Nike** (Retail, Fashion & E-commerce) — _too many requests_ — [Careers page](https://careers.nike.com/) · [Google](https://www.google.com/search?q=Nike+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nike&location=India)
 - **Nykaa** (FMCG & Consumer Goods) — _blocks automated visitors_ — [Careers page](https://www.nykaa.com/careers) · [Google](https://www.google.com/search?q=Nykaa+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Nykaa&location=India)
 - **Ola** (Technology & Internet) — _blocks automated visitors_ — [Careers page](https://www.olacabs.com/careers) · [Google](https://www.google.com/search?q=Ola+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Ola&location=India)
 - **Pernod Ricard** (FMCG & Consumer Goods) — _too many requests_ — [Careers page](https://www.pernod-ricard.com/en/careers) · [Google](https://www.google.com/search?q=Pernod+Ricard+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Pernod+Ricard&location=India)
@@ -622,7 +638,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Sales & Marketing](https://careers.rolls-royce.com/en/professionals/sales-and-marketing) · since 2026-11-29
 - [Sales](https://careers.rolls-royce.com/en/jobs?department=Customer+Management) · since 2026-11-29
 
-## Banking, Financial Services & Insurance (338)
+## Banking, Financial Services & Insurance (342)
 
 ### JPMorgan Chase (6)
 
@@ -633,7 +649,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Product Manager](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816523) · Hyderabad, Telangana, India · since 2026-12-15
 - 🆕 [Markets - Futures & Options Execution - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817297) · Mumbai, Maharashtra, India · since 2026-12-15
 
-### Kotak Mahindra Bank (317)
+### Kotak Mahindra Bank (321)
 
 - 🆕 [Team Sales Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)-Marketing Branches Operations_Ahmedabad](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281206) · Ahmedabad, Gujarat, India · since 2026-12-18
 - 🆕 [Premier Acquisition Manager-Business Banking_Sales-Sales_New Delhi](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281208) · Delhi, India · since 2026-12-18
@@ -667,6 +683,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Acquisition Manager_Sales-Sales_Mumbai](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281265) · Mumbai, Maharashtra, India · since 2026-12-18
 - 🆕 [Acquisition Manager_Sales-Sales_Dantewada](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281270) · Chhattisgarh, India · since 2026-12-18
 - 🆕 [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Alwar](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281276) · Alwar, Rajasthan, India · since 2026-12-18
+- 🆕 [Acquisition Manager-Sales-Sales](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/245674) · Maharashtra, India · since 2026-12-18
+- 🆕 [Premier Acquisition Manager_Sales_0412_2066_1094962](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/270201) · Maharashtra, India · since 2026-12-18
+- 🆕 [Premier Acquisition Manager_Sales_0412__1012004](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281277) · Rajasthan, India · since 2026-12-18
+- 🆕 [Operations Team Member_WBG OPERATIONS (OPS)_0180__1041108](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281292) · Ahmedabad, Gujarat, India · since 2026-12-18
 - 🆕 [Sales Executive_Vishwas_0412_0697_1100281](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/273404) · Jalgaon, Maharashtra, India · since 2026-12-17
 - 🆕 [Gold Loan Relationship Officer_Loans Against Gold-Marketing Branches Operations_Cuddalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280925) · Tamil Nadu, India · since 2026-12-17
 - 🆕 [Operations Team Member_WBG Operations (Ops)-Customer Service Desk_Bangalore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/280926) · Bangalore, Karnataka, India · since 2026-12-17
@@ -977,7 +997,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🆕 [Client Consulting Analyst(Data Science exp in Portfolio Analytics mandate)](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Portfolio-Specialist_REF089167W) · IN - Bengaluru, India · since 2026-12-15
 - [Manager - Card Portfolio Optimization Consulting, VCA X](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090510W-1) · IN - Bengaluru, India · since 2026-12-03
 
-## Consulting & Professional Services (244)
+## Consulting & Professional Services (245)
 
 ### Accenture (14)
 
@@ -1044,8 +1064,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Business Development Executive (Mid-Size Enterprise), Gartner for Legal, Risk and Compliance Leaders](https://jobs.gartner.com/jobs/job/115916-business-development-executive-mid-size-enterprise-gartner-for-legal-risk-and-compliance-leaders/) · since 2026-11-29
 - [Business Development Executive (Mid-Size Enterprise), Gartner for CFOs and Finance Leaders](https://jobs.gartner.com/jobs/job/115253-business-development-executive-mid-size-enterprise-gartner-for-cfos-and-finance-leaders/) · since 2026-11-29
 
-### Genpact (15)
+### Genpact (16)
 
+- 🆕 [Analyst, Domain Analytics, S&M 5A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-301-Silver-Metropolis-3Fl-Mumbai/Analyst--Domain-Analytics--S-M-5A_JR10041760) · 1401-GIPL: 301, Silver Metropolis, 3Fl, Mumbai · since 2026-12-18
 - 🆕 [Business Analyst 4A](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-14-45-Uppal-LR-STPI-Hyderabad/Business-Analyst-4A_JR10017604) · 1401-G-India: 14-45, Uppal L&R, STPI, Hyderabad · since 2026-12-17
 - 🆕 [Product Manager 4D](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Product-Manager-4D_JR10020038) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-17
 - 🆕 [Analyst, Domain Analytics, FCRM 5B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-G-India-INFOSPACE-IT-PARK-TOWER--4-JHARSA-Gurgaon/Analyst--Domain-Analytics--FCRM-5B_JR10041529) · 1401-G-India: INFOSPACE IT PARK, TOWER -4, JHARSA, Gurgaon · since 2026-12-17
@@ -1237,10 +1258,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Oliver Wyman (7)
 
-- 🆕 [People and Investments Sales Enablement – Pursuit Leader](https://mmc.wd1.myworkdayjobs.com/MMC/job/Sydney---Barangaroo/People-and-Investments-Sales-Enablement---IMPACT-Bid-Leader_R_366999) · 2 Locations · since 2026-12-18
-- 🆕 [Actuarial Consultant (m/f/d, 80% - 100%)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Actuarial-Consultant--m-f-d--80----100--_R_372232) · 2 Locations · since 2026-12-18
 - 🆕 [Strategic Placement Leader Haftpflicht (m/w/d)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Stuttgart---Calwer/Strategic-Placement-Leader-Haftpflicht--m-w-d--_R_365738) · 10 Locations · since 2026-12-18
 - 🆕 [Strategic Placement Leader Technische Versicherungen (m/w/d)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Dsseldorf---Carl-Theodor/Strategic-Placement-Leader-Technische-Versicherungen--m-w-d--_R_365740) · 9 Locations · since 2026-12-18
+- 🆕 [People and Investments Sales Enablement – Pursuit Leader](https://mmc.wd1.myworkdayjobs.com/MMC/job/Sydney---Barangaroo/People-and-Investments-Sales-Enablement---IMPACT-Bid-Leader_R_366999) · 2 Locations · since 2026-12-18
+- 🆕 [Actuarial Consultant (m/f/d, 80% - 100%)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Zurich---Lowenstrasse/Actuarial-Consultant--m-f-d--80----100--_R_372232) · 2 Locations · since 2026-12-18
 - 🆕 [Client Service and Sales Specialist](https://mmc.wd1.myworkdayjobs.com/MMC/job/Houston---Dallas/Senior-Client-Account-Representative_R_372556) · 11 Locations · since 2026-12-17
 - 🆕 [Risk Transfer Consultant](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---Tower-Place-West/Risk-Transfer-Consultant_R_354355-2) · 3 Locations · since 2026-12-16
 - 🆕 [Consultant - Risk Consulting](https://mmc.wd1.myworkdayjobs.com/MMC/job/Sydney---Barangaroo/Consultant---Risk-Consulting_R_358498) · 2 Locations · since 2026-12-16
@@ -1341,7 +1362,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Apply Now TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/apply?jobSeqNo=TVPTITINP101162ENIN) · since 2026-11-29
 - [TEAL - Business Analyst (IT)](https://careers.titan.in/in/en/job/P-101162/TEAL-Business-Analyst-IT) · since 2026-11-29
 
-## Hospitality, Food Service & Travel (56)
+## Hospitality, Food Service & Travel (60)
 
 ### Accor (5)
 
@@ -1375,24 +1396,28 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Consumer Insights Manager](https://expedia.wd108.myworkdayjobs.com/search/job/Austin-Domain-11---HomeAway/Consumer-Insights-Manager_R-111164) · 2 Locations · since 2026-11-30
 - [Strategic Initiative Manager](https://expedia.wd108.myworkdayjobs.com/search/job/USA---Illinois---Chicago/Strategic-Initiative-Manager_R-111167) · 3 Locations · since 2026-11-29
 
-### Hilton (1)
+### Hilton (3)
 
+- 🆕 [Assistant Manager Sales](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235922) · Hyderabad, Telangana, India · since 2026-12-18
+- 🆕 [Sales Manager](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235921) · Hyderabad, Telangana, India · since 2026-12-18
 - [Sales Coordinator - Conrad Indianapolis](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235265) · Indianapolis, IN, United States · since 2026-12-14
 
 ### Hyatt (9)
 
-- 🆕 [RVP Global Sales Americas, Global Enterprise & Transient (Remote)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/CHI015682?searchable=%5B%5D) · since 2026-12-18
 - 🆕 [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SAN036064?searchable=%5B%5D) · since 2026-12-18
-- 🆕 [Business Development - Corporate & Direct (Remote - Santo Domingo)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SAN036032?searchable=%5B%5D) · since 2026-12-18
-- 🆕 [Marketing Coordinator](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006532?searchable=%5B%5D) · since 2026-12-18
 - 🆕 [Event Planning Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/COL004807?searchable=%5B%5D) · since 2026-12-18
+- 🆕 [Business Development - Corporate & Direct (Remote - Santo Domingo)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SAN036032?searchable=%5B%5D) · since 2026-12-18
+- 🆕 [RVP Global Sales Americas, Global Enterprise & Transient (Remote)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/CHI015682?searchable=%5B%5D) · since 2026-12-18
+- 🆕 [Marketing Coordinator](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SCO006532?searchable=%5B%5D) · since 2026-12-18
 - 🆕 [RVP Strategic Performance - Luxury (Field Operations) (Remote)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/CHI015698?searchable=%5B%5D) · since 2026-12-16
 - 🆕 [Group Sales Manager](https://careers.hyatt.com/en-US/careers/jobdetails/10780/CAR005907?searchable=%5B%5D) · since 2026-12-16
 - 🆕 [Business Development – Tour Operators (Remote - Santo Domingo)](https://careers.hyatt.com/en-US/careers/jobdetails/10780/SAN036031?searchable=%5B%5D) · since 2026-12-16
 - 🆕 [Sales Manager (Based in Ho Chi Minh City)](https://careers.hyatt.com/en-US/careers/jobdetails/10880/PHU000527?searchable=%5B%5D) · since 2026-12-16
 
-### Marriott International (18)
+### Marriott International (20)
 
+- 🆕 [Sales Manager](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164448) · Haryana, India · since 2026-12-18
+- 🆕 [Sales Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164449) · Haryana, India · since 2026-12-18
 - 🆕 [Channel Operations Support Coordinator](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163926) · Gurgaon, Haryana, India · since 2026-12-17
 - 🆕 [Marketing Executive](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163964) · Bangalore, Karnataka, India · since 2026-12-17
 - 🆕 [Sales Manager - Delhi Based](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26164108) · Goa, India · since 2026-12-17
@@ -1450,7 +1475,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - [RE & Operations - Service Owner - Network](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Bengaluru-Luxor-North-Tower/RE---Operations---Service-Owner---Network_449167-1) · Bengaluru Luxor North Tower · since 2026-11-30
 
-## Retail, Fashion & E-commerce (139)
+## Retail, Fashion & E-commerce (141)
 
 ### Adidas (5)
 
@@ -1460,7 +1485,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Strategy](https://careers.adidas-group.com/teams/growers/strategy?locale=en) · since 2026-11-29
 - [Marketing & Communications](https://careers.adidas-group.com/teams/makers/marketing-communications?locale=en) · since 2026-11-29
 
-### Amazon (97)
+### Amazon (99)
 
 - 🎓 [Procurement Executive, 3P QC Procurement](https://www.amazon.jobs/en/jobs/10627764/procurement-executive-3p-qc-procurement) · Bengaluru, Karnataka, IND · since 2026-12-14
 - 🎓 [Investigation Specialist-FR, Amazon Business Biz Operations (AbbizOps)](https://www.amazon.jobs/en/jobs/10620849/investigation-specialist-fr-amazon-business-biz-operations-abbizops) · Bengaluru, Karnataka, IND · since 2026-12-04
@@ -1480,6 +1505,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620865/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🎓 [Investigation Specialist-IT, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620866/investigation-specialist-it-psme-abbo-verification-operations-variable) · Bengaluru, Karnataka, IND · since 2026-12-04
 - 🎓 [Investigation Specialist-DE, PSME ABBO Verification Operations-Variable](https://www.amazon.jobs/en/jobs/10620874/investigation-specialist-de-psme-abbo-verification-operations-variable) · Hyderabad, Telangana, IND · since 2026-12-04
+- 🆕 [Area Manager](https://www.amazon.jobs/en/jobs/10632928/area-manager) · Gurugram, Haryana, IND · since 2026-12-18
+- 🆕 [Data Center Technician (DCO), Data Center Operations](https://www.amazon.jobs/en/jobs/10626521/data-center-technician-dco-data-center-operations) · Mumbai, Maharashtra, IND · since 2026-12-18
 - 🆕 [Data Center Engineering Operations (DCEO) Engineer, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631740/data-center-engineering-operations-dceo-engineer-bom-infraops) · Mumbai, Maharashtra, IND · since 2026-12-17
 - 🆕 [Data Center Engineering Operations engineer, BOM Infraops](https://www.amazon.jobs/en/jobs/10631741/data-center-engineering-operations-engineer-bom-infraops) · Mumbai, Maharashtra, IND · since 2026-12-17
 - 🆕 [DCEO Engineer, DCEO, BOM InfraOps](https://www.amazon.jobs/en/jobs/10631743/dceo-engineer-dceo-bom-infraops) · Mumbai, Maharashtra, IND · since 2026-12-17
@@ -1579,9 +1606,9 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Levi Strauss (19)
 
-- 🆕 [Part Time Sales Supervisor, Levis® West County Center, Saint Louis, MO.](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Des-Peres-MO-West-County-Center/Part-Time-Sales-Supervisor--Levis--West-County-Center--Saint-Louis--MO_R-0161328) · since 2026-12-18
 - 🆕 [Seasonal Store Sales Associate, Levi's®, Fashion Outlets of Chicago, Rosemont, IL](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Fashion-Outlets-of-Chicago-Rosemont-IL-USA/Seasonal-Store-Sales-Associate--Levi-s---Fashion-Outlets-of-Chicago--Rosemont--IL_R-0161295) · since 2026-12-18
 - 🆕 [Sales Stylist / Verkäufer (m/w/d) in Teilzeit (20 Stunden)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-MUENCHEN-SENDLINGER-STRASSE-Muenchen-Germany/Sales-Stylist---Verkufer--m-w-d--in-Teilzeit--20-Stunden-_R-0161321) · since 2026-12-18
+- 🆕 [Part Time Sales Supervisor, Levis® West County Center, Saint Louis, MO.](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Des-Peres-MO-West-County-Center/Part-Time-Sales-Supervisor--Levis--West-County-Center--Saint-Louis--MO_R-0161328) · since 2026-12-18
 - 🆕 [Sales Associate](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Opry-Mills-Nashville-TN-USA/Sales-Associate_R-0161298) · since 2026-12-17
 - 🆕 [SALES STYLIST 40H (SUSTITUCIÓN BAJA POR EMBARAZO)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/LS-ECI-MADRID-GOYA-Madrid-Spain/SALES-STYLIST-40H--SUSTITUCIN-BAJA-POR-EMBARAZO-_R-0161311) · since 2026-12-17
 - 🆕 [Sales Stylist- 16 Hours (Fully Flex)](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Solihull-West-Midlands-United-Kingdom/Sales-Stylist--16-Hours--Fully-Flex-_R-0161323-1) · since 2026-12-17
@@ -1621,7 +1648,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 - [Supply Chain & Transportation](https://careers.walmart.com/content/careers/us/en/home/careers-areas/supply-chain-and-transportation) · since 2026-11-29
 
-## Technology & Internet (153)
+## Technology & Internet (155)
 
 ### Adobe (4)
 
@@ -1804,8 +1831,10 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Managed Services Consultant - CCaaS](https://sprinklr.wd1.myworkdayjobs.com/careers/job/United-Kingdom---London/Managed-Services-Consultant---CCaaS_113276-JOB) · 2 Locations · since 2026-12-03
 - [Strategic Account Executive](https://sprinklr.wd1.myworkdayjobs.com/careers/job/United-States---Pennsylvania---Remote/Strategic-Account-Executive_113622-JOB) · 3 Locations · since 2026-12-03
 
-### Uber (5)
+### Uber (7)
 
+- 🆕 [Program Manager, Product Rollouts](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/306028) · Bengaluru, Karnataka, India · since 2026-12-18
+- 🆕 [Group Product Operations Manager - Product](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/306245) · Bengaluru, Karnataka, India · since 2026-12-18
 - 🆕 [Program Manager I, Tech](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305809) · Bengaluru, Karnataka, India · since 2026-12-17
 - 🆕 [Business Development Representative - ADS](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/305373) · Mumbai, Maharashtra, India · since 2026-12-15
 - 🆕 [Oracle Functional Consultant - Finance](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/306273) · Hyderabad, Telangana, India · since 2026-12-15
