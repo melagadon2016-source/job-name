@@ -1,24 +1,31 @@
 # Job Radar — open jobs matching your filters
 
-Updated 2026-12-19 · **930 jobs** at 71 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
+Updated 2026-12-19 · **937 jobs** at 71 companies · 🆕 = found in the last 3 days · 🎓 = says fresher / trainee / graduate / entry-level.
 
 Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city or role.
 
-## 🆕 New in the last 3 days (430)
+## 🆕 New in the last 3 days (437)
 
-- 🆕 **NielsenIQ** — [Client Manager - Insights and Analytics](https://jobs.smartrecruiters.com/NielsenIQ/744000167967139) · Illinois, IL, United States (Remote) · since 2026-12-19
 - 🆕 **NielsenIQ** — [Campaign Planning Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000167953509) · New York, NY, United States (Remote) · since 2026-12-19
+- 🆕 **NielsenIQ** — [Client Manager - Insights and Analytics](https://jobs.smartrecruiters.com/NielsenIQ/744000167967139) · Illinois, IL, United States (Remote) · since 2026-12-19
 - 🆕 **Kotak Mahindra Bank** — [Operations Team Leader_Liability Operations_0160_5031_1062960](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/269972) · Uttar Pradesh, India · since 2026-12-19
+- 🆕 **Kotak Mahindra Bank** — [Regional Sales Manager_Personal Loan_0412__1086787_HRR](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281397) · Mumbai, Maharashtra, India · since 2026-12-19
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager_Sales_0412__1000018](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281623) · Madhya Pradesh, India · since 2026-12-19
+- 🆕 **Kotak Mahindra Bank** — [Sales Manager_Personal Loan_0412__1019477](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281624) · Kolkata, West Bengal, India · since 2026-12-19
+- 🆕 **Kotak Mahindra Bank** — [Sales Manager_CREDIT CARD_0444__1071212](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281625) · Kolkata, West Bengal, India · since 2026-12-19
+- 🆕 **Kotak Mahindra Bank** — [Sales Manager_CREDIT CARD_0444__1076707](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281626) · Kolkata, West Bengal, India · since 2026-12-19
+- 🆕 **Kotak Mahindra Bank** — [Team Sales Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)_0436__1065964](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281628) · Rajasthan, India · since 2026-12-19
+- 🆕 **Kotak Mahindra Bank** — [Acquisition Manager-Business Banking_Sales_0412__1092289](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281635) · Coimbatore, Tamil Nadu, India · since 2026-12-19
 - 🆕 **Genpact** — [Specialist - SCM - Logistics Support 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Specialist---SCM---Logistics-Support-4B_JR10037782) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-19
 - 🆕 **Genpact** — [Specialist - Procurement 4B](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/1401-GIPL-Prestige-Technology-Park-IV-Bangalore/Specialist---Procurement-4B_JR10037801) · 1401-GIPL: Prestige Technology Park IV, Bangalore · since 2026-12-19
 - 🆕 **Freshworks** — [RVP Sales, Vertical Industry](https://jobs.smartrecruiters.com/Freshworks/744000167947439) · Chicago, Illinois, United States (Remote) · since 2026-12-19
+- 🆕 **Deloitte (USI, India offices)** — [Specialist Deputy Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Deputy-Manager/378892) · since 2026-12-19
+- 🆕 **Deloitte (USI, India offices)** — [Specialist Assistant Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Assistant-Manager/378891) · since 2026-12-19
 - 🆕 **Deloitte (USI, India offices)** — [Consulting-HC-IIO-AIS-Actuarial P&C-Consultant](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-HC-IIO-AIS-Actuarial-P-C-Sr-Consultant/379018) · since 2026-12-19
 - 🆕 **Deloitte (USI, India offices)** — [Firm Consultant, Cyber Engineering-AI Model Security Admin](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Cyber-Security-L35-AI-Model-Security-Admin/379007) · since 2026-12-19
 - 🆕 **Deloitte (USI, India offices)** — [Firm Consultant, Cyber Engineering- AI Gateway - Security Function, Cybersecurity Architecture (India)](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Cyber-Security-L35-AI-Gateway-Security-Function-Cybersecurity-Architecture/379006) · since 2026-12-19
-- 🆕 **Deloitte (USI, India offices)** — [Specialist Deputy Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Deputy-Manager/378892) · since 2026-12-19
-- 🆕 **Deloitte (USI, India offices)** — [Specialist Assistant Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Assistant-Manager/378891) · since 2026-12-19
-- 🆕 **Amazon** — [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics) · Hyderabad, Telangana, IND · since 2026-12-19
 - 🆕 🎓 **Amazon** — [Transportation Specialist, Quick Commerce, AmazonNowCO, RoW APEX](https://www.amazon.jobs/en/jobs/10616323/transportation-specialist-quick-commerce-amazonnowco-row-apex) · Hyderabad, Telangana, IND · since 2026-12-19
+- 🆕 **Amazon** — [System Development Engineer, Amazon Global Logistics](https://www.amazon.jobs/en/jobs/10633505/system-development-engineer-amazon-global-logistics) · Hyderabad, Telangana, IND · since 2026-12-19
 - 🆕 **Visa** — [Manager, Issuing Risk Solutions Sales](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Mumbai-India/Manager--Issuing-Risk-Solutions-Sales_REF091875W) · IN - Mumbai, India · since 2026-12-18
 - 🆕 **Uber** — [Program Manager, Product Rollouts](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/306028) · Bengaluru, Karnataka, India · since 2026-12-18
 - 🆕 **Uber** — [Group Product Operations Manager - Product](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/UberCareers/job/306245) · Bengaluru, Karnataka, India · since 2026-12-18
@@ -465,7 +472,7 @@ Tip: press Ctrl+F (or Find in page on your phone) to search for a company, city 
 - 🎓 **Paytm** — [Relationship Manager - Field Sales (PIBL)](https://jobs.lever.co/paytm/dbe8bea9-f0bd-4ab3-a403-97828bcff9a3) · Noida, Uttar Pradesh · since 2026-11-29
 - 🎓 **L'Oréal** — [L'Oréal SeedZ Management Trainee Programme](https://careers.loreal.com/en/loreal-seedz-management-trainee-programme) · since 2026-11-29
 
-## 🔎 Check these yourself (61)
+## 🔎 Check these yourself (62)
 
 Job Radar can't read these sites automatically (they block bots, or their page changed). Tap a link to see their openings. Tip: on LinkedIn, tap **Set alert** to get their new jobs by email.
 
@@ -473,6 +480,7 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - **Accenture** (Consulting & Professional Services) — _too many requests_ — [Careers page](https://www.accenture.com/in-en/careers/jobsearch) · [Google](https://www.google.com/search?q=Accenture+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Accenture&location=India)
 - **Adobe** (Technology & Internet) — _too many requests_ — [Careers page](https://careers.adobe.com/us/en/search-results) · [Google](https://www.google.com/search?q=Adobe+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Adobe&location=India)
 - **Air Works** (Aviation & Aerospace) — _couldn't open the site_ — [Careers page](https://www.airworks.in/careers) · [Google](https://www.google.com/search?q=Air+Works+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Air+Works&location=India)
+- **Airbus** (Aviation & Aerospace) — _too many requests_ — [Careers page](https://www.airbus.com/en/careers/search-and-apply) · [Google](https://www.google.com/search?q=Airbus+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Airbus&location=India)
 - **Akasa Air** (Aviation & Aerospace) — _blocks automated visitors_ — [Careers page](https://www.akasaair.com/careers) · [Google](https://www.google.com/search?q=Akasa+Air+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Akasa+Air&location=India)
 - **Alvarez & Marsal** (Consulting & Professional Services) — _blocks automated visitors_ — [Careers page](https://www.alvarezandmarsal.com/careers) · [Google](https://www.google.com/search?q=Alvarez+%26+Marsal+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Alvarez+%26+Marsal&location=India)
 - **Asian Paints** (FMCG & Consumer Goods) — _careers page not found_ — [Careers page](https://www.asianpaints.com/careers.html) · [Google](https://www.google.com/search?q=Asian+Paints+jobs+India) · [LinkedIn Jobs](https://www.linkedin.com/jobs/search/?keywords=Asian+Paints&location=India)
@@ -576,11 +584,18 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 - [Sales & Marketing](https://careers.rolls-royce.com/en/professionals/sales-and-marketing) · since 2026-11-29
 - [Sales](https://careers.rolls-royce.com/en/jobs?department=Customer+Management) · since 2026-11-29
 
-## Banking, Financial Services & Insurance (300)
+## Banking, Financial Services & Insurance (307)
 
-### Kotak Mahindra Bank (289)
+### Kotak Mahindra Bank (296)
 
 - 🆕 [Operations Team Leader_Liability Operations_0160_5031_1062960](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/269972) · Uttar Pradesh, India · since 2026-12-19
+- 🆕 [Regional Sales Manager_Personal Loan_0412__1086787_HRR](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281397) · Mumbai, Maharashtra, India · since 2026-12-19
+- 🆕 [Acquisition Manager_Sales_0412__1000018](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281623) · Madhya Pradesh, India · since 2026-12-19
+- 🆕 [Sales Manager_Personal Loan_0412__1019477](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281624) · Kolkata, West Bengal, India · since 2026-12-19
+- 🆕 [Sales Manager_CREDIT CARD_0444__1071212](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281625) · Kolkata, West Bengal, India · since 2026-12-19
+- 🆕 [Sales Manager_CREDIT CARD_0444__1076707](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281626) · Kolkata, West Bengal, India · since 2026-12-19
+- 🆕 [Team Sales Manager - Tractor and Crop Finance_Tractors and Farm Equipments (TFE)_0436__1065964](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281628) · Rajasthan, India · since 2026-12-19
+- 🆕 [Acquisition Manager-Business Banking_Sales_0412__1092289](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281635) · Coimbatore, Tamil Nadu, India · since 2026-12-19
 - 🆕 [Acquisition Manager-Sales-Sales](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/245674) · Maharashtra, India · since 2026-12-18
 - 🆕 [Relationship Manager_Mid Market-Sales_Coimbatore](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/258976) · Coimbatore, Tamil Nadu, India · since 2026-12-18
 - 🆕 [Premier Acquisition Manager - CASA_Sales_0412_5798_1094266](https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/269516) · Kanpur, Uttar Pradesh, India · since 2026-12-18
@@ -916,11 +931,11 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### Deloitte (USI, India offices) (14)
 
+- 🆕 [Specialist Deputy Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Deputy-Manager/378892) · since 2026-12-19
+- 🆕 [Specialist Assistant Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Assistant-Manager/378891) · since 2026-12-19
 - 🆕 [Consulting-HC-IIO-AIS-Actuarial P&C-Consultant](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Consulting-HC-IIO-AIS-Actuarial-P-C-Sr-Consultant/379018) · since 2026-12-19
 - 🆕 [Firm Consultant, Cyber Engineering-AI Model Security Admin](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Cyber-Security-L35-AI-Model-Security-Admin/379007) · since 2026-12-19
 - 🆕 [Firm Consultant, Cyber Engineering- AI Gateway - Security Function, Cybersecurity Architecture (India)](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH27-Cyber-Security-L35-AI-Gateway-Security-Function-Cybersecurity-Architecture/379006) · since 2026-12-19
-- 🆕 [Specialist Deputy Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Deputy-Manager/378892) · since 2026-12-19
-- 🆕 [Specialist Assistant Manager, Financial Planning and Analysis- Hyderabad](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Enabling-Areas-MF-NSE-Swiss-FP-A-Specialist-Assistant-Manager/378891) · since 2026-12-19
 - 🆕 [National-P&P- QA - Salesforce Engineer- Consultant-Re Engage](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Consulting-Services-National-P-P-QA-Salesforce-Engineer-Consultant-Re-Engage/378884) · since 2026-12-17
 - 🆕 [National-P&P- Salesforce Engineer- Consultant-Re Engage](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Consulting-Services-National-P-P-Salesforce-Engineer-Consultant-Re-Engage/378885) · since 2026-12-17
 - 🆕 [National-P&P- DevSecOps Engineer- Consultant-Re Engage](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Consulting-Services-National-P-P-DevSecOps-Engineer-Consultant-Re-Engage/378881) · since 2026-12-17
@@ -1122,8 +1137,8 @@ Job Radar can't read these sites automatically (they block bots, or their page c
 
 ### NielsenIQ (15)
 
-- 🆕 [Client Manager - Insights and Analytics](https://jobs.smartrecruiters.com/NielsenIQ/744000167967139) · Illinois, IL, United States (Remote) · since 2026-12-19
 - 🆕 [Campaign Planning Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000167953509) · New York, NY, United States (Remote) · since 2026-12-19
+- 🆕 [Client Manager - Insights and Analytics](https://jobs.smartrecruiters.com/NielsenIQ/744000167967139) · Illinois, IL, United States (Remote) · since 2026-12-19
 - 🆕 [Program Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000167815218) · Chennai, TN, India · since 2026-12-18
 - 🆕 [Campaign Planning Manager](https://jobs.smartrecruiters.com/NielsenIQ/744000167504139) · New York, NY, United States (Remote) · since 2026-12-17
 - 🆕 [Sales Coordinator, Financial Services Team](https://jobs.smartrecruiters.com/NielsenIQ/744000167654900) · Boston, MA, United States (Remote) · since 2026-12-17
