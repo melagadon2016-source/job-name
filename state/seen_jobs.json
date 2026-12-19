@@ -1043,7 +1043,7 @@
    "R166065": {
     "entry": false,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "2 Locations",
     "sector": "Technology & Internet",
     "title": "Procurement - Technology - Cloud Category Manager",
@@ -1061,7 +1061,7 @@
    "R171692": {
     "entry": false,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "2 Locations",
     "sector": "Technology & Internet",
     "title": "Group Manager, Global Customer Operations & Growth",
@@ -1088,7 +1088,7 @@
    "R173687": {
     "entry": false,
     "first_seen": "2026-11-30",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "3 Locations",
     "sector": "Technology & Internet",
     "title": "Solutions Consulting Manager",
@@ -1214,7 +1214,7 @@
    "R173917": {
     "entry": false,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "Remote India",
     "sector": "Technology & Internet",
     "title": "Sales & Solutions Specialist",
@@ -8425,7 +8425,7 @@
    "R5044620": {
     "entry": false,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "2 Locations",
     "sector": "Aviation & Aerospace",
     "title": "Engineering Operations Specialist \u2013 Civil Platforms",
@@ -8452,7 +8452,7 @@
    "R5044711": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "Remote",
     "sector": "Aviation & Aerospace",
     "title": "Benefits Product Manager",
@@ -12871,6 +12871,24 @@
     "title": "Data Scientist Associate - Payments Data & Analytics",
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790720"
    },
+   "210793061": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Bengaluru, Karnataka, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Quant Analytics Associate",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793061"
+   },
+   "210797881": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Associate - Transport Operations",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210797881"
+   },
    "210797911": {
     "entry": false,
     "first_seen": "2026-12-01",
@@ -13136,6 +13154,24 @@
     "sector": "Banking, Financial Services & Insurance",
     "title": "Markets - Futures & Options Execution - Analyst",
     "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817297"
+   },
+   "210818651": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Pune, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Corporate Payment Sales  - Associate, Pune Branch",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818651"
+   },
+   "210818664": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Associate - Strategic Analytics - Mumbai / Bengaluru 2027 ReEntry Program",
+    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818664"
    }
   },
   "JSW Group": {
@@ -15943,6 +15979,15 @@
     "sector": "Banking, Financial Services & Insurance",
     "title": "Assistant Product Sales Manager_BRANCH BANKING_0733_2579_1012404",
     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/271556"
+   },
+   "271590": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Relationship Manager_Digital Banking Kotak 811-Sales_Chhatrapati Sambhajinagar",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/271590"
    },
    "272097": {
     "entry": false,
@@ -28226,6 +28271,276 @@
     "sector": "Banking, Financial Services & Insurance",
     "title": "Acquisition Manager-Business Banking_Sales_0412__1092289",
     "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281635"
+   },
+   "281639": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Strategy Manager_CREDIT CARD_0233__1083510_HRR",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281639"
+   },
+   "281647": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Gujarat, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager-Business Banking_Sales_0412__1036160",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281647"
+   },
+   "281648": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Kerala, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager_Sales_0412__1009432",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281648"
+   },
+   "281651": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Gujarat, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager-Business Banking_Sales_0412__1036160",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281651"
+   },
+   "281654": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager_Sales_0412__1012200",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281654"
+   },
+   "281656": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Kerala, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager_Sales_0412__1032175",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281656"
+   },
+   "281658": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Karnataka, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Sales Manager_Personal Loan_0412__1024123",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281658"
+   },
+   "281659": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Gujarat, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Territory Sales Manager_LOANS AGAINST GOLD_0405__1046378_HRR",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281659"
+   },
+   "281663": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Area Sales Manager_Personal Loan_0412__1067140_HRR",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281663"
+   },
+   "281664": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Gujarat, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Acquisition Manager-Business Banking_Sales_0412__1104480",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281664"
+   },
+   "281665": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager_Sales_0412__1007111",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281665"
+   },
+   "281670": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Premier Acquisition Manager - CASA_Sales_0412__1009992",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281670"
+   },
+   "281671": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Acquisition Manager_Sales_0412__1014972",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281671"
+   },
+   "281681": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Mumbai, Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Product Manager-Government Business_TASC-Government Business_0408__1113792",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281681"
+   },
+   "281682": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Karnataka, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_WBG OPERATIONS (OPS)_0469__1051146",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281682"
+   },
+   "281683": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_WBG OPERATIONS (OPS)_0129__1091124",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281683"
+   },
+   "281685": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_WBG OPERATIONS (OPS)_0469__1044770",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281685"
+   },
+   "281686": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Chandigarh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_WBG OPERATIONS (OPS)_0469__1047671",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281686"
+   },
+   "281687": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Uttar Pradesh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_WBG OPERATIONS (OPS)_0469__1039986",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281687"
+   },
+   "281689": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Punjab, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Sales Manager_Personal Loan_0412__1085185",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281689"
+   },
+   "281690": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Punjab, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Sales Manager_Personal Loan_0412__1012150",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281690"
+   },
+   "281692": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Area Sales Manager - LAP_Loan Against Property_0412__1031493",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281692"
+   },
+   "281705": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Product Manager_HOUSING FINANCE_0408__1113361",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281705"
+   },
+   "281707": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Product Manager_Small Business Enterprise_0650__1024313",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281707"
+   },
+   "281710": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Regional Sales Manager_Vishwas_0412__1057076_HRR",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281710"
+   },
+   "281717": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Regional Sales Manager_Vishwas_0412__1039345_HRR",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281717"
+   },
+   "281724": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Karnataka, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_OPS_0195__1002542",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281724"
+   },
+   "281725": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_OPS_0106__1049042",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281725"
+   },
+   "281726": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Chandigarh, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_AFD SERVICES_0117__1066785",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281726"
+   },
+   "281727": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "Maharashtra, India",
+    "sector": "Banking, Financial Services & Insurance",
+    "title": "Operations Team Member_OPS_0106__1041064",
+    "url": "https://hcbt.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/281727"
    }
   },
   "Kuehne+Nagel": {
@@ -28344,7 +28659,7 @@
    "R-0154944": {
     "entry": false,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Levi's x John Lewis at Cheadle branch -  40 Hours Sales rep",
@@ -28353,7 +28668,7 @@
    "R-0154945": {
     "entry": false,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Levi's x John Lewis at Cribbs branch -  40 Hours Sales rep",
@@ -28371,7 +28686,7 @@
    "R-0155834": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Beyond Yoga Part Time Sales Stylist",
@@ -28424,7 +28739,7 @@
    "R-0160359": {
     "entry": false,
     "first_seen": "2026-11-29",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Sales Associate, Levi's\u00ae, St. Louis Premium Outlets, Chesterfield, MO",
@@ -28504,7 +28819,7 @@
    "R-0160573": {
     "entry": false,
     "first_seen": "2026-12-03",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Engineer II Supply Chain Technology",
@@ -28864,6 +29179,15 @@
     "title": "Sales Stylist - Contratto a chiamata",
     "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/LFO-CASTELROMANO-DESIGNER-OUTLET-Castel-Romano-Italy/Sales-Stylist---Contratto-a-chiamata_R-0161130"
    },
+   "R-0161141": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Sales Representative Au\u00dfendienst (m/w/d) Region Rhein-Main Gebiet, \u00d6sterreich und Osteuropa",
+    "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Offenbach-Germany/Sales-Representative-Auendienst--m-w-d--Region-Rhein-Main-Gebiet--sterreich-und-Osteuropa_R-0161141"
+   },
    "R-0161155": {
     "entry": false,
     "first_seen": "2026-12-11",
@@ -28957,7 +29281,7 @@
    "R-0161295": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Seasonal Store Sales Associate, Levi's\u00ae, Fashion Outlets of Chicago, Rosemont, IL",
@@ -28975,7 +29299,7 @@
    "R-0161311": {
     "entry": false,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "SALES STYLIST 40H (SUSTITUCI\u00d3N BAJA POR EMBARAZO)",
@@ -28984,7 +29308,7 @@
    "R-0161321": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Sales Stylist / Verk\u00e4ufer (m/w/d) in Teilzeit (20 Stunden)",
@@ -28993,7 +29317,7 @@
    "R-0161323": {
     "entry": false,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Sales Stylist- 16 Hours (Fully Flex)",
@@ -29002,7 +29326,7 @@
    "R-0161325": {
     "entry": false,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "SALES STYLIST 30H - LS ECI FUENGIROLA COSTA MIJAS",
@@ -29011,11 +29335,20 @@
    "R-0161328": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "",
     "sector": "Retail, Fashion & E-commerce",
     "title": "Part Time Sales Supervisor, Levis\u00ae West County Center, Saint Louis, MO.",
     "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Des-Peres-MO-West-County-Center/Part-Time-Sales-Supervisor--Levis--West-County-Center--Saint-Louis--MO_R-0161328"
+   },
+   "R-0161354": {
+    "entry": false,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "location": "",
+    "sector": "Retail, Fashion & E-commerce",
+    "title": "Sales Stylist-2",
+    "url": "https://levistraussandco.wd5.myworkdayjobs.com/External/job/Tucson-AZ-USA/Sales-Stylist-2_R-0161354"
    }
   },
   "Lowe's India": {
@@ -30249,7 +30582,7 @@
    "R-287211": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "2 Locations",
     "sector": "Banking, Financial Services & Insurance",
     "title": "Manager, Insights and Analytics Products LAC",
@@ -30444,7 +30777,7 @@
    "R-296920": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "6 Locations",
     "sector": "Banking, Financial Services & Insurance",
     "title": "Account Executive - Services, Business Development (Travel, Sports, and Entertainment)",
@@ -31260,7 +31593,7 @@
    "R_366999": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "2 Locations",
     "sector": "Consulting & Professional Services",
     "title": "People and Investments Sales Enablement \u2013 Pursuit Leader",
@@ -34473,7 +34806,7 @@
    "REF091875W": {
     "entry": false,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "location": "IN - Mumbai, India",
     "sector": "Banking, Financial Services & Insurance",
     "title": "Manager, Issuing Risk Solutions Sales",
@@ -34925,7 +35258,6 @@
   "3M": "blocks automated visitors",
   "Abbott": "too many requests",
   "Accenture": "too many requests",
-  "Adobe": "too many requests",
   "Air Works": "couldn't open the site",
   "Airbus": "too many requests",
   "Akasa Air": "blocks automated visitors",
@@ -34946,7 +35278,6 @@
   "Diageo India": "too many requests",
   "Four Seasons": "too many requests",
   "Fractal Analytics": "too many requests",
-  "GE Aerospace": "too many requests",
   "GE HealthCare": "too many requests",
   "GSK": "too many requests",
   "H&M": "blocks automated visitors",
@@ -34959,28 +35290,26 @@
   "IBM": "job list not found",
   "IHG Hotels & Resorts": "blocks automated visitors",
   "Infosys": "blocks automated visitors",
-  "JPMorgan Chase": "couldn't open the site",
   "Jubilant FoodWorks (Domino's)": "blocks automated visitors",
   "Kenvue": "too many requests",
   "Kimberly-Clark": "blocks automated visitors",
   "Larsen & Toubro": "careers page not found",
   "Lenskart": "careers page not found",
-  "Levi Strauss": "too many requests",
   "Mars": "too many requests",
-  "Mastercard": "too many requests",
   "McKinsey & Company": "couldn't open the site",
   "Nestl\u00e9 India": "blocks automated visitors",
   "Nike": "too many requests",
   "Nykaa": "blocks automated visitors",
   "Ola": "blocks automated visitors",
-  "Oliver Wyman": "too many requests",
   "PepsiCo": "couldn't open the site",
   "Pernod Ricard": "too many requests",
   "Pfizer": "blocks automated visitors",
   "Philips": "too many requests",
   "Procter & Gamble": "too many requests",
+  "PwC India": "job list not found",
   "RTX (Collins, Pratt & Whitney)": "blocks automated visitors",
   "Radisson Hotel Group": "blocks automated visitors",
+  "Roland Berger": "job list not found",
   "Royal Enfield": "couldn't open the site",
   "S&P Global": "blocks automated visitors",
   "Safran": "blocks automated visitors",
@@ -34994,90 +35323,86 @@
   "Tata Starbucks": "blocks automated visitors",
   "The Oberoi Group": "blocks automated visitors",
   "Vedanta": "careers page not found",
-  "Visa": "too many requests",
+  "ZS Associates": "job list not found",
   "Zerodha": "job list not found",
   "Zoho": "job list not found"
  },
  "failures": {
   "3M": 7,
-  "Abbott": 2,
-  "Accenture": 9,
-  "Adobe": 4,
+  "Abbott": 3,
+  "Accenture": 10,
   "Air Works": 76,
-  "Airbus": 3,
+  "Airbus": 4,
   "Akasa Air": 12,
-  "Alvarez & Marsal": 78,
+  "Alvarez & Marsal": 79,
   "Asian Paints": 21,
   "Ather Energy": 12,
   "BNP Paribas": 10,
-  "BP": 32,
-  "Barclays": 89,
+  "BP": 33,
+  "Barclays": 90,
   "Bharti Airtel": 9,
-  "Boeing": 6,
+  "Boeing": 7,
   "Booking.com": 1,
   "Cleartrip": 25,
-  "Coca-Cola": 2,
+  "Coca-Cola": 3,
   "Cummins": 7,
   "DP World": 2,
   "Deloitte India": 4,
-  "Dentsu": 14,
+  "Dentsu": 15,
   "Devyani International (KFC, Pizza Hut)": 26,
-  "Diageo India": 26,
-  "Four Seasons": 14,
-  "Fractal Analytics": 6,
-  "GE Aerospace": 6,
-  "GE HealthCare": 7,
-  "GSK": 2,
+  "Diageo India": 27,
+  "Four Seasons": 15,
+  "Fractal Analytics": 7,
+  "GE HealthCare": 8,
+  "GSK": 3,
   "H&M": 17,
   "HDFC Life": 11,
   "HSBC": 6,
   "Havells": 21,
-  "Hindustan Unilever / Unilever": 11,
+  "Hindustan Unilever / Unilever": 12,
   "Honasa Consumer (Mamaearth)": 21,
   "Hyundai Motor India": 9,
   "IBM": 1,
   "IHG Hotels & Resorts": 42,
   "Infosys": 77,
-  "JPMorgan Chase": 12,
   "Jubilant FoodWorks (Domino's)": 26,
-  "Kenvue": 2,
+  "Kenvue": 3,
   "Kimberly-Clark": 21,
   "Larsen & Toubro": 10,
   "Lenskart": 19,
-  "Levi Strauss": 6,
-  "Mars": 89,
-  "Mastercard": 2,
-  "McKinsey & Company": 95,
+  "Mars": 90,
+  "McKinsey & Company": 96,
   "Medtronic": 2,
   "Nestl\u00e9 India": 24,
-  "Nike": 2,
+  "Nike": 3,
   "Nykaa": 19,
   "Ola": 17,
-  "Oliver Wyman": 4,
   "PepsiCo": 1,
-  "Pernod Ricard": 2,
-  "Pfizer": 74,
-  "Philips": 7,
-  "Procter & Gamble": 4,
-  "RTX (Collins, Pratt & Whitney)": 48,
+  "Pernod Ricard": 3,
+  "Pfizer": 75,
+  "Philips": 8,
+  "Procter & Gamble": 5,
+  "PwC India": 1,
+  "RTX (Collins, Pratt & Whitney)": 49,
   "Radisson Hotel Group": 42,
+  "Roland Berger": 1,
   "Royal Enfield": 7,
-  "S&P Global": 11,
+  "S&P Global": 12,
   "Safran": 1,
-  "Samsung India": 28,
-  "Shell": 16,
+  "Samsung India": 29,
+  "Shell": 17,
   "Sodexo": 4,
   "SpiceJet": 48,
-  "Sprinklr": 2,
+  "Sprinklr": 3,
   "TCS": 4,
   "TVS Motor": 9,
-  "Target India": 2,
+  "Target India": 3,
   "Tata Consumer Products": 21,
   "Tata Starbucks": 25,
   "The Oberoi Group": 37,
   "Times Internet": 2,
   "Vedanta": 6,
-  "Visa": 2,
+  "ZS Associates": 1,
   "Zerodha": 2,
   "Zoho": 8
  },
@@ -35141,7 +35466,7 @@
   "Devyani International (KFC, Pizza Hut)": "2026-11-29T02:58+00:00",
   "Dr. Reddy's": "2026-11-29T10:26+00:00",
   "Dream Sports (Dream11)": "2026-12-18T10:21+00:00",
-  "EY": "2026-12-17T10:41+00:00",
+  "EY": "2026-12-19T10:32+00:00",
   "Emami": "2026-12-17T02:42+00:00",
   "Emirates Group": "2026-12-17T14:52+00:00",
   "FedEx": "2026-11-30T18:33+00:00",
@@ -35152,7 +35477,7 @@
   "Godrej Enterprises": "2026-12-13T11:25+00:00",
   "Goldman Sachs": "2026-12-13T11:25+00:00",
   "Google": "2026-12-17T02:45+00:00",
-  "Grant Thornton Bharat": "2026-12-17T10:41+00:00",
+  "Grant Thornton Bharat": "2026-12-19T10:33+00:00",
   "H&M": "2026-11-29T06:35+00:00",
   "HCLTech": "2026-12-17T10:43+00:00",
   "HDFC Bank": "2026-12-13T11:25+00:00",
@@ -35222,7 +35547,7 @@
   "Piramal Finance": "2026-12-13T11:25+00:00",
   "Publicis Groupe": "2026-11-29T10:34+00:00",
   "Puma": "2026-12-17T02:44+00:00",
-  "PwC India": "2026-12-17T10:39+00:00",
+  "PwC India": "2026-12-19T10:32+00:00",
   "Qatar Airways": "2026-12-17T14:52+00:00",
   "RTX (Collins, Pratt & Whitney)": "2026-11-29T02:51+00:00",
   "Radisson Hotel Group": "2026-11-29T02:55+00:00",
@@ -35230,7 +35555,7 @@
   "Reckitt": "2026-12-16T18:33+00:00",
   "Redseer Strategy": "2026-12-17T14:47+00:00",
   "Reliance Industries & Retail": "2026-12-17T02:43+00:00",
-  "Roland Berger": "2026-12-17T10:41+00:00",
+  "Roland Berger": "2026-12-19T10:34+00:00",
   "Rolls-Royce": "2026-12-17T14:52+00:00",
   "Royal Enfield": "2026-11-29T06:49+00:00",
   "SAP": "2026-12-17T02:45+00:00",
@@ -35276,7 +35601,7 @@
   "Westlife Foodworld (McDonald's)": "2026-12-18T02:45+00:00",
   "Wipro": "2026-12-17T10:42+00:00",
   "Wyndham Hotels": "2026-12-18T02:44+00:00",
-  "ZS Associates": "2026-12-17T10:41+00:00",
+  "ZS Associates": "2026-12-19T10:34+00:00",
   "Zepto": "2026-12-17T02:45+00:00",
   "Zerodha": "2026-12-17T02:45+00:00",
   "Zoho": "2026-12-17T02:45+00:00",
@@ -35315,7 +35640,7 @@
    "via": "page"
   },
   "Abbott": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Abbott",
    "source_url": "https://www.jobs.abbott/",
    "type": "workday",
@@ -35756,7 +36081,7 @@
    "via": "jobs link"
   },
   "Coca-Cola": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Coca-Cola",
    "source_url": "https://careers.coca-colacompany.com/",
    "type": "workday",
@@ -36015,7 +36340,7 @@
    "via": "jobs link"
   },
   "GSK": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "GSK",
    "source_url": "https://jobs.gsk.com/",
    "type": "workday",
@@ -36377,7 +36702,7 @@
    "via": "detected via jobs link"
   },
   "Kenvue": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Kenvue",
    "source_url": "https://jobs.kenvue.com/",
    "type": "workday",
@@ -36569,7 +36894,7 @@
    "via": "jobs link"
   },
   "Mastercard": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Mastercard",
    "source_url": "https://careers.mastercard.com/",
    "type": "workday",
@@ -36684,7 +37009,7 @@
    "via": "detected via jobs link"
   },
   "Nike": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Nike",
    "source_url": "https://careers.nike.com/",
    "type": "workday",
@@ -36780,7 +37105,7 @@
    "via": "jobs link"
   },
   "Pernod Ricard": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Pernod Ricard",
    "source_url": "https://www.pernod-ricard.com/en/careers",
    "type": "workday",
@@ -37112,7 +37437,7 @@
    "via": "page"
   },
   "Sprinklr": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Sprinklr",
    "source_url": "https://www.sprinklr.com/careers/",
    "type": "workday",
@@ -37156,7 +37481,7 @@
    "via": "page"
   },
   "Target India": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Target India",
    "source_url": "https://corporate.target.com/careers",
    "type": "workday",
@@ -37352,7 +37677,7 @@
    "via": "page"
   },
   "Visa": {
-   "checked": "2026-12-18",
+   "checked": "2026-12-19",
    "name": "Visa",
    "source_url": "https://corporate.visa.com/en/jobs/",
    "type": "workday",
